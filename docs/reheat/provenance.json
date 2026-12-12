@@ -46,10 +46,12 @@
     "groups": 16
   },
   "outputs": {
-    "index.html": "e57a520c9237b27fef943d8d15487363c88a91063e528afd488658410614f2b0",
+    "index.html": "d4b969547bb5061e49f6e2888e28c14959a1e2b20fc2b7c926639cd9c2697493",
     "map_data.json": "3d7dcd61a9d4f4d57573c6a67d727c593df380b26db0447282a4c82ec8d0541b",
     "map.svg": "6a5fcf5e865dfbcd3707c463234d43318797c5f636d64cf2912794627637e6f2",
     "context.svg": "30632c3a71d79bb4748349939c1a46230a866737028cfc8d8f6521665b09ee43"
   },
-  "nes_palette": "blue-orange"
+  "nes_palette": "blue-orange",
+  "source_revision": "57ac0dd9a5db4c062e088bc56fb945d9b5aaca29",
+  "build_channel": "development demo"
 }

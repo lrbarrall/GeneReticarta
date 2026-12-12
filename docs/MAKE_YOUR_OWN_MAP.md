@@ -68,7 +68,7 @@ The steps above produce a complete interactive map using the public engine. Vers
 
 ## Worked example: published heart failure GSEA
 
-[Open the finished heart failure map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/reheat/). This example uses ReHeaT's published human left-ventricle GSEA results for end-stage heart failure. Follow the steps below to download the data, format it for the atlas viewer, build the same HTML, and publish a link. The map builder uses the published statistics. [Study](https://doi.org/10.1161/JAHA.120.019667) · [ReHeaT data source](https://github.com/saezlab/reheat/tree/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data)
+[Open the finished heart failure map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/reheat/). This example uses ReHeaT's published human left-ventricle GSEA results for end-stage heart failure. Follow the steps below to download the data, format it for the atlas viewer, build the same enrichment network, and publish a link. The hosted demo uses development-source viewer controls. To reproduce those controls, install the development source with `python -m pip install ./software/engine` from the repository root before running the signed builder. The map builder uses the published statistics. [Study](https://doi.org/10.1161/JAHA.120.019667) · [ReHeaT data source](https://github.com/saezlab/reheat/tree/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data)
 
 ### 1. Set up Python and download the results
 
