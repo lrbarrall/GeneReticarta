@@ -4,7 +4,7 @@ Choose the workflow for the data you have. [Build an ORA map](#1-obtain-the-buil
 
 ## 1. Obtain the build software
 
-The open-source analysis engine is **build_interactive_enrichment_map 0.4.1**, a Python package that calls R. The [installable wheel](../software/build_interactive_enrichment_map-0.4.1-py3-none-any.whl), [editable source](../software/engine/) and license are included in this public repository. No login, private access or author-provided file is required. It is not an R package installed with `install.packages()`.
+The open-source analysis engine is **build_interactive_enrichment_map 0.4.2**, a Python package that calls R. The [installable wheel](../software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl), [editable source](../software/engine/) and license are included in this public repository. No login, private access or author-provided file is required. It is not an R package installed with `install.packages()`.
 
 Use Python 3.12, the version exercised on both hosted runners, and install R, with `Rscript` on your PATH. The hosted installs used R 4.6.2. Download/extract this public repository, open a terminal in its root folder, and run:
 
@@ -12,7 +12,7 @@ Use Python 3.12, the version exercised on both hosted runners, and install R, wi
 python -m venv .venv
 # macOS/Linux:
 source .venv/bin/activate
-python -m pip install software/build_interactive_enrichment_map-0.4.1-py3-none-any.whl
+python -m pip install software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl
 Rscript --vanilla scripts/install_r_dependencies.R .Rlib
 ```
 
@@ -64,11 +64,11 @@ Keep `inputs/`, `tables/`, `provenance.json`, `analysis.log`, `community.log` an
 
 ## The engine and the current atlas
 
-The steps above produce a complete interactive map using the public engine. Version 0.4.1 bundles the public ORA engine and the signed GSEA viewer source in one release; the dated atlas snapshot adds subsequent study-specific rendering refinements. These include module-only displays capped at 100 terms, a separate corrected-outsider table, elliptical focus and newer label/hover handling. Installing the engine alone does not add every atlas refinement. See the [viewer guide](VIEWER_GUIDE.md) and [validation checks](../evaluation/README.md) for the distinction.
+The steps above produce a complete interactive map using the public engine. Version 0.4.2 bundles the public ORA engine and the signed GSEA viewer source in one release; the dated atlas snapshot adds subsequent study-specific rendering refinements. These include module-only displays capped at 100 terms, a separate corrected-outsider table, elliptical focus and newer label/hover handling. Installing the engine alone does not add every atlas refinement. See the [viewer guide](VIEWER_GUIDE.md) and [validation checks](../evaluation/README.md) for the distinction.
 
 ## Worked example: published heart failure GSEA
 
-[Open the finished heart failure map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/reheat/). This example uses ReHeaT's published human left-ventricle GSEA results for end-stage heart failure. Follow the steps below to download the data, format it for the atlas viewer, build the same enrichment network, and publish a link. The hosted demo uses development-source viewer controls. To reproduce those controls, install the development source with `python -m pip install ./software/engine` from the repository root before running the signed builder. The map builder uses the published statistics. [Study](https://doi.org/10.1161/JAHA.120.019667) · [ReHeaT data source](https://github.com/saezlab/reheat/tree/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data)
+[Open the finished heart failure map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/reheat/). This example uses ReHeaT's published human left-ventricle GSEA results for end-stage heart failure. Follow the steps below to download the data, format it for the atlas viewer, build the same enrichment network, and publish a link. The map builder uses the published statistics. [Study](https://doi.org/10.1161/JAHA.120.019667) · [ReHeaT data source](https://github.com/saezlab/reheat/tree/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data)
 
 ### 1. Set up Python and download the results
 
@@ -78,7 +78,7 @@ Download or clone this repository and open a terminal at its root. Use Python 3.
 python -m venv .venv
 # macOS/Linux
 source .venv/bin/activate
-python -m pip install software/build_interactive_enrichment_map-0.4.1-py3-none-any.whl
+python -m pip install software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl
 mkdir reheat-input
 curl -fL https://raw.githubusercontent.com/saezlab/reheat/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data/GSEA_results.rds -o reheat-input/GSEA_results.rds
 ```
@@ -156,4 +156,4 @@ Share the generated HTML, or host `index.html` with GitHub Pages for a public in
 
 ## Cite the tool
 
-If you use this software, cite Barrall and Walss-Bass (2026), **build_interactive_enrichment_map**, version **0.4.1**, [Zenodo archive](https://doi.org/10.5281/zenodo.25065676). See [citation metadata](../CITATION.cff). Record the version, configuration and repository commit used; also cite your study data, annotation providers and analysis packages.
+If you use this software, cite Barrall and Walss-Bass (2026), **build_interactive_enrichment_map**, version **0.4.2**, [GitHub release](https://github.com/lrbarrall/interactive-gene-set-enrichment-maps/releases/tag/v0.4.2). See [citation metadata](../CITATION.cff). Record the version, configuration and repository commit used; also cite your study data, annotation providers and analysis packages.

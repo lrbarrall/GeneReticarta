@@ -1,0 +1,14 @@
+{
+  "workbook_md5": "dd3068e2b44adc9273d6788f39098185",
+  "reactome_sha256": "b56bdfeeece937ff12de31ad637fe4b5443ec091915776044850f4c0f31235fb",
+  "background": 7302,
+  "query": 410,
+  "protein_q_below_0_05": 0,
+  "excluded": {
+    "contaminant_or_unknown": 32,
+    "non_single_accession": 49,
+    "no_finite_test": 888
+  },
+  "mapped_background": 4528,
+  "tested_size_eligible": 912
+}

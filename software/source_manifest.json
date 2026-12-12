@@ -1,15 +1,15 @@
 {
-  "engine_version": "0.4.1",
-  "archive": "build_interactive_enrichment_map-0.4.1-py3-none-any.whl",
-  "archive_sha256": "78e92231d231a40f7486ef17cbfda3204d7a76ae006c2b127932822cfa131eb4",
+  "archive": "build_interactive_enrichment_map-0.4.2-py3-none-any.whl",
+  "archive_sha256": "180d9e7aeaa6a7d11dab54db1cc4a240379dcdf75a0ad0ddb1aa86999f4e44e5",
+  "engine_version": "0.4.2",
   "package_files_sha256": {
-    "build_interactive_enrichment_map/__init__.py": "b579a2c2e1b58eedebd428f25377851168820b589e0c25fccaee4ffb3637e8d5",
+    "build_interactive_enrichment_map/__init__.py": "4382d16fbba3029d744780efaa856dc14c8ffca05cc4bd44856a4e1f1457f480",
     "build_interactive_enrichment_map/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
     "build_interactive_enrichment_map/analysis.R": "68b6b2f9b33f2c158561fa4666f5774dfd590712752231b715cc2fd1f48700b2",
     "build_interactive_enrichment_map/api.py": "42884d54a563700fc3c06513c5844e7e98e89dc93162bbd0f35cdb2f39be1495",
-    "build_interactive_enrichment_map/assets/gene_label_control.js": "f31dd2b7c7aeba6a2d9a48a360be216d6d46c0f5de246c7177a6c918c963d1fd",
+    "build_interactive_enrichment_map/assets/gene_label_control.js": "38d666edf8da69fe99a33e573d418d99d444a55cec7c00d1a1048bb497ef0b3e",
     "build_interactive_enrichment_map/assets/gwas_focus_interactions.js": "57eba72c6a56602057c0289871cc293969005f7b5338d8a508729ba2efdf1a57",
-    "build_interactive_enrichment_map/assets/gwas_module_text_interactions.js": "fceb7a4945fedbb10dcba9b18fcb6a07c587bf9ac3754384f29635034d0f7af2",
+    "build_interactive_enrichment_map/assets/gwas_module_text_interactions.js": "1085a23cac1301abc7dd3698e96ba415dcc4844848c6fd8e2dcfa2e72af157ab",
     "build_interactive_enrichment_map/assets/gwas_tile_layout.js": "baf46afc4a242fe2f4ed2a864990057ae10490ff1d1ab10c85939b15f380fa57",
     "build_interactive_enrichment_map/assets/membership_evidence.js": "218f3d2c19d2a8e45c561f35903591b47f72e8b5e8ba68e2176eb186c62756c2",
     "build_interactive_enrichment_map/assets/module_style.css": "530bbec4072e83779ace78a14a0f6df18d6a049c12abc01eb0a70510510e9603",
@@ -26,16 +26,15 @@
     "build_interactive_enrichment_map/assets/viewport_fit.js": "70ea14a4f000626dd1754610a84554e70edc187c9e12a72ae63343b40b8a45aa",
     "build_interactive_enrichment_map/cli.py": "e45b3b553834f141cb2a19ce1b3fa6838712736db9b0fbd39032e7892333959f",
     "build_interactive_enrichment_map/community.R": "58067a93f6aebccdf6ec5b7ae6c142b0020a50b25443c3978eca028cf80803ab",
-    "build_interactive_enrichment_map/enhance.py": "b44f3bbce1885aa5d53de2078c71e926a5bbc89315c7d2b085635694680d86f1",
-    "build_interactive_enrichment_map/evidence.py": "c2b86c770b274414509c131b601fbfe21f7d7e5fe2ae6ca9430417ab4d7e8ad0",
+    "build_interactive_enrichment_map/enhance.py": "445323f7b2f2ccfc103181cbfaffcf394da9ebd0779d5e28c98be53e7159c137",
+    "build_interactive_enrichment_map/evidence.py": "7425f4ae959641c841593697855eec63963e275a7d3c08c6d9f4b8b1ae4c276c",
     "build_interactive_enrichment_map/importer.py": "47f9a80f7d4f6aa53ef4e62fdde0144c1d456eeb55423fbd8fc5358b8e585e10",
     "build_interactive_enrichment_map/membership.py": "f153bfc080b0c73303186eaf2b4796af9d067733383407a88a8acb900c189333",
     "build_interactive_enrichment_map/pdf_export.py": "3977da955e8060887dafb5aedf763e6f60bed1ab08453d28efccc220cb5dbc7e",
     "build_interactive_enrichment_map/sharing.py": "4b079d0df0c73c16a57ad0088197ae513e9ba32a4a7a660036f87db5d8a6affa",
     "build_interactive_enrichment_map/static.py": "7770cba8a0049b3d9bea22b123cb2325c9326bbb1f85dcefd72fd11a3a06afdc",
-    "build_interactive_enrichment_map/template.py": "471513e36946819d26641ec03d4674d303c6c5c8568f003fbb89452ca0038c22",
-    "build_interactive_enrichment_map/viewer.py": "dce6e813ff930057401cf4800f639cf7bbae17c61ec1d524466f2fc39a308cf3",
+    "build_interactive_enrichment_map/template.py": "08fe06cd5edad065aca2c08465d9e4539d323b961150063f71fa59810bfd7934",
+    "build_interactive_enrichment_map/viewer.py": "99f492df5c70c1e03b9246e5ac43f579c9197f72c4dea98382fd35a0ba3a7c14",
     "build_interactive_enrichment_map/viewport.py": "a427788213d8f3cf597ec5761751bca8bb7c541729a96f30ca2a9417650e48a3"
-  },
-  "source_scope": "The package source matches the release wheel. Packaging configuration and README are provided with the source."
+  }
 }

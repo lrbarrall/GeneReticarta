@@ -1,6 +1,6 @@
 {
   "mode": "published GSEA with atlas display selection and layout",
-  "engine_version": "0.4.1",
+  "engine_version": "0.4.2",
   "input_sha256": "41278dc2df4a68ad5041b10aa4fd58577e9e304417bb1572cb9f297df456d231",
   "supplied_tests": 4589,
   "corrected_terms": 0,
@@ -52,6 +52,6 @@
     "context.svg": "30632c3a71d79bb4748349939c1a46230a866737028cfc8d8f6521665b09ee43"
   },
   "nes_palette": "blue-orange",
-  "source_revision": "57ac0dd9a5db4c062e088bc56fb945d9b5aaca29",
-  "build_channel": "development demo"
+  "build_channel": "release",
+  "release_tag": "v0.4.2"
 }

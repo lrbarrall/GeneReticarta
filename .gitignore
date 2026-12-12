@@ -4,3 +4,6 @@ __pycache__/
 *.py[cod]
 example-output/
 .DS_Store
+
+software/engine/build/
+software/engine/*.egg-info/

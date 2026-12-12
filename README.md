@@ -2,13 +2,14 @@
 
 Build and share a pathway-overlap network as a single interactive HTML file. The ORA workflow starts from a selected gene list and an eligible background. The signed GSEA workflow starts from an existing results table and preserves the source probabilities, signed scores and leading-edge genes. The generated map opens in a browser offline and supports pathway and module focus, exact shared-gene labels, and current-view PDF export.
 
-The GSEA overview keeps pathway labels beside their markers and positions module headings above their groups. Maps built from the development source can show exact shared genes in a side panel when you select a link or look up two pathways. [Viewer guide](docs/VIEWER_GUIDE.md)
+The GSEA overview keeps pathway labels beside their markers and positions module headings above their groups. Maps built with v0.4.2 can show exact shared genes in a side panel when you select a link or look up two pathways. [Viewer guide](docs/VIEWER_GUIDE.md)
 
 | Start here | What it demonstrates |
 | --- | --- |
 | [Build your own map](docs/MAKE_YOUR_OWN_MAP.md) | Install the build environment, prepare your data and generate a map. |
 | [BrainSeq caudate corrected GSEA](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/caudate/) | GO and Reactome subset of the original 6,015-test family. The corrected network has 31 pathways and 80 links, with 14 separate rows. The exploratory network has 78 pathways and 200 links. |
 | [ReHeaT exploratory GSEA](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/reheat/) | GO subset of the original 5,998-test family. The exploratory network shows 96 pathways and 201 links. |
+| [Mouse cardiac proteomics](examples/proteomics_ora/README.md) | A quantified-protein background and an exploratory ORA. |
 | [Shared-gene panel benchmark](evaluation/recipient_benchmark/PANEL_COMPARISON.md) | Matched browser comparison with Cytoscape and before-and-after build profiling. |
 | [Validation checks and threshold analysis](evaluation/README.md) · [Related tools](evaluation/related_tools.md) | Clean-install versions, unequal-P ORA cross-check and Jaccard sensitivity on frozen inputs. |
 
@@ -19,7 +20,7 @@ Use Python 3.12 and R. From the repository root, run the following with a new ou
 ```sh
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install software/build_interactive_enrichment_map-0.4.1-py3-none-any.whl scipy==1.13.1
+python -m pip install software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl scipy==1.13.1
 Rscript --vanilla scripts/install_r_dependencies.R .Rlib
 bash scripts/check_examples.sh example-output .Rlib
 ```
@@ -28,6 +29,6 @@ SciPy is used only for the independent regression cross-check. The ORA builder u
 
 ## Software and attribution
 
-Lorna Barrall and Consuelo Walss-Bass maintain this standalone software repository. The included engine wheel is version **0.4.1**. The development source includes changes beyond that archived wheel. From the repository root, install the development source with `python -m pip install ./software/engine` to build maps with the shared-gene panel. The signed viewer code, examples and validation checks are versioned by this repository. The original schizophrenia atlas remains available as a separate research-results gallery. [Source atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [MIT license](LICENSE) · [Citation metadata](CITATION.cff) · [Unified v0.4.1 Zenodo archive](https://doi.org/10.5281/zenodo.25065676) · [Data and dependency notices](NOTICE.md)
+Lorna Barrall and Consuelo Walss-Bass maintain this standalone software repository. Version **0.4.2** includes the shared-gene panel, on-demand labels and exact indexed overlap calculation. The signed viewer code, examples and validation checks are versioned by this repository. The original schizophrenia atlas remains available as a separate research-results gallery. [Source atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [MIT license](LICENSE) · [Citation metadata](CITATION.cff) · [Unified v0.4.1 Zenodo archive](https://doi.org/10.5281/zenodo.25065676) · [Data and dependency notices](NOTICE.md)
 
 Version 0.4.1 brings the engine, signed GSEA viewer, offline examples and manuscript verification materials into one versioned release. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.

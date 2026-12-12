@@ -18,9 +18,9 @@ Click on a pathway to explore its connections. Click a module heading to isolate
 
 ## Look up the genes shared by two pathways
 
-In maps rebuilt from the development source, select a visible link to show both pathways, the similarity score and the complete shared-gene list in the **Shared genes** panel. You can also type into **First pathway** and **Second pathway**, choose both names from the suggestions, and select **Find shared genes**. This works with gene labels switched off and keeps the current map view. If the two displayed pathways have no link, the panel reports that outcome for the current view. It does not test for enrichment or recompute overlap below the display cutoff.
+In maps built with v0.4.2, select a visible link to show both pathways, the similarity score and the complete shared-gene list in the **Shared genes** panel. You can also type into **First pathway** and **Second pathway**, choose both names from the suggestions, and select **Find shared genes**. This works with gene labels switched off and keeps the current map view. If the two displayed pathways have no link, the panel reports that outcome for the current view. It does not test for enrichment or recompute overlap below the display cutoff.
 
-The panel sits beside the map at desktop widths and above the map at smaller widths. Long lists scroll within the panel. The pathway and module detail tables remain available. Historical standalone HTML files contain the viewer present at build time. Rebuild from the development source to use the panel in an existing example.
+The panel sits beside the map at desktop widths and above the map at smaller widths. Long lists scroll within the panel. The pathway and module detail tables remain available. Historical standalone HTML files contain the viewer present at build time. Rebuild with v0.4.2 to use the panel in an existing example.
 
 ## Text, fit and zoom
 

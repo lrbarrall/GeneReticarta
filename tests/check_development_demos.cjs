@@ -79,8 +79,9 @@ async function verifyView(page, mode, graph, dimensions){
   try {
     for(const name of viewKeys){
       const manifest=JSON.parse(await read(name+'/provenance.json'));
-      assert.equal(manifest.build_channel,'development demo');
-      assert.match(manifest.source_revision,/^[a-f0-9]{40}$/);
+      assert.ok(['development demo','release'].includes(manifest.build_channel));
+      if(manifest.build_channel==='release')assert.equal(manifest.engine_version,manifest.release_tag.slice(1));
+      else assert.match(manifest.source_revision,/^[a-f0-9]{40}$/);
       for(const [file,sha] of Object.entries(manifest.outputs)){
         assert.equal(digest(await read(name+'/'+file)),sha,file);
       }
