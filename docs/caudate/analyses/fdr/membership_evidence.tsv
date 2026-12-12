@@ -1,0 +1,32 @@
+uid	state	core	variable	graph_bridge	within_mean	within_minimum	retention_frequency	algorithm	runs	cutoff
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::mRNA Splicing	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Neuronal System	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	stable_core	5	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	stable_core	5	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Potassium Channels	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Base Excision Repair	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Muscle Contraction	stable_core	6	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Cardiac Conduction	stable_core	6	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	stable_core	6	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::DNA Repair	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	stable_core	5	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	stable_core	3	False	True	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8

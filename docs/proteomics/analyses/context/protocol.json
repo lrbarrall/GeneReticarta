@@ -1,0 +1,16 @@
+{
+  "algorithm": "louvain",
+  "runs": 500,
+  "seed_start": 149,
+  "seed_end": 648,
+  "coassignment_cutoff": 0.8,
+  "consensus": "Complete-linkage on 1-coassignment, cut at 0.2 by default; split by original-graph connectivity; cores need >= configured min_module_terms. Unassigned terms are uncertain, not negative biological findings.",
+  "scope": "Fixed pre-module representative graph; excluded terms are individual singletons for coassignment and ARI. No biological validation or enrichment significance is assigned.",
+  "pre_module_terms": 31,
+  "pre_module_edges": 289,
+  "stable_cores": 2,
+  "stable_core_terms": 31,
+  "reference_retained_uids": ["R-MMU-5419276", "R-MMU-72766", "R-MMU-9912633", "R-MMU-1236978", "R-MMU-5688426", "R-MMU-9711123", "R-MMU-5610787", "R-MMU-9755511", "R-MMU-8951664", "R-MMU-983169", "R-MMU-3858494", "R-MMU-5607764", "R-MMU-382556", "R-MMU-611105", "R-MMU-71291", "R-MMU-110313", "R-MMU-68867", "R-MMU-69275", "R-MMU-201681", "R-MMU-5673001", "R-MMU-9909615", "R-MMU-9864848", "R-MMU-189445", "R-MMU-2467813", "R-MMU-6799198", "R-MMU-5693606", "R-MMU-9707564", "R-MMU-450531", "R-MMU-6807070", "R-MMU-382551", "R-MMU-453279"],
+  "R": "R version 4.6.1 (2026-06-24)",
+  "igraph": "2.3.3"
+}

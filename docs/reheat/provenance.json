@@ -46,12 +46,41 @@
     "groups": 16
   },
   "outputs": {
-    "index.html": "d4b969547bb5061e49f6e2888e28c14959a1e2b20fc2b7c926639cd9c2697493",
-    "map_data.json": "3d7dcd61a9d4f4d57573c6a67d727c593df380b26db0447282a4c82ec8d0541b",
+    "analyses/context/coassignment.tsv": "6eab99d4ad85e12470542cb86088b2306aa1d04f3665418f0e99dbe7428127d2",
+    "analyses/context/consensus_cores.tsv": "0f100e62963bc4b5b225bd8e704e6fbe95b09f168b5f09df890da4a176977bb4",
+    "analyses/context/consensus_terms.tsv": "0776d0c7b2c94cb807a5e2d3527a5d2567d02b3e253b4b46021b9593f2c6ea6f",
+    "analyses/context/membership_core_profiles.tsv": "415bc7d39e534a69439a6308969b710c000938d6e25d8db57fc0d029100180f1",
+    "analyses/context/membership_evidence.json": "95b04de5127f0e7f7712667ea7346bb679860678d8e86fdf9e772f6d23d7ae2b",
+    "analyses/context/membership_evidence.tsv": "4f0c8dcfd10f2de3d28a9435643fbe65442d92b8cbec3f3e63cba8c341591c33",
+    "analyses/context/protocol.json": "687f072a9d78693aa329a05c3b138edad8cfe64741d58230fe3f426abed94598",
+    "analyses/context/runs.tsv": "7e5f607df09edef778fbbee50ced234e5c93c627acfce6077fdc73ff8ea68058",
+    "context.svg": "30632c3a71d79bb4748349939c1a46230a866737028cfc8d8f6521665b09ee43",
+    "index.html": "0a0be4d34fb83d7f93c0bc8b3027b4ad1265da8e9c118ac1987d48c5209bebf4",
     "map.svg": "6a5fcf5e865dfbcd3707c463234d43318797c5f636d64cf2912794627637e6f2",
-    "context.svg": "30632c3a71d79bb4748349939c1a46230a866737028cfc8d8f6521665b09ee43"
+    "map_data.json": "47c4564a78b8f327d8613c29bffc2e1fa5263428f4d3074f6347e95f8563ada7"
   },
   "nes_palette": "blue-orange",
   "build_channel": "release",
-  "release_tag": "v0.4.2"
+  "release_tag": "v0.4.2",
+  "demo_processing": {
+    "script": "scripts/publish_demo.py",
+    "membership": {
+      "fdr": {
+        "runs": 0,
+        "reason": "No pathways in this view"
+      },
+      "context": {
+        "algorithm": "louvain",
+        "runs": 500,
+        "cutoff": 0.8,
+        "variable_definition": "For a stable-core term, at least one within-core pair has coassignment below one. For a term without a core, at least one pairwise frequency varies across runs. Changes involving only outside terms are reported separately.",
+        "bridge_definition": "At least one qualifying shared-gene edge to a term in each of at least two stable cores, including the own core when applicable. This is graph structure, not uncertain assignment.",
+        "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
+        "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
+        "scope": "Fixed displayed graph for this evidence view",
+        "terms_assessed": 96,
+        "links": 201
+      }
+    }
+  }
 }

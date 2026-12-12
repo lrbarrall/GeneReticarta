@@ -1,0 +1,32 @@
+uid	source	term	q_global	pvalue	stable_core	retention_frequency	within_core_coassignment	best_core_coassignment	consensus_assessed
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	Reactome	Processing of Capped Intron-Containing Pre-mRNA	4.93349626137359e-06	8.20198879696358e-10	1	1	1	1	TRUE
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	Reactome	mRNA Splicing - Major Pathway	3.17400479353587e-05	1.05536318987061e-08	1	1	1	1	TRUE
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	GO BP	mRNA Splicing, via Spliceosome	8.69961750571882e-05	4.65646710346859e-08	1	1	1	1	TRUE
+Reactome_Pathways_2024::mRNA Splicing	Reactome	mRNA Splicing	8.69961750571882e-05	5.78528179931426e-08	1	1	1	1	TRUE
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	GO BP	Chemical Synaptic Transmission	9.14516143293767e-05	7.6019629533979e-08	2	1	1	1	TRUE
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	GO BP	Anterograde Trans-Synaptic Signaling	0.000183995522369858	2.14126127446219e-07	2	1	1	1	TRUE
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP	Potassium Ion Transmembrane Transport	0.000294982224469227	3.92328810599138e-07	3	1	1	1	TRUE
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	Reactome	Resolution of Abasic Sites (AP Sites)	0.000529611061464019	7.92435503437436e-07	4	1	1	1	TRUE
+Reactome_Pathways_2024::Neuronal System	Reactome	Neuronal System	0.00063849002266297	1.09507558756284e-06	2	1	1	1	TRUE
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	GO BP	Inorganic Cation Transmembrane Transport	0.00138034291718589	2.75380133104417e-06	3	1	1	1	TRUE
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	GO BP	Cilium Movement	0.00140169669025567	3.12630909166834e-06	5	1	1	1	TRUE
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	GO BP	Monoatomic Cation Transmembrane Transport	0.00140169669025567	3.49550296821862e-06	3	1	1	1	TRUE
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	GO CC	9+2 Motile Cilium	0.00196825556654611	5.23559252946597e-06	5	1	1	1	TRUE
+Reactome_Pathways_2024::Potassium Channels	Reactome	Potassium Channels	0.00211744031021856	5.98445307958696e-06	3	1	1	1	TRUE
+Reactome_Pathways_2024::Base Excision Repair	Reactome	Base Excision Repair	0.00307018998854607	9.18760096323015e-06	4	1	1	1	TRUE
+Reactome_Pathways_2024::Muscle Contraction	Reactome	Muscle Contraction	0.00311793117269452	1.03456963335545e-05	6	1	1	1	TRUE
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	GO BP	Potassium Ion Transport	0.00311793117269452	1.10284673520798e-05	3	1	1	1	TRUE
+Reactome_Pathways_2024::Cardiac Conduction	Reactome	Cardiac Conduction	0.00311793117269452	1.14039045385336e-05	6	1	1	1	TRUE
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	GO MF	Ion Channel Regulator Activity	0.00346293522276445	1.32414813173038e-05	6	1	1	1	TRUE
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	GO BP	RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile	0.00411135351601307	1.64044030564113e-05	1	1	1	1	TRUE
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	GO BP	mRNA Processing	0.0187383858505786	8.61381472475969e-05	1	1	1	1	TRUE
+Reactome_Pathways_2024::DNA Repair	Reactome	DNA Repair	0.0219077223265317	0.000110477076984946	4	1	1	1	TRUE
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	GO CC	Voltage-Gated Potassium Channel Complex	0.0219077223265317	0.000112907629613048	3	1	1	1	TRUE
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	GO CC	Sperm Flagellum	0.0219398305995472	0.00012036814792769	5	1	1	1	TRUE
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	GO MF	Potassium Channel Activity	0.0258718481641241	0.00014624153575731	3	1	1	1	TRUE
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	GO MF	Voltage-Gated Potassium Channel Activity	0.027131247273893	0.000157870931768288	3	1	1	1	TRUE
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	Reactome	Neurotransmitter Receptors and Postsynaptic Signal Transmission	0.0345023651137514	0.000212233999868462	2	1	1	1	TRUE
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	Reactome	Transmission Across Chemical Synapses	0.0453934526794917	0.000328976240829625	2	1	1	1	TRUE
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	Reactome	Removal of the Flap Intermediate From the C-strand	0.0453934526794917	0.000345810839511264	4	1	1	1	TRUE
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	GO CC	U2-type Spliceosomal Complex	0.0453934526794917	0.000347148599045157	1	1	1	1	TRUE
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	GO BP	Membrane Depolarization During Cardiac Muscle Cell Action Potential	0.0460349368172208	0.000359707735728908	6	1	1	1	TRUE

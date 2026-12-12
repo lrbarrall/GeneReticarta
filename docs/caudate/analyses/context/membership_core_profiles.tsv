@@ -1,0 +1,1015 @@
+uid	core	label	terms	compared_terms	mean	minimum	maximum	neighbor_terms	shared_genes
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	5	ACIN1;ALYREF;BUD13;CASC3;CCDC12;CHERP;CPSF7;CRNKL1;DDX23;DDX39A;DDX39B;DDX42;DDX5;DHX15;DHX38;EIF4A3;FAM50A;FUS;GPATCH1;GPKOW;HNRNPA1;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH2;HNRNPL;HNRNPM;HNRNPU;HTATSF1;IK;LSM2;LSM7;LUC7L3;METTL14;MFAP1;NSRP1;PCBP1;PHF5A;POLR2A;POLR2C;POLR2D;POLR2F;POLR2G;POLR2I;PPIE;PPP1R8;PQBP1;PRKRIP1;PRPF31;PRPF38A;PRPF6;PRPF8;PTBP1;PUF60;RBM10;RBM17;RBM22;RBM39;RBM42;RBM5;RBM7;RBMX;SAP18;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPD3;SNU13;SNW1;SRRM2;SRSF1;SRSF3;SRSF4;SRSF5;SRSF8;SRSF9;STEEP1;TFIP11;TRA2B;TXNL4A;U2AF2;UPF3B;WBP11;WBP4;XAB2;YJU2;ZNF830
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	5	ACIN1;ALYREF;BUD13;CACTIN;CASC3;CCDC12;CHERP;CRNKL1;CWC27;DDX23;DDX39B;DDX42;DDX5;DHX15;DHX38;DHX9;DNAJC8;EIF4A3;FAM50A;FUS;GPATCH1;GPKOW;HNRNPA1;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH2;HNRNPK;HNRNPL;HNRNPM;HNRNPR;HNRNPU;HTATSF1;IK;ISY1;LSM2;LSM3;LSM7;LUC7L3;MFAP1;NSRP1;PCBP1;PHF5A;PLRG1;POLR2A;POLR2C;POLR2D;POLR2F;POLR2G;POLR2I;PPIE;PPIL2;PPP1R8;PQBP1;PRKRIP1;PRPF19;PRPF31;PRPF38A;PRPF6;PRPF8;PTBP1;PUF60;RBM10;RBM17;RBM22;RBM25;RBM39;RBM42;RBM5;RBM7;RBMX;RNPS1;SAP18;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPB2;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF11;SRSF2;SRSF3;SRSF4;SRSF5;SRSF8;SRSF9;STEEP1;TCERG1;TFIP11;TRA2B;TXNL4A;U2AF2;UPF3B;WBP11;WBP4;XAB2;YJU2;ZNF830
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	5	BUD13;CACTIN;CASC3;CENATAC;CRNKL1;DDX23;DDX39A;DDX39B;DDX5;DHX15;DHX38;DHX9;EIF4A3;ESS2;GPATCH1;GPKOW;HNRNPA1;HNRNPA1L2;HNRNPA1L3;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH3;HNRNPK;HNRNPM;HNRNPR;HNRNPU;HTATSF1;LSM2;LSM7;METTL14;METTL3;MFAP1;NOVA2;PHF5A;PLRG1;PPIE;PQBP1;PRPF31;PRPF38A;PRPF6;PRPF8;PUF60;RALY;RBM10;RBM17;RBM22;RBM42;RBM5;RBMX;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SFPQ;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF3;SRSF4;SRSF5;SRSF9;TFIP11;TRA2B;TXNL4A;U2AF2;WBP4;XAB2;YTHDC1;ZRSR2
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	5	ACIN1;ALYREF;BUD13;CACTIN;CASC3;CCDC12;CHERP;CRNKL1;CWC27;DDX23;DDX39B;DDX42;DDX5;DHX15;DHX38;DHX9;DNAJC8;EIF4A3;FAM50A;FUS;GPATCH1;GPKOW;HNRNPA1;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH2;HNRNPK;HNRNPL;HNRNPM;HNRNPR;HNRNPU;HTATSF1;IK;ISY1;LSM2;LSM3;LSM7;LUC7L3;MFAP1;NSRP1;PCBP1;PHF5A;PLRG1;POLR2A;POLR2C;POLR2D;POLR2F;POLR2G;POLR2I;PPIE;PPIL2;PPP1R8;PQBP1;PRKRIP1;PRPF19;PRPF31;PRPF38A;PRPF6;PRPF8;PTBP1;PUF60;RBM10;RBM17;RBM22;RBM25;RBM39;RBM42;RBM5;RBM7;RBMX;RNPS1;SAP18;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPB2;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF11;SRSF2;SRSF3;SRSF4;SRSF5;SRSF8;SRSF9;STEEP1;TCERG1;TFIP11;TRA2B;TXNL4A;U2AF2;UPF3B;WBP11;WBP4;XAB2;YJU2;ZNF830;ZRSR2
+Reactome_Pathways_2024::mRNA Splicing	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	7	ATP1A3;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ13;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;SLC12A1;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	4	ADPRS;APEX1;FEN1;LIG1;LIG3;MPG;MUTYH;NEIL1;NTHL1;OGG1;PARP1;PCNA;PNKP;POLD2;POLE2;RFC1;RFC5;RPA1;XRCC1
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	4	Reactome: Neuronal System	3	2	1.0	1.0	1.0	2	ACHE;ACTN2;ADCY1;ADCY5;ADCY9;ALDH5A1;AP2A1;ARHGEF9;CACNA1B;CACNA2D1;CACNB2;CACNB4;CACNG8;CAMK4;CASK;CHRNA7;CHRNB2;CHRNE;CPLX1;DNAJC5;EPB41L1;ERBB4;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GAD1;GAD2;GLRA1;GLRA2;GLRB;GNAL;GNB4;GNG12;GNG4;GNG5;GRIA1;GRIA3;GRIK2;GRIK4;GRIN2A;GRIN2D;GRIP1;KCNJ5;KCNJ6;KPNA2;KRAS;LRRC7;MAPK1;NBEA;NEFL;NPTN;NRG1;NSF;PPFIA3;PRKAA2;PRKAG2;PRKAR1B;PRKX;RASGRF1;SLC1A7;SLC32A1;SNAP25;STXBP1;SYT1;TUBA4B;TUBA8;VAMP2
+Reactome_Pathways_2024::Neuronal System	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	3	ATP1A3;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ5;KCNK13;KCNK2;KCNK3;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;SLC12A1;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	7	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+Reactome_Pathways_2024::Potassium Channels	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	5	ACD;ADPRS;APEX1;FEN1;LIG1;LIG3;MPG;MUTYH;NEIL1;NTHL1;OGG1;PARP1;PCNA;PNKP;POLD1;POLD2;POLE2;RFC1;RFC5;RPA1;TERF2;TINF2;XRCC1
+Reactome_Pathways_2024::Base Excision Repair	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	7	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ13;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	BUD13;CACTIN;CASC3;CENATAC;CRNKL1;DDX23;DDX39A;DDX39B;DDX5;DHX15;DHX38;EIF4A3;ESS2;GPATCH1;GPKOW;HNRNPA1;HNRNPA1L2;HNRNPA1L3;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH3;HNRNPK;HNRNPM;HNRNPR;HNRNPU;HTATSF1;LSM2;LSM7;METTL14;METTL3;MFAP1;NOVA2;PHF5A;PLRG1;PPIE;PRPF31;PRPF38A;PRPF6;PRPF8;RALY;RBM10;RBM22;RBM42;RBM5;RBMX;SART1;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF4;SRSF5;TFIP11;TRA2B;TXNL4A;U2AF2;WBP4;XAB2;YTHDC1;ZRSR2
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	BUD13;CASC3;CENATAC;CPSF7;CRNKL1;DDX23;DDX39A;DDX39B;DDX5;DHX15;DHX38;EIF4A3;ESS2;GPATCH1;GPKOW;HNRNPA1;HNRNPA1L3;HNRNPA2B1;HNRNPC;HNRNPF;HNRNPH1;HNRNPM;HNRNPU;HTATSF1;LSM2;LSM7;METTL14;MFAP1;PHF5A;PPIE;PRPF31;PRPF38A;PRPF6;PRPF8;RALY;RBM10;RBM22;RBM42;RBM5;RBMX;SART1;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SFPQ;SLU7;SMU1;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPB;SNRPD3;SNU13;SNW1;SRSF1;SRSF4;SRSF5;SRSF9;TFIP11;TRA2B;TXNL4A;U2AF2;WBP4;XAB2;YTHDC1
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	6	AMIGO1;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNF1;KCNG3;KCNH1;KCNH5;KCNJ5;KCNJ6;KCNMA1;KCNN1;KCNQ3;KCNS1;KCNS2;KCNV1;SNAP25
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	4	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCNH3;KCNH5;KCNJ1;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNQ3
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	6	HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ13;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	4	Reactome: Neuronal System	3	2	1.0	1.0	1.0	2	ACTN2;ADCY1;ADCY3;ADCY5;ADCY9;AP2A1;ARHGEF9;CACNG8;CAMK2D;CAMK4;CASK;CHRNA1;CHRNA7;CHRNB2;CHRNE;EPB41L1;ERBB4;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GLRA1;GLRA2;GLRB;GNAL;GNB1;GNB4;GNG12;GNG4;GNG5;GRIA1;GRIA3;GRIK2;GRIK4;GRIN2A;GRIN2D;GRIP1;KCNJ5;KCNJ6;KPNA2;KRAS;LRRC7;MAPK1;NBEA;NEFL;NPTN;NRG1;NSF;PRKAA2;PRKAG2;PRKAR1B;PRKX;RASGRF1;TUBA4B;TUBA8;TUBB2A
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	5	GO BP: Cilium Organization	3	2	1.0	1.0	1.0	2	ABLIM1;ACTR3;AHI1;ALPK3;ARF4;ARL3;ARL6;ARMC9;ATP6V1D;BBS4;C2CD3;CCNO;CDC14A;CEP126;CEP162;CEP19;CEP20;CEP70;CFAP184;CFAP221;CFAP43;CFAP47;CFAP53;CFAP54;CFAP58;CIBAR1;CIBAR2;CPLANE1;DNAH5;DNAI2;DNMBP;DYNLT2B;DZIP1;DZIP1L;EHD2;EHD3;FAM161A;FNBP1L;FOXJ1;GALNT11;HOATZ;IFT122;IFT22;IFT56;INTU;IQCB1;KIAA0753;KIF27;KIF3B;MCIDAS;NEK1;NUDT19;OCRL;PCM1;PIBF1;RAB1A;RAB23;RFX3;RILPL2;SNAP29;SNX10;SSX2IP;TBC1D31;TCTN1;TCTN3;TEKT1;TEKT3;TEKT4;TMEM107;TMEM67;TTBK2;TTC21B;TTC39C;TTC8;TXNDC15;UBXN10;UNC119B;USP9X;WDPCP;WDR35
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	4	Reactome: Neuronal System	3	2	1.0	1.0	1.0	2	ACHE;ACTN2;ADCY1;ADCY3;ADCY5;ADCY9;ALDH5A1;AP2A1;ARHGEF9;CACNA1B;CACNA2D1;CACNB2;CACNB4;CACNG8;CAMK2D;CAMK4;CASK;CHRNA1;CHRNA7;CHRNB2;CHRNE;CPLX1;DNAJC5;EPB41L1;ERBB4;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GAD1;GAD2;GLRA1;GLRA2;GLRB;GNAL;GNB1;GNB4;GNG12;GNG4;GNG5;GRIA1;GRIA3;GRIK2;GRIK4;GRIN2A;GRIN2D;GRIP1;KCNJ5;KCNJ6;KPNA2;KRAS;LRRC7;MAPK1;NBEA;NEFL;NPTN;NRG1;NSF;PPFIA3;PRKAA2;PRKAG2;PRKAR1B;PRKX;RASGRF1;SLC1A7;SLC32A1;SNAP25;STXBP1;SYT1;TUBA4B;TUBA8;TUBB2A;VAMP2
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	6	ACD;DNA2;FEN1;PCNA;POLD1;POLD2;RPA1;TERF2;TINF2
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	2	BUD13;CASC3;CRNKL1;DHX15;EIF4A3;HTATSF1;LSM2;LSM7;MFAP1;PHF5A;PPIE;PRPF31;PRPF38A;PRPF6;PRPF8;RBM22;SART1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SMU1;SNRNP40;SNRNP70;SNRPB;SNRPD3;SNU13;SNW1;TFIP11;TXNL4A;U2AF2;WBP4;XAB2
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	2	1.0	1.0	1.0	2	AXIN1;AXIN2;CARD16;CBFA2T3;CSNK1D;CSNK1E;DDRGK1;DET1;DVL1;GABARAP;GSK3A;HSPA1A;HSPA1B;KEAP1;PAQR3;PLK3;PRICKLE1;PSMD10;RAD23A;RBX1;RCHY1;SH3RF1;SH3RF2;SIRT1;SIRT2;SOCS5;STUB1;TAF1;TF;TRIB2;TRIB3;USP5;VCP;ZER1
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	5	1.0	1.0	1.0	4	GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	5	GO BP: Cilium Organization	3	2	1.0	1.0	1.0	2	ABLIM1;ACTR3;AHI1;ALPK3;ARF4;ARL3;ARL6;ARMC9;ATP6V1D;BBS4;C2CD3;CCNO;CDC14A;CEP126;CEP162;CEP19;CEP20;CEP70;CFAP184;CFAP221;CFAP43;CFAP47;CFAP53;CFAP54;CFAP58;CIBAR1;CIBAR2;CPLANE1;DNAH5;DNAI2;DNMBP;DYNLT2B;DZIP1;DZIP1L;EHD2;EHD3;FAM161A;FNBP1L;FOXJ1;GALNT11;HOATZ;IFT122;IFT22;IFT56;INTU;IQCB1;KIAA0753;KIF27;KIF3B;MCIDAS;NEK1;NUDT19;OCRL;PCM1;PIBF1;RAB1A;RAB23;RFX3;RILPL2;SNAP29;SNX10;SSX2IP;TBC1D31;TCTN1;TCTN3;TEKT1;TEKT3;TEKT4;TMEM107;TMEM67;TTBK2;TTC21B;TTC39C;TTC8;TXNDC15;UBXN10;UNC119B;USP9X;WDPCP;WDR35
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	8	Reactome: S Phase	5	4	1.0	1.0	1.0	4	ADRM1;AKT2;ANAPC11;ANAPC15;ANAPC2;ANAPC5;CCNE2;CCNH;CDK4;CDKN1B;CDT1;CKS1B;E2F1;E2F4;E2F5;FEN1;FZR1;LIG1;LIN37;LIN54;MAX;MCM5;MCM7;MCM8;ORC2;PCNA;POLD2;POLE2;PSMB4;PSMB5;PSMB6;PSMC4;PSMD13;RBBP4;RBX1;RFC1;RPA1;TFDP1;UBB;UBC;UBE2S
+Reactome_Pathways_2024::S Phase	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::S Phase	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	7	ACD;CHTF18;CTC1;PCNA;POLA1;POLA2;POLD1;POLD2;RFC1;RFC5;TERF2;TINF2
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	9	RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;SARS1;SECISBP2;SEPHS2;UBA52
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	2	1.0	1.0	1.0	2	AXIN1;AXIN2;CARD16;CBFA2T3;CSNK1D;CSNK1E;DDRGK1;DET1;DVL1;GABARAP;GSK3A;HERPUD1;HSPA1A;HSPA1B;KEAP1;NFE2L2;PAQR3;PLK3;PRICKLE1;PSMD10;RAD23A;RBX1;RCHY1;SGTA;SH3RF1;SH3RF2;SIRT1;SIRT2;SOCS5;STUB1;TAF1;TF;TRIB2;TRIB3;USP5;VCP;ZER1
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	11	DNA2;FEN1;LIG1;PCNA;POLA1;POLA2;POLD1;POLD2;RFC1;RFC5;RPA1
+Reactome_Pathways_2024::Lagging Strand Synthesis	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Lagging Strand Synthesis	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	6	AMIGO1;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNF1;KCNG3;KCNH1;KCNH5;KCNJ5;KCNJ6;KCNMA1;KCNN1;KCNQ3;KCNS1;KCNS2;KCNV1;SNAP25
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	5	LIG1;LIG3;PCNA;POLD1;POLD2;POLE2;RFC1;RFC5;RPA1;XRCC1
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	11	ACD;CHTF18;CTC1;DNA2;FEN1;LIG1;PCNA;POLA1;POLA2;POLD1;POLD2;RFC1;RFC5;RPA1;TERF2;TINF2
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	11	EEF1A1;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	2	GO BP: Potassium Ion Transmembrane Transport	9	8	1.0	1.0	1.0	2	KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNF1;KCNG3;KCNS1;KCNS2;KCNV1
+GO_Biological_Process_2025::Action Potential (GO:0001508)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Action Potential (GO:0001508)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	8	ADPRS;APEX1;FEN1;LIG1;PARP1;PCNA;POLD1;POLD2;POLE2;RFC1;RFC5;RPA1
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	2	1.0	1.0	1.0	2	AXIN1;AXIN2;CARD16;CBFA2T3;CSNK1D;CSNK1E;DDRGK1;DET1;DVL1;GABARAP;GSK3A;HERPUD1;HSPA1A;HSPA1B;KEAP1;NFE2L2;PAQR3;PLK3;PRICKLE1;PSMD10;RAD23A;RBX1;RCHY1;SGTA;SH3RF1;SH3RF2;SIRT1;SIRT2;SOCS5;STUB1;TAF1;TF;TRIB2;TRIB3;USP5;VCP;ZER1
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	11	RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::Viral mRNA Translation	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Viral mRNA Translation	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	5	1.0	1.0	1.0	5	AAAS;ALYREF;CASC3;CHTOP;DDX39A;DDX39B;DHX38;EIF4A3;NUP107;NUP133;NUP153;NUP160;NUP188;NUP210;NUP214;NUP54;NUP85;NUP88;NXT1;POLDIP3;POM121;SARNP;SEC13;SLU7;SRSF1;SRSF3;SRSF4;SRSF5;SRSF9;THOC5;THOC6;U2AF2;UPF3B
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	10	APEX1;FEN1;LIG1;PCNA;POLD1;POLD2;POLE2;RFC1;RFC5;RPA1
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	5	1.0	1.0	1.0	5	GABRA2;GABRA4;GABRA5;GABRB3;GABRD;GABRG2;GABRR2
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	11	EEF1A1;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::Peptide Chain Elongation	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Peptide Chain Elongation	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	2	1.0	1.0	1.0	2	FKBP1A;ITGAV;ITGB5;ITGB8;LTBP1;LTBP2;LTBP3;NEDD4L;PMEPA1;PPP1CB;PPP1CC;SMAD3;SMAD7;SMURF2;STRAP;TGFB1;TGFBR1;UBA52;UCHL5;XPO1;ZFYVE9
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	5	1.0	1.0	1.0	3	AAAS;ALYREF;CASC3;CHTOP;CPSF2;DDX39A;DDX39B;DHX38;EIF4A3;NUP107;NUP133;NUP153;NUP160;NUP188;NUP210;NUP214;NUP54;NUP85;NUP88;NXT1;POLDIP3;POM121;SARNP;SEC13;SLU7;SRSF1;SRSF3;SRSF4;SRSF5;SRSF9;SYMPK;THOC5;THOC6;U2AF2;UPF3B;WDR33
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	11	ETF1;GSPT2;PABPC1;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	5	1.0	1.0	1.0	3	ALYREF;CASC3;CHTOP;CLP1;CPSF2;CPSF7;CSTF2T;DDX39A;DDX39B;DHX38;EIF4A3;PABPN1;PCF11;POLDIP3;SARNP;SLU7;SRSF1;SRSF3;SRSF4;SRSF5;SRSF9;SYMPK;THOC5;THOC6;U2AF2;UPF3B;WDR33
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	5	1.0	1.0	1.0	3	ALYREF;CASC3;CHTOP;CLP1;CPSF2;CPSF7;CSTF2T;DDX39A;DDX39B;DHX38;EIF4A3;PABPN1;PCF11;POLDIP3;SARNP;SLU7;SRSF1;SRSF3;SRSF4;SRSF5;SRSF9;SYMPK;THOC5;THOC6;U2AF2;UPF3B;WDR33
+Reactome_Pathways_2024::mRNA 3'-End Processing	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA 3'-End Processing	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	12	GO BP: DNA Modification	3	2	1.0	1.0	1.0	2	MPG;MUTYH;NEIL1;NTHL1;OGG1
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	2	1.0	1.0	1.0	2	CCNC;CDK8;FKBP1A;ITGAV;ITGB5;ITGB8;LTBP1;LTBP2;LTBP3;MAPK1;NEDD4L;PARD3;PMEPA1;PPP1CB;PPP1CC;PRKCZ;SKIL;SMAD3;SMAD7;SMURF2;STRAP;TGFB1;TGFBR1;TGIF1;UBA52;UBE2D1;UCHL5;USP9X;WWTR1;XPO1;ZFYVE9
+Reactome_Pathways_2024::Signaling by TGFB Family Members	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGFB Family Members	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	6	PCNA;POLA1;POLA2;POLD1;POLD2;RFC1;RFC5
+Reactome_Pathways_2024::Leading Strand Synthesis	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Leading Strand Synthesis	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	6	PCNA;POLA1;POLA2;POLD1;POLD2;RFC1;RFC5
+Reactome_Pathways_2024::Polymerase Switching	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Polymerase Switching	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	5	GO BP: Cilium Organization	3	2	1.0	1.0	1.0	2	ABLIM1;ACTR3;AHI1;ALPK3;ARF4;ARL3;ARL6;ARMC9;ATP6V1D;BBS4;C2CD3;CCNO;CDC14A;CEP126;CEP162;CEP19;CEP20;CEP70;CFAP184;CFAP221;CFAP43;CFAP47;CFAP53;CFAP54;CFAP58;CIBAR1;CIBAR2;CPLANE1;DNAH5;DNAI2;DNMBP;DYNLT2B;DZIP1;DZIP1L;EHD2;EHD3;FAM161A;FNBP1L;FOXJ1;GALNT11;HOATZ;IFT122;IFT22;IFT56;INTU;IQCB1;KIAA0753;KIF27;KIF3B;MCIDAS;NEK1;NUDT19;OCRL;PCM1;PIBF1;RAB1A;RAB23;RFX3;RILPL2;SNAP29;SNX10;SSX2IP;TBC1D31;TCTN1;TCTN3;TEKT1;TEKT3;TEKT4;TMEM107;TMEM67;TTBK2;TTC21B;TTC39C;TTC8;TXNDC15;UBXN10;UNC119B;USP9X;WDPCP;WDR35
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	2	1.0	1.0	1.0	2	CCNC;CDK8;FKBP1A;ITGAV;ITGB5;ITGB8;LTBP1;LTBP2;LTBP3;MAPK1;NEDD4L;PARD3;PMEPA1;PPP1CB;PPP1CC;PRKCZ;SKIL;SMAD3;SMAD7;SMURF2;STRAP;TGFB1;TGFBR1;TGIF1;UBA52;UBE2D1;UCHL5;USP9X;WWTR1;XPO1;ZFYVE9
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	8	Reactome: S Phase	5	4	1.0	1.0	1.0	2	ADRM1;ANAPC11;ANAPC15;ANAPC2;ANAPC5;CCNE2;CDT1;FEN1;FZR1;LIG1;MCM5;MCM7;MCM8;ORC2;PCNA;POLD2;POLE2;PSMB4;PSMB5;PSMB6;PSMC4;PSMD13;RBX1;RFC1;RPA1;UBB;UBC;UBE2S
+Reactome_Pathways_2024::Synthesis of DNA	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Synthesis of DNA	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	5	1.0	1.0	1.0	5	GABRA2;GABRA4;GABRA5;GABRB3;GABRD;GABRG2;GABRR2
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	5	1.0	1.0	1.0	5	GABRA2;GABRA4;GABRA5;GABRB3;GABRD;GABRG2;GABRR2
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	7	RPL15;RPL21;RPL23;RPL26;RPL26L1;RPL27;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;UBA52
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	7	RPL15;RPL21;RPL23;RPL26;RPL26L1;RPL27;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;UBA52
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	13	GO CC: Secretory Vesicle	4	3	1.0	1.0	1.0	3	RAB3D;SYT10;SYT13;SYT2;SYT3;SYT4;SYT6
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	9	DNA2;FEN1;LIG1;PCNA;POLA1;POLA2;POLD1;POLD2;RPA1
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	8	ACD;DNA2;FEN1;LIG1;PCNA;POLD1;POLD2;RPA1;TERF2;TINF2
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	11	RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;SARS1;SECISBP2;SEPHS2;UBA52
+Reactome_Pathways_2024::Selenocysteine Synthesis	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Selenocysteine Synthesis	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	13	GO CC: Secretory Vesicle	4	3	1.0	1.0	1.0	3	SYT10;SYT13;SYT2;SYT3;SYT4;SYT6
+Reactome_Pathways_2024::Eukaryotic Translation Termination	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	11	ETF1;GSPT2;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::Eukaryotic Translation Termination	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Eukaryotic Translation Termination	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	9	EIF2S1;EIF2S3;EIF3C;EIF3E;EIF3F;EIF3H;EIF3L;EIF3M;EIF4A2;PABPC1;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS20;RPS27L;RPS29;RPS3A;RPS4X;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	13	1.0	1.0	1.0	6	ACD;CHTF18;CTC1;DNA2;FEN1;LIG1;PCNA;POLA1;POLA2;POLD1;POLD2;RFC1;RFC5;RPA1;TERF2;TINF2
+Reactome_Pathways_2024::Extension of Telomeres	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Extension of Telomeres	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	8	Reactome: S Phase	5	4	1.0	1.0	1.0	2	ADRM1;AKT2;CCNE2;CCNH;CDK1;CDK4;CDKN1B;CDT1;CKS1B;DHFR;E2F1;E2F4;E2F5;HDAC1;LIN54;MCM5;MCM7;MCM8;ORC2;PCNA;POLE2;PSMB4;PSMB5;PSMB6;PSMC4;PSMD13;RBBP4;RPA1;TFDP1;TYMS;UBB;UBC
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	5	1.0	1.0	1.0	2	ALYREF;CASC3;CHTOP;DDX19B;DDX39A;DDX39B;EIF4A3;HNRNPA2B1;NCBP3;NUP107;NUP133;NUP214;NUP85;NUP88;NXT1;RBM15B;SARNP;SRSF3;THOC5;THOC6;UPF1;YTHDC1
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	13	GO CC: Secretory Vesicle	4	3	1.0	1.0	1.0	3	RAB3D;SYT10;SYT13;SYT2;SYT3;SYT4;SYT6
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	5	1.0	1.0	1.0	2	ALYREF;CASC3;CHTOP;DDX19B;DDX39A;DDX39B;EIF4A3;HNRNPA2B1;NCBP3;NUP107;NUP133;NUP214;NUP85;NUP88;NXT1;RBM15B;SARNP;SRSF3;THOC5;THOC6;UPF1;YTHDC1
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	9	EIF3C;EIF3E;EIF3F;EIF3H;EIF3L;EIF3M;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL30;RPL31;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS2;RPS20;RPS25;RPS27L;RPS29;RPS3A;RPS4X;RPS4Y1;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	12	GO BP: DNA Modification	3	2	1.0	1.0	1.0	2	MPG;MUTYH;NEIL1;NTHL1;OGG1
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	8	Reactome: S Phase	5	4	1.0	1.0	1.0	2	ADRM1;AKT2;CCNE2;CCNH;CDK1;CDK4;CDKN1B;CDT1;CKS1B;DHFR;E2F1;E2F4;E2F5;HDAC1;LIN37;LIN54;MAX;MCM5;MCM7;MCM8;ORC2;PCNA;POLE2;PSMB4;PSMB5;PSMB6;PSMC4;PSMD13;RBBP4;RPA1;TFDP1;TYMS;UBB;UBC
+Reactome_Pathways_2024::G1 S Transition	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::G1 S Transition	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	5	1.0	1.0	1.0	4	GABRA2;GABRA4;GABRA5;GABRB3;GABRD;GABRG2
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	8	Reactome: S Phase	5	4	1.0	1.0	1.0	2	ADRM1;ANAPC11;ANAPC15;ANAPC2;ANAPC5;CCNE2;CDT1;FZR1;MCM5;MCM7;MCM8;ORC2;PSMB4;PSMB5;PSMB6;PSMC4;PSMD13;RBX1;UBB;UBC;UBE2S
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	5	1.0	1.0	1.0	5	GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	9	Reactome: Selenoamino Acid Metabolism	12	11	1.0	1.0	1.0	9	EIF2S1;EIF2S3;EIF3C;EIF3E;EIF3F;EIF3H;EIF3L;EIF3M;EIF4A2;RPL14;RPL15;RPL21;RPL22;RPL22L1;RPL23;RPL24;RPL26;RPL26L1;RPL27;RPL27A;RPL35A;RPL39L;RPL4;RPL5;RPL6;RPL7;RPLP0;RPS10;RPS15A;RPS20;RPS27L;RPS29;RPS3A;RPS4X;RPS7;RPSA;UBA52
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	12	GO BP: DNA Modification	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	13	GO CC: Secretory Vesicle	4	3	1.0	1.0	1.0	3	SYT10;SYT13;SYT2;SYT3;SYT4;SYT6
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	2	GO BP: Potassium Ion Transmembrane Transport	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	3	Reactome: Resolution of Abasic Sites (AP Sites)	14	14	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	4	Reactome: Neuronal System	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	5	GO BP: Cilium Organization	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	6	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	7	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	8	Reactome: S Phase	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	9	Reactome: Selenoamino Acid Metabolism	12	12	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	10	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	11	Reactome: TGF-beta Receptor Signaling Activates SMADs	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	12	GO BP: DNA Modification	3	2	1.0	1.0	1.0	2	NEIL1;NTHL1;OGG1
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	13	GO CC: Secretory Vesicle	4	4	0.0	0.0	0.0	0	

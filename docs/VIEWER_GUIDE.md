@@ -16,6 +16,10 @@ In the GSEA overview, each pathway label sits immediately to the right of its ma
 
 Click on a pathway to explore its connections. Click a module heading to isolate its members and internal connections. Hover highlights a pathway, its direct neighbours and their connecting edges; hit targets and the camera stay fixed. Blank background, Escape or Return to modules restores the overview. Module colours identify membership; module-heading leader lines are omitted.
 
+## Additional analyses in the public demos
+
+Each populated demo view includes 500 seeded Louvain runs on its displayed network. Expand **Additional analyses** to show core labels, variable membership, cross-core bridges, or per-pathway coassignment. Display modules remain the original overlap groups. A stable core summarizes repeated clustering on the same graph. In ReHeaT, use **Exploratory context** because the corrected view has no pathways. The build manifest links checksummed analysis tables and settings.
+
 ## Look up the genes shared by two pathways
 
 In maps built with v0.4.2, select a visible link to show both pathways, the similarity score and the complete shared-gene list in the **Shared genes** panel. You can also type into **First pathway** and **Second pathway**, choose both names from the suggestions, and select **Find shared genes**. This works with gene labels switched off and keeps the current map view. If the two displayed pathways have no link, the panel reports that outcome for the current view. It does not test for enrichment or recompute overlap below the display cutoff.

@@ -46,12 +46,57 @@
     "groups": 13
   },
   "outputs": {
-    "index.html": "b42cdee7e787f04b8f63a722eeb8bb6164c0b12a20645718ce48a2c20ce2e179",
-    "map_data.json": "26cc15aa1ca33aa69a702c8286c9990506ce6311f7f3dfa42e153eb5379b922a",
+    "analyses/context/coassignment.tsv": "d20311d7c34dcc12efc4e671e68f602113ebd3e425ba930b17cf1bae315be943",
+    "analyses/context/consensus_cores.tsv": "3e6313bddab94ab29b8881b93b7917a64d8d9da1078d8b7701fad201d03e700d",
+    "analyses/context/consensus_terms.tsv": "776d053b0d48b8c8b1df6523b69f895c3ef990b9b9a8f7232e8d143834afc11b",
+    "analyses/context/membership_core_profiles.tsv": "07394625c3b72661bdfd4b96555aa2a7eede39060f3d7800f6cca8dce48efab1",
+    "analyses/context/membership_evidence.json": "27476a2fe150118a1922ac83bab5f9856d3803db92bec8eb716ff8af34f1bd89",
+    "analyses/context/membership_evidence.tsv": "ddd601a6ce52f4192982dc5522f9cf27083192786c48e2fd3b5562bc06da69e2",
+    "analyses/context/protocol.json": "edee522dcb916d9e9170ade3e49141bafef738f70033aba19bb9e58f7c5ca9fe",
+    "analyses/context/runs.tsv": "2b038733eb83d865550ff8c65a72c0c33be693e33ace110738c2ff5697bd455e",
+    "analyses/fdr/coassignment.tsv": "f2c835a491609b55efba688d7f69d3634acbcea253006a5670738a96df9af759",
+    "analyses/fdr/consensus_cores.tsv": "9603df49d3a843f09df5a94843282524d7d5a850f5e11248d94218839036b95c",
+    "analyses/fdr/consensus_terms.tsv": "d0234d759d6b60d9dcc65c7ee12df986acbd7d425d30da6a3d1ba124bf7e616a",
+    "analyses/fdr/membership_core_profiles.tsv": "f81add369563b8d57b100260c9d3b073c4b9b9ef5925134c794a043eea93db84",
+    "analyses/fdr/membership_evidence.json": "2ca54c546c30752ce974c43aba48e308143eadb74b0ed55a44341c34fdd36a33",
+    "analyses/fdr/membership_evidence.tsv": "c4b687651e4bc7a2ee920ad5a9eb1490951010df0a0b29e4b3940b2caffc27ad",
+    "analyses/fdr/protocol.json": "8a8127d3f63c547bacab6b3cf8cd6e15a234476eaea27a1ac392b41443331715",
+    "analyses/fdr/runs.tsv": "2b7fce8ec1d59695d2392cf4a916778182148418add47d08dc83622ad2aaf4e0",
+    "context.svg": "0f2fc8dfec40c612e9ab7f81b933ad2956bcd481441d861abdfa2f70fb0c00da",
+    "index.html": "a6284ef8c36360c1f76e276fb35f4016f9f1417fa1ab74bc406784bc4d0dcf15",
     "map.svg": "f30f0f8febea97b18ff38f3f9f4b3394e603e3c6453bb0e7d93b4eb7e120be06",
-    "context.svg": "0f2fc8dfec40c612e9ab7f81b933ad2956bcd481441d861abdfa2f70fb0c00da"
+    "map_data.json": "d890de98ae5eb5954ed421b80e9fcdb46c7559479d2385a4a39e8f8c8f20b404"
   },
   "nes_palette": "blue-orange",
   "build_channel": "release",
-  "release_tag": "v0.4.2"
+  "release_tag": "v0.4.2",
+  "demo_processing": {
+    "script": "scripts/publish_demo.py",
+    "membership": {
+      "fdr": {
+        "algorithm": "louvain",
+        "runs": 500,
+        "cutoff": 0.8,
+        "variable_definition": "For a stable-core term, at least one within-core pair has coassignment below one. For a term without a core, at least one pairwise frequency varies across runs. Changes involving only outside terms are reported separately.",
+        "bridge_definition": "At least one qualifying shared-gene edge to a term in each of at least two stable cores, including the own core when applicable. This is graph structure, not uncertain assignment.",
+        "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
+        "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
+        "scope": "Fixed displayed graph for this evidence view",
+        "terms_assessed": 31,
+        "links": 80
+      },
+      "context": {
+        "algorithm": "louvain",
+        "runs": 500,
+        "cutoff": 0.8,
+        "variable_definition": "For a stable-core term, at least one within-core pair has coassignment below one. For a term without a core, at least one pairwise frequency varies across runs. Changes involving only outside terms are reported separately.",
+        "bridge_definition": "At least one qualifying shared-gene edge to a term in each of at least two stable cores, including the own core when applicable. This is graph structure, not uncertain assignment.",
+        "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
+        "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
+        "scope": "Fixed displayed graph for this evidence view",
+        "terms_assessed": 78,
+        "links": 200
+      }
+    }
+  }
 }

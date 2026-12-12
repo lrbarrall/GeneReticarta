@@ -1,0 +1,187 @@
+uid	core	label	terms	compared_terms	mean	minimum	maximum	neighbor_terms	shared_genes
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	ACIN1;ALYREF;BUD13;CASC3;CCDC12;CHERP;CPSF7;CRNKL1;DDX23;DDX39A;DDX39B;DDX42;DDX5;DHX15;DHX38;EIF4A3;FAM50A;FUS;GPATCH1;GPKOW;HNRNPA1;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH2;HNRNPL;HNRNPM;HNRNPU;HTATSF1;IK;LSM2;LSM7;LUC7L3;METTL14;MFAP1;NSRP1;PCBP1;PHF5A;POLR2A;POLR2C;POLR2D;POLR2F;POLR2G;POLR2I;PPIE;PPP1R8;PQBP1;PRKRIP1;PRPF31;PRPF38A;PRPF6;PRPF8;PTBP1;PUF60;RBM10;RBM17;RBM22;RBM39;RBM42;RBM5;RBM7;RBMX;SAP18;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPD3;SNU13;SNW1;SRRM2;SRSF1;SRSF3;SRSF4;SRSF5;SRSF8;SRSF9;STEEP1;TFIP11;TRA2B;TXNL4A;U2AF2;UPF3B;WBP11;WBP4;XAB2;YJU2;ZNF830
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	ACIN1;ALYREF;BUD13;CACTIN;CASC3;CCDC12;CHERP;CRNKL1;CWC27;DDX23;DDX39B;DDX42;DDX5;DHX15;DHX38;DHX9;DNAJC8;EIF4A3;FAM50A;FUS;GPATCH1;GPKOW;HNRNPA1;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH2;HNRNPK;HNRNPL;HNRNPM;HNRNPR;HNRNPU;HTATSF1;IK;ISY1;LSM2;LSM3;LSM7;LUC7L3;MFAP1;NSRP1;PCBP1;PHF5A;PLRG1;POLR2A;POLR2C;POLR2D;POLR2F;POLR2G;POLR2I;PPIE;PPIL2;PPP1R8;PQBP1;PRKRIP1;PRPF19;PRPF31;PRPF38A;PRPF6;PRPF8;PTBP1;PUF60;RBM10;RBM17;RBM22;RBM25;RBM39;RBM42;RBM5;RBM7;RBMX;RNPS1;SAP18;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPB2;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF11;SRSF2;SRSF3;SRSF4;SRSF5;SRSF8;SRSF9;STEEP1;TCERG1;TFIP11;TRA2B;TXNL4A;U2AF2;UPF3B;WBP11;WBP4;XAB2;YJU2;ZNF830
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	BUD13;CACTIN;CASC3;CENATAC;CRNKL1;DDX23;DDX39A;DDX39B;DDX5;DHX15;DHX38;DHX9;EIF4A3;ESS2;GPATCH1;GPKOW;HNRNPA1;HNRNPA1L2;HNRNPA1L3;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH3;HNRNPK;HNRNPM;HNRNPR;HNRNPU;HTATSF1;LSM2;LSM7;METTL14;METTL3;MFAP1;NOVA2;PHF5A;PLRG1;PPIE;PQBP1;PRPF31;PRPF38A;PRPF6;PRPF8;PUF60;RALY;RBM10;RBM17;RBM22;RBM42;RBM5;RBMX;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SFPQ;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF3;SRSF4;SRSF5;SRSF9;TFIP11;TRA2B;TXNL4A;U2AF2;WBP4;XAB2;YTHDC1;ZRSR2
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	ACIN1;ALYREF;BUD13;CACTIN;CASC3;CCDC12;CHERP;CRNKL1;CWC27;DDX23;DDX39B;DDX42;DDX5;DHX15;DHX38;DHX9;DNAJC8;EIF4A3;FAM50A;FUS;GPATCH1;GPKOW;HNRNPA1;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH2;HNRNPK;HNRNPL;HNRNPM;HNRNPR;HNRNPU;HTATSF1;IK;ISY1;LSM2;LSM3;LSM7;LUC7L3;MFAP1;NSRP1;PCBP1;PHF5A;PLRG1;POLR2A;POLR2C;POLR2D;POLR2F;POLR2G;POLR2I;PPIE;PPIL2;PPP1R8;PQBP1;PRKRIP1;PRPF19;PRPF31;PRPF38A;PRPF6;PRPF8;PTBP1;PUF60;RBM10;RBM17;RBM22;RBM25;RBM39;RBM42;RBM5;RBM7;RBMX;RNPS1;SAP18;SART1;SDE2;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPB2;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF11;SRSF2;SRSF3;SRSF4;SRSF5;SRSF8;SRSF9;STEEP1;TCERG1;TFIP11;TRA2B;TXNL4A;U2AF2;UPF3B;WBP11;WBP4;XAB2;YJU2;ZNF830;ZRSR2
+Reactome_Pathways_2024::mRNA Splicing	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::mRNA Splicing	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	2	GO BP: Chemical Synaptic Transmission	5	4	1.0	1.0	1.0	3	AMPH;CACNA1B;CACNB2;CACNB4;CHRFAM7A;CHRNB2;CHRNE;CPLX1;DLGAP2;DTNA;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GAD1;GAD2;GLRA1;GLRB;GPR176;GRIA1;GRIA3;GRIK4;GRIN2A;GRIN2D;GRM7;HAP1;HRH3;HTR1B;HTR1D;HTR2A;HTR2B;HTR2C;HTR5A;HTR7;KCND2;KCND3;KCNK3;KCNN1;KCNQ3;MAPK1;MINK1;MPP3;MTNR1B;NPTX1;NPTX2;NPY5R;NRXN2;PAFAH1B1;PCDHB14;PCDHB16;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PCDHB9;PDE7B;PENK;PPFIA3;PTCHD1;RIT2;SDCBP;SLC32A1;SNAP25;SNCA;SYT1;SYT10;SYT3;SYT6
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	2	GO BP: Chemical Synaptic Transmission	5	4	1.0	1.0	1.0	2	AMPH;CACNA1B;CACNB2;CACNB4;CHRFAM7A;CHRNB2;CHRNE;CPLX1;DTNA;GABRR2;GAD1;GAD2;GLRB;GPR176;GRIA1;GRIK4;GRIN2A;GRM7;HAP1;HRH3;HTR1B;HTR1D;HTR2A;HTR2B;HTR2C;HTR5A;HTR7;KCND2;KCND3;KCNK3;KCNN1;KCNQ3;MAPK1;MINK1;MPP3;MTNR1B;NPTX1;NPTX2;NPY5R;NRXN2;PAFAH1B1;PCDHB14;PCDHB16;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PCDHB9;PDE7B;PENK;PTCHD1;RIT2;SDCBP;SNAP25;SNCA;SYT1;SYT10;SYT3;SYT6
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	ATP1A3;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ13;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;SLC12A1;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	3	1.0	1.0	1.0	3	ADPRS;APEX1;FEN1;LIG1;LIG3;MPG;MUTYH;NEIL1;NTHL1;OGG1;PARP1;PCNA;PNKP;POLD2;POLE2;RFC1;RFC5;RPA1;XRCC1
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	2	GO BP: Chemical Synaptic Transmission	5	4	1.0	1.0	1.0	4	ACHE;ACTN2;ADCY1;ADCY5;ADCY9;ALDH5A1;AP2A1;ARHGEF9;CACNA1B;CACNA2D1;CACNB2;CACNB4;CACNG8;CAMK4;CASK;CHRNA7;CHRNB2;CHRNE;CPLX1;DLGAP2;DNAJC5;EPB41L1;ERBB4;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GAD1;GAD2;GLRA1;GLRA2;GLRB;GNAL;GNB4;GNG12;GNG4;GNG5;GRIA1;GRIA3;GRIK2;GRIK4;GRIN2A;GRIN2D;GRIP1;KCND2;KCND3;KCNJ5;KCNJ6;KCNK3;KCNN1;KCNQ3;KPNA2;KRAS;LRRC7;MAPK1;NBEA;NEFL;NPTN;NRG1;NRXN2;NSF;PPFIA3;PRKAA2;PRKAG2;PRKAR1B;PRKX;RASGRF1;SLC1A7;SLC32A1;SNAP25;STXBP1;SYT1;SYT10;TUBA4B;TUBA8;VAMP2
+Reactome_Pathways_2024::Neuronal System	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	8	CACNB2;GNB4;GNG4;GNG5;GRIK4;GRIN2A;GRIN2D;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND1;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;SNAP25
+Reactome_Pathways_2024::Neuronal System	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	CACNB2;GRIN2A;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ5;KCNK13;KCNK2;KCNK3;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	ANO6;ASIC4;ATP1A3;ATP6AP2;ATP6V1A;ATP6V1D;CACNA1G;CACNB2;GRIN2A;HCN1;HCN3;ITGAV;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ5;KCNK13;KCNK2;KCNK3;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;MCOLN3;RYR3;SCN1B;SCN3B;SCN4B;SCN5A;SCN8A;SLC12A1;SLC24A3;SLC30A1;SLC30A4;SLC31A1;SLC36A1;SLC39A14;SLC41A2;SLC8A1;SLC8A2;SLC9A2;SLC9A8;TRPM3
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	2	ATP1A3;CACNA1G;CACNB2;KCND2;KCND3;KCNK13;KCNK2;KCNK3;RYR3;SCN1B;SCN3B;SCN4B;SCN5A;SCN8A;SLC8A1;SLC8A2
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	5	GO BP: Cilium Movement	3	2	1.0	1.0	1.0	2	CFAP251;CFAP53;CLXN;DNAH11;DNAH14;DNAH2;DNAH3;DNAH5;DNAH9;DNAI2;HYDIN;PIERCE1;PIERCE2;RSPH4A;RSPH9;SPEF1;SPEF2;TEKT1;TEKT3;TEKT4;TEKT5;TTC29
+GO_Biological_Process_2025::Cilium Movement (GO:0003341)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	CACNB2;GRIN2A;GRIN2D;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND1;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ5;KCNK13;KCNK2;KCNK3;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	ANO6;ASIC4;ATP1A3;ATP6AP2;ATP6V1A;ATP6V1D;CACNA1G;CACNB2;GRIN2A;HCN1;HCN3;ITGAV;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ5;KCNK13;KCNK2;KCNK3;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;MCOLN3;RYR3;SCN1B;SCN3B;SCN4B;SCN5A;SCN8A;SLC12A1;SLC24A3;SLC30A1;SLC30A4;SLC31A1;SLC36A1;SLC39A14;SLC41A2;SLC8A1;SLC8A2;SLC9A2;SLC9A8;TRPM3
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	2	ABCC9;ASPH;ATP1A3;ATP2A2;ATP2B4;CACNA1C;CACNA1G;CACNB2;KCND1;KCND2;KCND3;KCNK13;KCNK2;KCNK3;KCNK6;RYR3;SCN11A;SCN1B;SCN3B;SCN4B;SCN5A;SCN8A;SLC8A1;SLC8A2
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	5	GO BP: Cilium Movement	3	2	1.0	1.0	1.0	2	ATP2B4;BBOF1;CABCOCO1;CCDC146;CCDC181;CFAP107;CFAP126;CFAP144;CFAP210;CFAP251;CFAP276;CFAP45;CFAP52;CFAP53;CFAP58;CFAP68;CFAP77;CFAP90;CFAP95;CIMIP2C;CLXN;CUL3;DNAH11;DNAH14;DNAH2;DNAH3;DNAH5;DNAH9;DNAI2;DNAJB13;DRC3;DRC5;DRC9;EFHB;EFHC1;EFHC2;ENKUR;FHAD1;HVCN1;HYDIN;KIF9;MNS1;MORN5;NEK5;NME7;ODF2;PIERCE1;PIERCE2;QRICH2;RIBC2;RPGR;RSPH1;RSPH4A;RSPH9;SAXO2;SPEF1;SPEF2;TEKT1;TEKT3;TEKT4;TEKT5;TTC29
+GO_Cellular_Component_2025::9+2 Motile Cilium (GO:0097729)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	GNB4;GNG4;GNG5;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+Reactome_Pathways_2024::Potassium Channels	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+Reactome_Pathways_2024::Potassium Channels	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	3	1.0	1.0	1.0	3	ACD;ADPRS;APEX1;FEN1;H4C1;LIG1;LIG3;MPG;MUTYH;NEIL1;NTHL1;OGG1;PARP1;PCNA;PNKP;POLD1;POLD2;POLE2;RFC1;RFC5;RPA1;TERF2;TINF2;XRCC1
+Reactome_Pathways_2024::Base Excision Repair	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Base Excision Repair	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Muscle Contraction	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Muscle Contraction	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Muscle Contraction	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	2	ABCC9;ASPH;ATP1A3;ATP2A2;ATP2B4;CACNA1C;CACNA1G;CACNB2;KCND1;KCND2;KCND3;KCNK13;KCNK2;KCNK3;KCNK6;RYR3;SCN11A;SCN1B;SCN3B;SCN4B;SCN5A;SCN8A;SLC8A1;SLC8A2
+Reactome_Pathways_2024::Muscle Contraction	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Muscle Contraction	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Muscle Contraction	6	Reactome: Muscle Contraction	4	3	1.0	1.0	1.0	1	ABCC9;AHCYL1;AKAP9;ASPH;ATP1A3;ATP1B2;ATP2A2;ATP2B1;ATP2B4;CACNA1C;CACNB2;CACNG7;CACNG8;CAMK2D;CES1;CLIC2;FGF13;FGF14;FKBP1B;FXYD7;ITPR1;KCND1;KCND2;KCND3;KCNE3;KCNE5;KCNK13;KCNK2;KCNK3;KCNK6;KCNK9;NPR1;NPR2;ORAI2;RYR2;RYR3;SCN11A;SCN1B;SCN2B;SCN3B;SCN4B;SCN5A;SCN8A;SLC8A1;SLC8A2;STIM1;WWTR1
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH3;KCNH5;KCNJ13;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNS1;KCNS2;KCNV1;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Cardiac Conduction	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Cardiac Conduction	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Cardiac Conduction	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	2	ABCC9;ASPH;ATP1A3;ATP2A2;ATP2B4;CACNA1C;CACNB2;KCND1;KCND2;KCND3;KCNK13;KCNK2;KCNK3;KCNK6;RYR3;SCN11A;SCN1B;SCN3B;SCN4B;SCN5A;SCN8A;SLC8A1;SLC8A2
+Reactome_Pathways_2024::Cardiac Conduction	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Cardiac Conduction	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Cardiac Conduction	6	Reactome: Muscle Contraction	4	3	1.0	1.0	1.0	3	ABCC9;AHCYL1;AKAP9;ASPH;ATP1A3;ATP1B2;ATP2A2;ATP2B1;ATP2B4;CACNA1C;CACNB2;CACNG7;CACNG8;CAMK2D;CES1;CLIC2;FGF13;FGF14;FKBP1B;FXYD7;ITPR1;KCND1;KCND2;KCND3;KCNE3;KCNE5;KCNK13;KCNK2;KCNK3;KCNK6;KCNK9;NPR1;NPR2;ORAI2;RYR2;RYR3;SCN11A;SCN1B;SCN2B;SCN3B;SCN4B;SCN5A;SCN8A;SLC8A1;SLC8A2;STIM1;WWTR1
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	1	AMIGO1;KCNE3;KCNE5;KCNF1;KCNG3;KCNS1;KCNS2;KCNV1
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	6	Reactome: Muscle Contraction	4	3	1.0	1.0	1.0	1	ATP2B4;CACNG7;CACNG8;FGF13;FGF14;FKBP1B;FXYD7;KCNE3;KCNE5;SCN1B;SCN3B;SCN4B;STIM1
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	BUD13;CACTIN;CASC3;CENATAC;CRNKL1;DDX23;DDX39A;DDX39B;DDX5;DHX15;DHX38;EIF4A3;ESS2;GPATCH1;GPKOW;HNRNPA1;HNRNPA1L2;HNRNPA1L3;HNRNPA2B1;HNRNPA3;HNRNPC;HNRNPF;HNRNPH1;HNRNPH3;HNRNPK;HNRNPM;HNRNPR;HNRNPU;HTATSF1;LSM2;LSM7;METTL14;METTL3;MFAP1;NOVA2;PHF5A;PLRG1;PPIE;PRPF31;PRPF38A;PRPF6;PRPF8;RALY;RBM10;RBM22;RBM42;RBM5;RBMX;SART1;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SLU7;SMU1;SNRNP27;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPA1;SNRPB;SNRPD3;SNU13;SNW1;SRRM1;SRRM2;SRSF1;SRSF4;SRSF5;TFIP11;TRA2B;TXNL4A;U2AF2;WBP4;XAB2;YTHDC1;ZRSR2
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	BUD13;CASC3;CENATAC;CPSF7;CRNKL1;DDX23;DDX39A;DDX39B;DDX5;DHX15;DHX38;EIF4A3;ESS2;GPATCH1;GPKOW;HNRNPA1;HNRNPA1L3;HNRNPA2B1;HNRNPC;HNRNPF;HNRNPH1;HNRNPM;HNRNPU;HTATSF1;LSM2;LSM7;METTL14;MFAP1;PHF5A;PPIE;PRPF31;PRPF38A;PRPF6;PRPF8;RALY;RBM10;RBM22;RBM42;RBM5;RBMX;SART1;SF1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SFPQ;SLU7;SMU1;SNRNP35;SNRNP40;SNRNP70;SNRPA;SNRPB;SNRPD3;SNU13;SNW1;SRSF1;SRSF4;SRSF5;SRSF9;TFIP11;TRA2B;TXNL4A;U2AF2;WBP4;XAB2;YTHDC1
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::DNA Repair	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::DNA Repair	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::DNA Repair	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::DNA Repair	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	3	1.0	1.0	1.0	2	ACD;ADPRS;APEX1;FEN1;H4C1;LIG1;LIG3;MPG;MUTYH;NEIL1;NTHL1;OGG1;PARP1;PCNA;PNKP;POLD1;POLD2;POLE2;RFC1;RFC5;RPA1;TERF2;TINF2;XRCC1
+Reactome_Pathways_2024::DNA Repair	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::DNA Repair	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNF1;KCNG3;KCNH1;KCNH5;KCNJ5;KCNJ6;KCNMA1;KCNN1;KCNQ3;KCNS1;KCNS2;KCNV1;SNAP25
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNF1;KCNG3;KCNH1;KCNH5;KCNJ5;KCNJ6;KCNMA1;KCNN1;KCNQ3;KCNS1;KCNS2;KCNV1
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	1	AMIGO1;KCNE3;KCNE5;KCNF1;KCNG3;KCNS1;KCNS2;KCNV1
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	5	GO BP: Cilium Movement	3	2	1.0	1.0	1.0	2	ATP2B4;BBOF1;CABCOCO1;CCDC146;CCDC181;CFAP107;CFAP126;CFAP144;CFAP210;CFAP251;CFAP276;CFAP45;CFAP52;CFAP53;CFAP58;CFAP68;CFAP77;CFAP90;CFAP95;CIMIP2C;CLXN;CUL3;DNAH2;DNAI2;DNAJB13;DRC3;DRC5;DRC9;EFHB;EFHC1;EFHC2;ENKUR;FHAD1;HVCN1;HYDIN;KIF9;MNS1;MORN5;NEK5;NME7;ODF2;PIERCE1;PIERCE2;QRICH2;RIBC2;RPGR;RSPH1;RSPH9;SAXO2;SPEF2;TEKT1;TEKT3;TEKT4;TEKT5;TTC29
+GO_Cellular_Component_2025::Sperm Flagellum (GO:0036126)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	GRIK4;HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCNH3;KCNH5;KCNJ1;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNQ3
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	HCN1;HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCNH3;KCNH5;KCNJ1;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNQ3;MCOLN3
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	1	HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	3	GO BP: Potassium Ion Transmembrane Transport	8	7	1.0	1.0	1.0	7	HCN3;KCNA1;KCNC1;KCNC3;KCND2;KCND3;KCNE3;KCNE5;KCNH1;KCNH3;KCNH5;KCNJ1;KCNJ13;KCNJ5;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	2	GO BP: Chemical Synaptic Transmission	5	4	1.0	1.0	1.0	2	ACTN2;ADCY1;ADCY3;ADCY5;ADCY9;AP2A1;ARHGEF9;CACNG8;CAMK2D;CAMK4;CASK;CHRNA1;CHRNA7;CHRNB2;CHRNE;EPB41L1;ERBB4;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GLRA1;GLRA2;GLRB;GNAL;GNB1;GNB4;GNG12;GNG4;GNG5;GRIA1;GRIA3;GRIK2;GRIK4;GRIN2A;GRIN2D;GRIP1;KCNJ5;KCNJ6;KPNA2;KRAS;LRRC7;MAPK1;NBEA;NEFL;NPTN;NRG1;NSF;PRKAA2;PRKAG2;PRKAR1B;PRKX;RASGRF1;TUBA4B;TUBA8;TUBB2A
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	2	GO BP: Chemical Synaptic Transmission	5	4	1.0	1.0	1.0	3	ACHE;ACTN2;ADCY1;ADCY3;ADCY5;ADCY9;ALDH5A1;AP2A1;ARHGEF9;CACNA1B;CACNA2D1;CACNB2;CACNB4;CACNG8;CAMK2D;CAMK4;CASK;CHRNA1;CHRNA7;CHRNB2;CHRNE;CPLX1;DNAJC5;EPB41L1;ERBB4;GABRA2;GABRA4;GABRA5;GABRB3;GABRG2;GABRR2;GAD1;GAD2;GLRA1;GLRA2;GLRB;GNAL;GNB1;GNB4;GNG12;GNG4;GNG5;GRIA1;GRIA3;GRIK2;GRIK4;GRIN2A;GRIN2D;GRIP1;KCNJ5;KCNJ6;KPNA2;KRAS;LRRC7;MAPK1;NBEA;NEFL;NPTN;NRG1;NSF;PPFIA3;PRKAA2;PRKAG2;PRKAR1B;PRKX;RASGRF1;SLC1A7;SLC32A1;SNAP25;STXBP1;SYT1;TUBA4B;TUBA8;TUBB2A;VAMP2
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	3	1.0	1.0	1.0	2	ACD;FEN1;PCNA;POLD1;POLD2;RPA1;TERF2;TINF2
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	6	1.0	1.0	1.0	6	BUD13;CASC3;CCDC12;CRNKL1;DDX42;DHX15;EIF4A3;HTATSF1;LSM2;LSM7;MFAP1;PHF5A;PPIE;PRPF31;PRPF38A;PRPF6;PRPF8;RBM22;SART1;SF3A2;SF3B1;SF3B3;SF3B4;SF3B6;SMU1;SNRNP40;SNRNP70;SNRPB;SNRPD3;SNU13;SNW1;TFIP11;TXNL4A;U2AF2;WBP4;XAB2;YJU2
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	6	Reactome: Muscle Contraction	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	1	Reactome: Processing of Capped Intron-Containing Pre-mRNA	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	2	GO BP: Chemical Synaptic Transmission	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	3	GO BP: Potassium Ion Transmembrane Transport	8	8	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	4	Reactome: Resolution of Abasic Sites (AP Sites)	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	5	GO BP: Cilium Movement	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Membrane Depolarization During Cardiac Muscle Cell Action Potential (GO:0086012)	6	Reactome: Muscle Contraction	4	3	1.0	1.0	1.0	1	CACNA1C;CACNB2;SCN1B;SCN2B;SCN3B;SCN4B;SCN5A;SLC8A1

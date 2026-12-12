@@ -1,0 +1,2836 @@
+{
+  "R-MMU-5419276": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "P00158",
+          "P00397",
+          "P00416",
+          "P00848",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "P58064",
+          "Q14C51",
+          "Q3TBW2",
+          "Q8BGA9",
+          "Q8BK72",
+          "Q924T2",
+          "Q99N89",
+          "Q9CPX7",
+          "Q9CQE3",
+          "Q9CQF0",
+          "Q9CZU4",
+          "Q9D8P4",
+          "Q9ER88"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "P00158",
+          "P00397",
+          "P00416",
+          "P00848",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "P58064",
+          "Q14C51",
+          "Q3TBW2",
+          "Q8BGA9",
+          "Q8BK72",
+          "Q924T2",
+          "Q99N89",
+          "Q9CPX7",
+          "Q9CQE3",
+          "Q9CQF0",
+          "Q9CZU4",
+          "Q9D8P4",
+          "Q9ER88"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-72766": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "O09061",
+          "P00158",
+          "P00397",
+          "P00416",
+          "P00848",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "P49722",
+          "P58064",
+          "P62984",
+          "Q14C51",
+          "Q3TBW2",
+          "Q8BGA9",
+          "Q8BK72",
+          "Q924T2",
+          "Q99N89",
+          "Q9CPX7",
+          "Q9CQE3",
+          "Q9CQF0",
+          "Q9CZU4",
+          "Q9D8P4",
+          "Q9ER88",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "O09061",
+          "P00158",
+          "P00397",
+          "P00416",
+          "P00848",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "P49722",
+          "P58064",
+          "P62984",
+          "Q14C51",
+          "Q3TBW2",
+          "Q8BGA9",
+          "Q8BK72",
+          "Q924T2",
+          "Q99N89",
+          "Q9CPX7",
+          "Q9CQE3",
+          "Q9CQF0",
+          "Q9CZU4",
+          "Q9D8P4",
+          "Q9ER88",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-9912633": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P97371",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P97371",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-1236978": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P26151",
+          "P49722",
+          "P97371",
+          "Q61830",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P26151",
+          "P49722",
+          "P97371",
+          "Q61830",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-5688426": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-9711123": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "O09061",
+          "P00397",
+          "P00416",
+          "P49722",
+          "P56392",
+          "P56393",
+          "P62984",
+          "Q923D2",
+          "Q9CY64",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9D975",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "O09061",
+          "P00397",
+          "P00416",
+          "P49722",
+          "P56392",
+          "P56393",
+          "P62984",
+          "Q923D2",
+          "Q9CY64",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9D975",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-5610787": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P05214",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P05214",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-9755511": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9D975",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9D975",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-8951664": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q6ZPT1",
+          "Q8BIA4",
+          "Q8BJL1",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q6ZPT1",
+          "Q8BIA4",
+          "Q8BJL1",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-983169": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P26151",
+          "P49722",
+          "P62984",
+          "P97371",
+          "Q61830",
+          "Q6ZPT1",
+          "Q8BIA4",
+          "Q8BJL1",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P26151",
+          "P49722",
+          "P62984",
+          "P97371",
+          "Q61830",
+          "Q6ZPT1",
+          "Q8BIA4",
+          "Q8BJL1",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-3858494": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88942",
+          "P11798",
+          "P49722",
+          "P62984",
+          "P63328",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88942",
+          "P11798",
+          "P49722",
+          "P62984",
+          "P63328",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-5607764": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88942",
+          "P49722",
+          "P62984",
+          "P63328",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88942",
+          "P49722",
+          "P62984",
+          "P63328",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-382556": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "E9Q236",
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "E9Q236",
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-611105": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 5,
+        "shared_genes": [
+          "O35683",
+          "P00158",
+          "P00397",
+          "P00416",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "P56392",
+          "P56393",
+          "Q3THF9",
+          "Q8BPE4",
+          "Q8JZN5",
+          "Q8R033",
+          "Q9CQY9"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 5,
+        "shared_genes": [
+          "O35683",
+          "P00158",
+          "P00397",
+          "P00416",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "P56392",
+          "P56393",
+          "Q3THF9",
+          "Q8BPE4",
+          "Q8JZN5",
+          "Q8R033",
+          "Q9CQY9"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-71291": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-110313": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "P62984",
+          "Q01853"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "P62984",
+          "Q01853"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-68867": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-69275": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P05214",
+          "P49722",
+          "P62984",
+          "P63168",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P05214",
+          "P49722",
+          "P62984",
+          "P63168",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-201681": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q60996",
+          "Q6PD03",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q60996",
+          "Q6PD03",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-5673001": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88653",
+          "P11798",
+          "P49722",
+          "P62984",
+          "Q60996",
+          "Q6PD03",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88653",
+          "P11798",
+          "P49722",
+          "P62984",
+          "Q60996",
+          "Q6PD03",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-9909615": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 22,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-9864848": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "P00397",
+          "P00416",
+          "P56392",
+          "P56393",
+          "Q3THF9",
+          "Q8BPE4"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 3,
+        "shared_genes": [
+          "P00397",
+          "P00416",
+          "P56392",
+          "P56393",
+          "Q3THF9",
+          "Q8BPE4"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-189445": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 1,
+        "shared_genes": [
+          "Q923D2",
+          "Q9CY64"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 1,
+        "shared_genes": [
+          "Q923D2",
+          "Q9CY64"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-2467813": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P05214",
+          "P49722",
+          "P62984",
+          "P63168",
+          "Q60996",
+          "Q6PD03",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P05214",
+          "P49722",
+          "P62984",
+          "P63168",
+          "Q60996",
+          "Q6PD03",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-6799198": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O35683",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "Q8JZN5",
+          "Q8R033",
+          "Q9CQY9"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O35683",
+          "P03888",
+          "P03899",
+          "P03911",
+          "P03921",
+          "Q8JZN5",
+          "Q8R033",
+          "Q9CQY9"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-5693606": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-9707564": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 1,
+    "variable": false,
+    "graph_bridge": false,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 4,
+        "shared_genes": [
+          "P00397",
+          "P00416",
+          "P56392",
+          "P56393",
+          "Q923D2",
+          "Q9CY64"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 7,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 4,
+        "shared_genes": [
+          "P00397",
+          "P00416",
+          "P56392",
+          "P56393",
+          "Q923D2",
+          "Q9CY64"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 23,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 0,
+        "shared_genes": []
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Mitochondrial translation termination",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-450531": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-6807070": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88653",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "O88653",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-382551": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 1,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "E9Q236",
+          "O09061",
+          "P11798",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 1,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "E9Q236",
+          "O09061",
+          "P11798",
+          "P49722",
+          "P62984",
+          "Q01853",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  },
+  "R-MMU-453279": {
+    "state": "stable_core",
+    "assessed": true,
+    "core": 2,
+    "variable": false,
+    "graph_bridge": true,
+    "any_pair_variation": false,
+    "linked_cores": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "profile": [
+      {
+        "core": 1,
+        "label": "Reactome: Mitochondrial translation termination",
+        "terms": 8,
+        "compared_terms": 8,
+        "mean": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "neighbor_terms": 2,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      },
+      {
+        "core": 2,
+        "label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+        "terms": 23,
+        "compared_terms": 22,
+        "mean": 1.0,
+        "minimum": 1.0,
+        "maximum": 1.0,
+        "neighbor_terms": 21,
+        "shared_genes": [
+          "O09061",
+          "P49722",
+          "P62984",
+          "Q9R1P0",
+          "Q9R1P1",
+          "Q9R1P4",
+          "Q9Z2U0",
+          "Q9Z2U1"
+        ]
+      }
+    ],
+    "within_mean": 1.0,
+    "within_minimum": 1.0,
+    "retention_frequency": 1.0,
+    "core_label": "Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation",
+    "algorithm": "louvain",
+    "runs": 500,
+    "seed_start": 149,
+    "seed_end": 648,
+    "cutoff": 0.8,
+    "scope": "Fixed displayed graph for this evidence view"
+  }
+}

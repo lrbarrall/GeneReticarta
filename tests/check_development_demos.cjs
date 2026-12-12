@@ -1,4 +1,4 @@
-/* Verify the two public Pages examples from a local directory or HTTPS. */
+/* Verify the public Pages examples from a local directory or HTTPS. */
 const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
 const fs = require('node:fs/promises');
@@ -11,7 +11,8 @@ const root = base.startsWith('https://') ? new URL(base.replace(/\/?$/, '/')) :
   pathToFileURL(path.resolve(base)+path.sep);
 const expected = {
   caudate:{fdr:[31,80],context:[78,200]},
-  reheat:{fdr:[0,0],context:[96,201]}
+  reheat:{fdr:[0,0],context:[96,201]},
+  proteomics:{fdr:[80,2860],context:[31,289]}
 };
 const viewKeys = Object.keys(expected);
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -24,8 +25,9 @@ async function read(relative){
   return Buffer.from(await response.arrayBuffer());
 }
 
-async function verifyView(page, mode, graph, dimensions){
-  await page.locator('#view-'+mode).click();
+async function verifyView(page, mode, graph, dimensions, name){
+  const tab=page.locator('#view-'+mode);
+  if(await tab.getAttribute('aria-pressed')!=='true')await tab.click();
   const frame=page.frameLocator('#map-frame');
   const svg=frame.locator('#network');
   await svg.waitFor({state:'attached'});
@@ -35,6 +37,15 @@ async function verifyView(page, mode, graph, dimensions){
   assert.deepEqual(counts,dimensions);
   assert.equal(await svg.locator('.edge-gene-label').count(),0);
   if(!graph.edges.length)return;
+  const analysis=await frame.locator('#figure-data').evaluate(el=>JSON.parse(el.textContent));
+  assert.equal(analysis.meta.membership.runs,500);
+  assert.ok(analysis.nodes.every(node=>node.membership.assessed));
+  assert.ok(analysis.edges.every(edge=>Number.isFinite(edge.coassignment)));
+  await frame.locator('#membership-options > summary').click();
+  await frame.locator('#membership-labels').check();
+  await frame.locator('#membership-variability').check();
+  await frame.locator('#membership-bridges').check();
+  await frame.locator('#membership-details').check();
   const edge=graph.edges[0];
   const genes=edge.shared_gene_symbols.replaceAll(';',', ');
   const line=svg.locator('.edge[data-index="0"]');
@@ -52,6 +63,13 @@ async function verifyView(page, mode, graph, dimensions){
   await frame.locator('#details tbody tr').first().waitFor();
   await frame.locator('#gene-label-toggle').click();
   const related=graph.edges.filter(e=>e.source===edge.source||e.target===edge.source);
+  const visibleLabels=()=>svg.locator('.label-group[data-id]').evaluateAll(groups=>groups.filter(
+    group=>getComputedStyle(group).visibility==='visible').map(group=>group.dataset.id).sort());
+  const neighborhood=[...new Set(related.flatMap(e=>[e.source,e.target]))].sort();
+  assert.deepEqual(await visibleLabels(),neighborhood);
+  await frame.locator('.membership-box').waitFor();
+  assert.ok((await frame.locator('.membership-box').textContent()).includes('500 louvain runs'));
+  await frame.locator('#membership-clear').click();
   assert.equal(await svg.locator('.edge-gene-label').count(),related.length);
   await frame.locator('#gene-label-toggle').click();
   assert.equal(await svg.locator('.edge-gene-label').count(),0);
@@ -60,9 +78,11 @@ async function verifyView(page, mode, graph, dimensions){
   const a=graph.nodes.find(n=>n.id===edge.source);
   await svg.locator(`.module-label[data-module="${a.module}"]`).dispatchEvent('click',{bubbles:true});
   await frame.locator('#details tbody tr').first().waitFor();
+  assert.deepEqual(await visibleLabels(),graph.nodes.filter(n=>n.module===a.module).map(n=>n.id).sort());
   await frame.locator('#reset').click();
+  assert.equal((await visibleLabels()).length,graph.nodes.length);
 
-  if(browserName==='chromium'){
+  if(browserName==='chromium' && (name!=='proteomics'||mode==='context')){
     const download=page.waitForEvent('download',{timeout:20000});
     await frame.locator('#download-view-pdf').click();
     const pdf=await download;
@@ -94,16 +114,24 @@ async function verifyView(page, mode, graph, dimensions){
       });
       const page=await context.newPage();
       page.on('pageerror',error=>errors.push(String(error)));
-      await page.goto(new URL(root.protocol==='file:'?name+'/index.html':name+'/',root).href);
-      for(const [mode,count] of Object.entries(expected[name])){
-        await verifyView(page,mode,map.views[mode],count);
+      const extension=root.protocol==='file:'?'index.html':'';
+      const initial=name==='proteomics'?'#context':'';
+      await page.goto(new URL(name+'/'+extension+initial,root).href);
+      if(name==='proteomics'){
+        assert.equal(await page.locator('#view-context').getAttribute('aria-pressed'),'true');
+        await page.frameLocator('#map-frame').locator('#network').waitFor({state:'attached'});
       }
-      await page.locator('#view-other').click();
-      await page.locator('#other-pathways').waitFor();
-      assert.equal(await page.locator('#other-pathways tbody tr').count(),name==='caudate'?14:0);
+      for(const [mode,count] of Object.entries(expected[name])){
+        await verifyView(page,mode,map.views[mode],count,name);
+      }
+      if(name!=='proteomics'){
+        await page.locator('#view-other').click();
+        await page.locator('#other-pathways').waitFor();
+        assert.equal(await page.locator('#other-pathways tbody tr').count(),name==='caudate'?14:0);
+      }
       assert.deepEqual(errors,[]);
       assert.deepEqual(external,[]);
-      console.log(browserName,root.href,name,'checksums, tabs, genes, focuses and Reset passed');
+      console.log(browserName,root.href,name,'checksums, tabs, genes, focus, Reset and analyses passed');
       await context.close();
     }
   }finally{await browser.close();}

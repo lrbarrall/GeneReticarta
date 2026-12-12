@@ -1,0 +1,14 @@
+stable_core	term_count	representative_uid	label	min_pairwise_coassignment
+1	7	Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	Reactome: Processing of Capped Intron-Containing Pre-mRNA	1
+2	9	GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP: Potassium Ion Transmembrane Transport	1
+3	14	Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	Reactome: Resolution of Abasic Sites (AP Sites)	1
+4	3	Reactome_Pathways_2024::Neuronal System	Reactome: Neuronal System	1
+5	3	GO_Biological_Process_2025::Cilium Organization (GO:0044782)	GO BP: Cilium Organization	1
+6	3	GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	GO BP: Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	1
+7	6	GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	GO MF: Transmitter-Gated Monoatomic Ion Channel Activity	1
+8	5	Reactome_Pathways_2024::S Phase	Reactome: S Phase	1
+9	12	Reactome_Pathways_2024::Selenoamino Acid Metabolism	Reactome: Selenoamino Acid Metabolism	1
+10	6	Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	Reactome: Transport of Mature mRNA Derived From an Intron-Containing Transcript	1
+11	3	Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	Reactome: TGF-beta Receptor Signaling Activates SMADs	1
+12	3	GO_Biological_Process_2025::DNA Modification (GO:0006304)	GO BP: DNA Modification	1
+13	4	GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	GO CC: Secretory Vesicle	1

@@ -1,0 +1,79 @@
+uid	source	term	q_global	pvalue	stable_core	retention_frequency	within_core_coassignment	best_core_coassignment	consensus_assessed
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	Reactome	Processing of Capped Intron-Containing Pre-mRNA	4.93349626137359e-06	8.20198879696358e-10	1	1	1	1	TRUE
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	Reactome	mRNA Splicing - Major Pathway	3.17400479353587e-05	1.05536318987061e-08	1	1	1	1	TRUE
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	GO BP	mRNA Splicing, via Spliceosome	8.69961750571882e-05	4.65646710346859e-08	1	1	1	1	TRUE
+Reactome_Pathways_2024::mRNA Splicing	Reactome	mRNA Splicing	8.69961750571882e-05	5.78528179931426e-08	1	1	1	1	TRUE
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP	Potassium Ion Transmembrane Transport	0.000294982224469227	3.92328810599138e-07	2	1	1	1	TRUE
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	Reactome	Resolution of Abasic Sites (AP Sites)	0.000529611061464019	7.92435503437436e-07	3	1	1	1	TRUE
+Reactome_Pathways_2024::Neuronal System	Reactome	Neuronal System	0.00063849002266297	1.09507558756284e-06	4	1	1	1	TRUE
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	GO BP	Inorganic Cation Transmembrane Transport	0.00138034291718589	2.75380133104417e-06	2	1	1	1	TRUE
+Reactome_Pathways_2024::Potassium Channels	Reactome	Potassium Channels	0.00211744031021856	5.98445307958696e-06	2	1	1	1	TRUE
+Reactome_Pathways_2024::Base Excision Repair	Reactome	Base Excision Repair	0.00307018998854607	9.18760096323015e-06	3	1	1	1	TRUE
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	GO BP	Potassium Ion Transport	0.00311793117269452	1.10284673520798e-05	2	1	1	1	TRUE
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	GO BP	RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile	0.00411135351601307	1.64044030564113e-05	1	1	1	1	TRUE
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	GO BP	mRNA Processing	0.0187383858505786	8.61381472475969e-05	1	1	1	1	TRUE
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	GO CC	Voltage-Gated Potassium Channel Complex	0.0219077223265317	0.000112907629613048	2	1	1	1	TRUE
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	GO MF	Potassium Channel Activity	0.0258718481641241	0.00014624153575731	2	1	1	1	TRUE
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	GO MF	Voltage-Gated Potassium Channel Activity	0.027131247273893	0.000157870931768288	2	1	1	1	TRUE
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	Reactome	Neurotransmitter Receptors and Postsynaptic Signal Transmission	0.0345023651137514	0.000212233999868462	4	1	1	1	TRUE
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	GO BP	Cilium Organization	0.0438247207231771	0.00030600802499974	5	1	1	1	TRUE
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	Reactome	Transmission Across Chemical Synapses	0.0453934526794917	0.000328976240829625	4	1	1	1	TRUE
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	Reactome	Removal of the Flap Intermediate From the C-strand	0.0453934526794917	0.000345810839511264	3	1	1	1	TRUE
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	GO CC	U2-type Spliceosomal Complex	0.0453934526794917	0.000347148599045157	1	1	1	1	TRUE
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	GO BP	Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process	0.0486825830526167	0.000396582970835947	6	1	1	1	TRUE
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	GO MF	Transmitter-Gated Monoatomic Ion Channel Activity	0.0524161331090575	0.000435711829667976	7	1	1	1	TRUE
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	GO BP	Cilium Assembly	0.0588429534353024	0.000518483213976896	5	1	1	1	TRUE
+Reactome_Pathways_2024::S Phase	Reactome	S Phase	0.0620075145153197	0.000561675207025032	8	1	1	1	TRUE
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	Reactome	Polymerase Switching on the C-strand of the Telomere	0.0627092631531647	0.000594252369032484	3	1	1	1	TRUE
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	Reactome	Selenoamino Acid Metabolism	0.0645271985907348	0.000634770568963978	9	1	1	1	TRUE
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	GO BP	Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process	0.0672624487888336	0.000726859380095459	6	1	1	1	TRUE
+Reactome_Pathways_2024::Lagging Strand Synthesis	Reactome	Lagging Strand Synthesis	0.068038868044531	0.000757872678135258	3	1	1	1	TRUE
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	GO CC	Potassium Channel Complex	0.0707489476544504	0.000802642875068576	2	1	1	1	TRUE
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	Reactome	Gap-filling DNA Repair Synthesis and Ligation in GG-NER	0.0710581422841616	0.000899860202832071	3	1	1	1	TRUE
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	Reactome	Telomere C-strand (Lagging Strand) Synthesis	0.0716785265506331	0.000941413731920202	3	1	1	1	TRUE
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	Reactome	Eukaryotic Translation Elongation	0.0798682646920653	0.00107659717732464	9	1	1	1	TRUE
+GO_Biological_Process_2025::Action Potential (GO:0001508)	GO BP	Action Potential	0.0808101899278339	0.00111508657755781	2	1	1	1	TRUE
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	Reactome	Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	0.0846023406108489	0.00119349033011842	3	1	1	1	TRUE
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	GO BP	Positive Regulation of Proteasomal Protein Catabolic Process	0.0846023406108489	0.00120960952494314	6	1	1	1	TRUE
+Reactome_Pathways_2024::Viral mRNA Translation	Reactome	Viral mRNA Translation	0.104278028811752	0.00165803353455087	9	1	1	1	TRUE
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	Reactome	Transport of Mature mRNA Derived From an Intron-Containing Transcript	0.105592339825648	0.00170281911273281	10	1	1	1	TRUE
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	Reactome	PCNA-Dependent Long Patch Base Excision Repair	0.113472985397674	0.00192423017631966	3	1	1	1	TRUE
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	GO MF	GABA Receptor Activity	0.121006424041349	0.00210262008871834	7	1	1	1	TRUE
+Reactome_Pathways_2024::Peptide Chain Elongation	Reactome	Peptide Chain Elongation	0.123034575716586	0.0021681903617553	9	1	1	1	TRUE
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	Reactome	TGF-beta Receptor Signaling Activates SMADs	0.129740571695833	0.00245531458097155	11	1	1	1	TRUE
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	Reactome	Transport of Mature Transcript to Cytoplasm	0.137914831673426	0.00277434657231664	10	1	1	1	TRUE
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	Reactome	Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	0.140776328834181	0.00290212215718013	9	1	1	1	TRUE
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	Reactome	RNA Polymerase II Transcription Termination	0.143092005266396	0.00297364931975054	10	1	1	1	TRUE
+Reactome_Pathways_2024::mRNA 3'-End Processing	Reactome	mRNA 3'-End Processing	0.143856082873629	0.00301344413002116	10	1	1	1	TRUE
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	GO BP	DNA Modification	0.144118970216572	0.00306593275975905	12	1	1	1	TRUE
+Reactome_Pathways_2024::Signaling by TGFB Family Members	Reactome	Signaling by TGFB Family Members	0.146702232552457	0.00317062181742633	11	1	1	1	TRUE
+Reactome_Pathways_2024::Leading Strand Synthesis	Reactome	Leading Strand Synthesis	0.150771181932707	0.00353674921225463	3	1	1	1	TRUE
+Reactome_Pathways_2024::Polymerase Switching	Reactome	Polymerase Switching	0.150771181932707	0.00353674921225463	3	1	1	1	TRUE
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	GO BP	Plasma Membrane Bounded Cell Projection Assembly	0.157795203008044	0.00394258738522746	5	1	1	1	TRUE
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	Reactome	Signaling by TGF-beta Receptor Complex	0.157795203008044	0.00399896766604955	11	1	1	1	TRUE
+Reactome_Pathways_2024::Synthesis of DNA	Reactome	Synthesis of DNA	0.160627773959813	0.00414570627250396	8	1	1	1	TRUE
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	GO CC	GABA-A Receptor Complex	0.171852059716123	0.00477853988690357	7	1	1	1	TRUE
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	GO MF	GABA-A Receptor Activity	0.171852059716123	0.00477853988690357	7	1	1	1	TRUE
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	GO CC	Large Ribosomal Subunit	0.171852059716123	0.00482842861047795	9	1	1	1	TRUE
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	GO CC	Cytosolic Large Ribosomal Subunit	0.174155207500247	0.00495785040828457	9	1	1	1	TRUE
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	GO CC	Secretory Vesicle	0.174155207500247	0.00497536919881448	13	1	1	1	TRUE
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	Reactome	Processive Synthesis on the Lagging Strand	0.174155207500247	0.00498322932940436	3	1	1	1	TRUE
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	Reactome	Processive Synthesis on the C-strand of the Telomere	0.174155207500247	0.00500895276767126	3	1	1	1	TRUE
+Reactome_Pathways_2024::Selenocysteine Synthesis	Reactome	Selenocysteine Synthesis	0.179040352591045	0.005179222169716	9	1	1	1	TRUE
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	GO MF	Calcium Ion Sensor Activity	0.181095891880511	0.00537198168458346	13	1	1	1	TRUE
+Reactome_Pathways_2024::Eukaryotic Translation Termination	Reactome	Eukaryotic Translation Termination	0.181095891880511	0.00544943581552327	9	1	1	1	TRUE
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	Reactome	L13a-mediated Translational Silencing of Ceruloplasmin Expression	0.181439356403936	0.00552801434762115	9	1	1	1	TRUE
+Reactome_Pathways_2024::Extension of Telomeres	Reactome	Extension of Telomeres	0.181439356403936	0.00556431415060544	3	1	1	1	TRUE
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	Reactome	Mitotic G1 Phase and G1 S Transition	0.190793473166809	0.00596328727437409	8	1	1	1	TRUE
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	GO BP	mRNA Transport	0.193876820152386	0.0062199425145647	10	1	1	1	TRUE
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	GO BP	Regulation of Regulated Secretory Pathway	0.193876820152386	0.00622081900073323	13	1	1	1	TRUE
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	GO BP	mRNA Export From Nucleus	0.200994862342591	0.00670812171057584	10	1	1	1	TRUE
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	Reactome	Formation of a Pool of Free 40S Subunits	0.200994862342591	0.00680568534215264	9	1	1	1	TRUE
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	GO BP	Base-Excision Repair, AP Site Formation	0.200994862342591	0.00682517941832625	12	1	1	1	TRUE
+Reactome_Pathways_2024::G1 S Transition	Reactome	G1 S Transition	0.200994862342591	0.00693364529336157	8	1	1	1	TRUE
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	GO BP	Synaptic Transmission, GABAergic	0.202873514520313	0.00714499518332343	7	1	1	1	TRUE
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	Reactome	Switching of Origins to a Post-Replicative State	0.202873514520313	0.00715032170877912	8	1	1	1	TRUE
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	GO MF	GABA-gated Chloride Ion Channel Activity	0.203912509810843	0.00722084199330168	7	1	1	1	TRUE
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	Reactome	GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	0.214566663903057	0.00784873354591314	9	1	1	1	TRUE
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	GO BP	Regulation of Calcium Ion-Dependent Exocytosis	0.223008872686581	0.00839529987798298	13	1	1	1	TRUE
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	GO BP	Pyrimidine Deoxyribonucleotide Catabolic Process	0.224899295503672	0.00898385806024352	12	1	1	1	TRUE

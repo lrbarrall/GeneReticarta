@@ -1,0 +1,7 @@
+stable_core	term_count	representative_uid	label	min_pairwise_coassignment
+1	7	Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	Reactome: Processing of Capped Intron-Containing Pre-mRNA	1
+2	5	GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	GO BP: Chemical Synaptic Transmission	1
+3	8	GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP: Potassium Ion Transmembrane Transport	1
+4	4	Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	Reactome: Resolution of Abasic Sites (AP Sites)	1
+5	3	GO_Biological_Process_2025::Cilium Movement (GO:0003341)	GO BP: Cilium Movement	1
+6	4	Reactome_Pathways_2024::Muscle Contraction	Reactome: Muscle Contraction	1

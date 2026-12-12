@@ -1,0 +1,79 @@
+uid	state	core	variable	graph_bridge	within_mean	within_minimum	retention_frequency	algorithm	runs	cutoff
+Reactome_Pathways_2024::Processing of Capped Intron-Containing Pre-mRNA	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::mRNA Splicing - Major Pathway	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::mRNA Splicing, via Spliceosome (GO:0000398)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::mRNA Splicing	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Resolution of Abasic Sites (AP Sites)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Neuronal System	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Inorganic Cation Transmembrane Transport (GO:0098662)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Potassium Channels	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Base Excision Repair	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::RNA Splicing, via Transesterification Reactions With Bulged Adenosine as Nucleophile (GO:0000377)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::mRNA Processing (GO:0006397)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Potassium Channel Activity (GO:0005267)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Cilium Organization (GO:0044782)	stable_core	5	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Transmission Across Chemical Synapses	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Removal of the Flap Intermediate From the C-strand	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::U2-type Spliceosomal Complex (GO:0005684)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Ubiquitin-Dependent Protein Catabolic Process (GO:0032436)	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Transmitter-Gated Monoatomic Ion Channel Activity (GO:0022824)	stable_core	7	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Cilium Assembly (GO:0060271)	stable_core	5	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::S Phase	stable_core	8	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Polymerase Switching on the C-strand of the Telomere	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Selenoamino Acid Metabolism	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Positive Regulation of Ubiquitin-Dependent Protein Catabolic Process (GO:2000060)	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Lagging Strand Synthesis	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Potassium Channel Complex (GO:0034705)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Gap-filling DNA Repair Synthesis and Ligation in GG-NER	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Telomere C-strand (Lagging Strand) Synthesis	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Eukaryotic Translation Elongation	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Action Potential (GO:0001508)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Resolution of AP Sites via the Multiple-Nucleotide Patch Replacement Pathway	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Positive Regulation of Proteasomal Protein Catabolic Process (GO:1901800)	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Viral mRNA Translation	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Transport of Mature mRNA Derived From an Intron-Containing Transcript	stable_core	10	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::PCNA-Dependent Long Patch Base Excision Repair	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::GABA Receptor Activity (GO:0016917)	stable_core	7	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Peptide Chain Elongation	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::TGF-beta Receptor Signaling Activates SMADs	stable_core	11	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Transport of Mature Transcript to Cytoplasm	stable_core	10	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Nonsense Mediated Decay (NMD) Independent of the Exon Junction Complex (EJC)	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::RNA Polymerase II Transcription Termination	stable_core	10	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::mRNA 3'-End Processing	stable_core	10	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::DNA Modification (GO:0006304)	stable_core	12	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Signaling by TGFB Family Members	stable_core	11	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Leading Strand Synthesis	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Polymerase Switching	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Plasma Membrane Bounded Cell Projection Assembly (GO:0120031)	stable_core	5	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Signaling by TGF-beta Receptor Complex	stable_core	11	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Synthesis of DNA	stable_core	8	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::GABA-A Receptor Complex (GO:1902711)	stable_core	7	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::GABA-A Receptor Activity (GO:0004890)	stable_core	7	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Large Ribosomal Subunit (GO:0015934)	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Cytosolic Large Ribosomal Subunit (GO:0022625)	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Secretory Vesicle (GO:0099503)	stable_core	13	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Processive Synthesis on the Lagging Strand	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Processive Synthesis on the C-strand of the Telomere	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Selenocysteine Synthesis	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Calcium Ion Sensor Activity (GO:0061891)	stable_core	13	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Eukaryotic Translation Termination	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::L13a-mediated Translational Silencing of Ceruloplasmin Expression	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Extension of Telomeres	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Mitotic G1 Phase and G1 S Transition	stable_core	8	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::mRNA Transport (GO:0051028)	stable_core	10	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	stable_core	13	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::mRNA Export From Nucleus (GO:0006406)	stable_core	10	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Formation of a Pool of Free 40S Subunits	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Base-Excision Repair, AP Site Formation (GO:0006285)	stable_core	12	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::G1 S Transition	stable_core	8	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Synaptic Transmission, GABAergic (GO:0051932)	stable_core	7	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Switching of Origins to a Post-Replicative State	stable_core	8	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::GABA-gated Chloride Ion Channel Activity (GO:0022851)	stable_core	7	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::GTP Hydrolysis and Joining of the 60S Ribosomal Subunit	stable_core	9	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Regulation of Calcium Ion-Dependent Exocytosis (GO:0017158)	stable_core	13	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Pyrimidine Deoxyribonucleotide Catabolic Process (GO:0009223)	stable_core	12	False	False	1.0	1.0	1.0	louvain	500	0.8

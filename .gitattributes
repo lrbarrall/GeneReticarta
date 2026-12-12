@@ -4,5 +4,8 @@ examples/caudate/gsea_results.tsv -text
 examples/make_your_own_map/sets.tsv -text whitespace=cr-at-eol
 docs/caudate/** -text
 docs/reheat/** -text
+docs/proteomics/** -text
 software/engine/build_interactive_enrichment_map/assets/vendor/** -text -whitespace
 software/engine/build_interactive_enrichment_map/sharing.py -text -whitespace
+# Generated analysis TSVs preserve empty final fields and original line endings.
+docs/**/analyses/**/*.tsv -text whitespace=-blank-at-eol

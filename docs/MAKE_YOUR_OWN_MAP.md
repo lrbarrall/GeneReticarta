@@ -152,7 +152,7 @@ Expect 31 corrected pathways, 80 links and four connected groups. The separate t
 
 ## Share your map
 
-Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. To make all build-manifest checksums independently verifiable, publish `provenance.json`, `map_data.json`, `map.svg` and `context.svg` alongside the viewer. The public demos publish all four files listed in each manifest. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
+Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. To make all build-manifest checksums independently verifiable, publish `provenance.json`, `map_data.json`, `map.svg` and `context.svg` alongside the viewer. The public demos publish the viewer, map data, SVGs and the saved clustering tables listed in their manifests. Run `python scripts/publish_demo.py OUTPUT DEMO_OUTPUT` to add the fixed-graph analysis to a v0.4.2 map built with Jaccard links. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
 
 ## Cite the tool
 

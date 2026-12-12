@@ -1,0 +1,16 @@
+{
+  "algorithm": "louvain",
+  "runs": 500,
+  "seed_start": 149,
+  "seed_end": 648,
+  "coassignment_cutoff": 0.8,
+  "consensus": "Complete-linkage on 1-coassignment, cut at 0.2 by default; split by original-graph connectivity; cores need >= configured min_module_terms. Unassigned terms are uncertain, not negative biological findings.",
+  "scope": "Fixed pre-module representative graph; excluded terms are individual singletons for coassignment and ARI. No biological validation or enrichment significance is assigned.",
+  "pre_module_terms": 80,
+  "pre_module_edges": 2860,
+  "stable_cores": 4,
+  "stable_core_terms": 80,
+  "reference_retained_uids": ["R-MMU-5419276", "R-MMU-5368287", "R-MMU-72766", "R-MMU-9912633", "R-MMU-1236978", "R-MMU-9907900", "R-MMU-1236975", "R-MMU-1236974", "R-MMU-5688426", "R-MMU-5358346", "R-MMU-9759194", "R-MMU-349425", "R-MMU-69541", "R-MMU-69563", "R-MMU-69580", "R-MMU-9932298", "R-MMU-195253", "R-MMU-9711123", "R-MMU-8878166", "R-MMU-4641257", "R-MMU-75815", "R-MMU-9909396", "R-MMU-8854050", "R-MMU-1168372", "R-MMU-5610787", "R-MMU-5389840", "R-MMU-8939902", "R-MMU-8941858", "R-MMU-9762114", "R-MMU-9974237", "R-MMU-9755511", "R-MMU-187577", "R-MMU-4641258", "R-MMU-5610780", "R-MMU-9937383", "R-MMU-5689880", "R-MMU-8951664", "R-MMU-983169", "R-MMU-9931269", "R-MMU-4608870", "R-MMU-9929356", "R-MMU-5358351", "R-MMU-983168", "R-MMU-8852276", "R-MMU-450408", "R-MMU-5607761", "R-MMU-5610785", "R-MMU-5676590", "R-MMU-350562", "R-MMU-69601", "R-MMU-69613", "R-MMU-69615", "R-MMU-9929491", "R-MMU-5689603", "R-MMU-5658442", "R-MMU-5668541", "R-MMU-8939236", "R-MMU-3858494", "R-MMU-1234176", "R-MMU-69202", "R-MMU-69656", "R-MMU-174084", "R-MMU-174154", "R-MMU-174178", "R-MMU-5607764", "R-MMU-351202", "R-MMU-382556", "R-MMU-5687128", "R-MMU-68949", "R-MMU-69017", "R-MMU-1169091", "R-MMU-1234174", "R-MMU-174184", "R-MMU-176409", "R-MMU-176814", "R-MMU-179419", "R-MMU-5632684", "R-MMU-8878159", "R-MMU-8948751", "R-MMU-9766229"],
+  "R": "R version 4.6.1 (2026-06-24)",
+  "igraph": "2.3.3"
+}
