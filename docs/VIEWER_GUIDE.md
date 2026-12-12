@@ -22,9 +22,9 @@ Each populated demo view includes 500 seeded Louvain runs on its displayed netwo
 
 ## Look up the genes shared by two pathways
 
-In maps built with v0.4.2, select a visible link to show both pathways, the similarity score and the complete shared-gene list in the **Shared genes** panel. You can also type into **First pathway** and **Second pathway**, choose both names from the suggestions, and select **Find shared genes**. This works with gene labels switched off and keeps the current map view. If the two displayed pathways have no link, the panel reports that outcome for the current view. It does not test for enrichment or recompute overlap below the display cutoff.
+In the public demos, select a visible link to open **Shared genes** in the top-right corner and show both pathways, the similarity score and the complete list. You can also type into **First pathway** and **Second pathway**, choose both names from the suggestions, and select **Find shared genes**. This works with gene labels switched off and keeps the current map view. If the two displayed pathways have no link, the panel reports that outcome for the current view. It does not test for enrichment or recompute overlap below the display cutoff.
 
-The panel sits beside the map at desktop widths and above the map at smaller widths. Long lists scroll within the panel. The pathway and module detail tables remain available. Historical standalone HTML files contain the viewer present at build time. Rebuild with v0.4.2 to use the panel in an existing example.
+Open the **Shared genes** dropdown for manual lookup. It overlays the map without resizing it, and long lists scroll within the dropdown. Press Escape or click outside to close it. The pathway and module detail tables remain available. Standalone HTML retains the viewer it was built with. Use the demo publication step to apply this layout to an existing v0.4.2 build.
 
 ## Text, fit and zoom
 

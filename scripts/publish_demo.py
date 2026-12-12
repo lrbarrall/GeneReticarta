@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 
 from build_interactive_enrichment_map import __version__, membership
 from build_interactive_enrichment_map.evidence import edges_for, write
+from gsea.viewer.demo_viewer import customize_demo
 
 
 SLOT = re.compile(r'(<script id="enrichment-views" type="application/json">)(.*?)(</script>)', re.S)
@@ -116,7 +117,7 @@ def publish(source, output):
     template = template.replace(
         "const target=data.meta.view==='context'?data.nodes.find(n=>n.membership?.core===p.core&&n.module!=='0'):null;",
         "const target=null;")
-    bundle['template'] = template
+    bundle['template'] = customize_demo(template)
     encoded = json.dumps(bundle, separators=(',',':')).replace('<','\\u003c')
     (output/'index.html').write_text(page[:slot.start(2)]+encoded+page[slot.end(2):])
     metadata.update(bundle['views'][bundle['default_view']], views=bundle['views'])

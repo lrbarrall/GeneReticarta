@@ -37,6 +37,19 @@ async function verifyView(page, mode, graph, dimensions, name){
   assert.deepEqual(counts,dimensions);
   assert.equal(await svg.locator('.edge-gene-label').count(),0);
   if(!graph.edges.length)return;
+  const dropdown=frame.locator('#gene-label-bar #pair-dropdown');
+  assert.equal(await dropdown.evaluate(el=>el.open),false);
+  const width=await frame.locator('#network-viewport').evaluate(el=>el.clientWidth/el.parentElement.clientWidth);
+  assert.ok(width>.98);
+  if(name==='proteomics'&&mode==='fdr'){
+    await frame.locator('svg[data-overview-paired="true"]').waitFor({state:'attached'});
+    const overlaps=await svg.locator('.label-group[data-id] rect').evaluateAll(labels=>{
+      const boxes=labels.map(label=>label.getBoundingClientRect());
+      return boxes.some((a,i)=>boxes.slice(i+1).some(b=>
+        a.left<b.right-.75&&a.right>b.left+.75&&a.top<b.bottom-.75&&a.bottom>b.top+.75));
+    });
+    assert.equal(overlaps,false);
+  }
   const analysis=await frame.locator('#figure-data').evaluate(el=>JSON.parse(el.textContent));
   assert.equal(analysis.meta.membership.runs,500);
   assert.ok(analysis.nodes.every(node=>node.membership.assessed));
@@ -52,6 +65,8 @@ async function verifyView(page, mode, graph, dimensions, name){
   await line.dispatchEvent('click',{bubbles:true});
   const panel=frame.locator('#pair-genes');
   assert.equal(await panel.textContent(),genes);
+  assert.equal(await dropdown.evaluate(el=>el.open),true);
+  assert.equal(await frame.locator('#network-viewport').evaluate(el=>el.clientWidth/el.parentElement.clientWidth),width);
   const names=await Promise.all(['#pair-first','#pair-second'].map(id=>frame.locator(id).inputValue()));
   await frame.locator('#pair-first').fill(names[1]);
   await frame.locator('#pair-second').fill(names[0]);
@@ -59,6 +74,8 @@ async function verifyView(page, mode, graph, dimensions, name){
   await frame.locator('#pair-find').click();
   assert.equal(await frame.locator('#pair-first').inputValue(),names[0]);
   assert.equal(await panel.textContent(),genes);
+  await dropdown.locator('summary').press('Escape');
+  assert.equal(await dropdown.evaluate(el=>el.open),false);
   await svg.locator(`.label-group[data-id="${edge.source}"]`).dispatchEvent('click',{bubbles:true});
   await frame.locator('#details tbody tr').first().waitFor();
   await frame.locator('#gene-label-toggle').click();
@@ -67,6 +84,12 @@ async function verifyView(page, mode, graph, dimensions, name){
     group=>getComputedStyle(group).visibility==='visible').map(group=>group.dataset.id).sort());
   const neighborhood=[...new Set(related.flatMap(e=>[e.source,e.target]))].sort();
   assert.deepEqual(await visibleLabels(),neighborhood);
+  const aspect=await svg.locator('ellipse.connection-ring').evaluate(el=>
+    Number(el.getAttribute('rx'))/Number(el.getAttribute('ry')));
+  assert.ok(aspect>1.35,'Wide-screen pathway focus should use a wide ellipse');
+  const score=frame.locator('#details .connection-scroll th.similarity-score');
+  assert.equal(await score.textContent(),'Jaccard');
+  assert.equal(await score.evaluate(el=>getComputedStyle(el).whiteSpace),'nowrap');
   await frame.locator('.membership-box').waitFor();
   assert.ok((await frame.locator('.membership-box').textContent()).includes('500 louvain runs'));
   await frame.locator('#membership-clear').click();
@@ -79,6 +102,7 @@ async function verifyView(page, mode, graph, dimensions, name){
   await svg.locator(`.module-label[data-module="${a.module}"]`).dispatchEvent('click',{bubbles:true});
   await frame.locator('#details tbody tr').first().waitFor();
   assert.deepEqual(await visibleLabels(),graph.nodes.filter(n=>n.module===a.module).map(n=>n.id).sort());
+  assert.equal(await score.evaluate(el=>getComputedStyle(el).whiteSpace),'nowrap');
   await frame.locator('#reset').click();
   assert.equal((await visibleLabels()).length,graph.nodes.length);
 
@@ -117,12 +141,11 @@ async function verifyView(page, mode, graph, dimensions, name){
       const extension=root.protocol==='file:'?'index.html':'';
       const initial=name==='proteomics'?'#context':'';
       await page.goto(new URL(name+'/'+extension+initial,root).href);
-      if(name==='proteomics'){
-        assert.equal(await page.locator('#view-context').getAttribute('aria-pressed'),'true');
-        await page.frameLocator('#map-frame').locator('#network').waitFor({state:'attached'});
-      }
-      for(const [mode,count] of Object.entries(expected[name])){
-        await verifyView(page,mode,map.views[mode],count,name);
+      if(name==='proteomics')assert.equal(await page.locator('#view-context').getAttribute('aria-pressed'),'true');
+      await page.frameLocator('#map-frame').locator('#network').waitFor({state:'attached'});
+      const initialMode=await page.locator('#view-fdr').getAttribute('aria-pressed')==='true'?'fdr':'context';
+      for(const mode of [initialMode,initialMode==='fdr'?'context':'fdr']){
+        await verifyView(page,mode,map.views[mode],expected[name][mode],name);
       }
       if(name!=='proteomics'){
         await page.locator('#view-other').click();
