@@ -15,7 +15,7 @@ The GSEA overview keeps pathway labels beside their markers and positions module
 
 ## Quick start
 
-Use Python 3.12 and R. From the repository root, run the following with a new output directory. The installer restores the exact R package versions in the release lock file. macOS arm64 and Ubuntu x86-64 are supported build platforms. For Windows, see [WSL build instructions and offline viewing](docs/WINDOWS.md).
+Start from the [v0.4.2 release](https://github.com/lrbarrall/interactive-gene-set-enrichment-maps/releases/tag/v0.4.2) for the current source and wheel. Use Python 3.12 and R. From the repository root, run the following with a new output directory. The installer restores the exact R package versions in the release lock file. macOS arm64 and Ubuntu x86-64 are supported build platforms. For Windows, see [WSL build instructions and offline viewing](docs/WINDOWS.md).
 
 ```sh
 python -m venv .venv
@@ -31,4 +31,4 @@ SciPy is used only for the independent regression cross-check. The ORA builder u
 
 Lorna Barrall and Consuelo Walss-Bass maintain this standalone software repository. Version **0.4.2** includes the shared-gene panel, on-demand labels and exact indexed overlap calculation. The signed viewer code, examples and validation checks are versioned by this repository. The original schizophrenia atlas remains available as a separate research-results gallery. [Source atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [MIT license](LICENSE) · [Citation metadata](CITATION.cff) · [Unified v0.4.1 Zenodo archive](https://doi.org/10.5281/zenodo.25065676) · [Data and dependency notices](NOTICE.md)
 
-Version 0.4.1 brings the engine, signed GSEA viewer, offline examples and manuscript verification materials into one versioned release. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.
+The v0.4.1 Zenodo archive preserves the earlier engine, signed GSEA viewer, offline examples and manuscript verification materials. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.
