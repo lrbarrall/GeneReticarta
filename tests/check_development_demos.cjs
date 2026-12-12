@@ -12,7 +12,7 @@ const root = base.startsWith('https://') ? new URL(base.replace(/\/?$/, '/')) :
 const expected = {
   caudate:{fdr:[31,80],context:[78,200]},
   reheat:{fdr:[0,0],context:[96,201]},
-  proteomics:{fdr:[80,2860],context:[31,289]}
+  proteomics:{fdr:[50,561],context:[133,837]}
 };
 const viewKeys = Object.keys(expected);
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
@@ -147,7 +147,18 @@ async function verifyView(page, mode, graph, dimensions, name){
       for(const mode of [initialMode,initialMode==='fdr'?'context':'fdr']){
         await verifyView(page,mode,map.views[mode],expected[name][mode],name);
       }
-      if(name!=='proteomics'){
+      if(name==='proteomics'){
+        const proteins=page.frameLocator('#string-frame');
+        await page.locator('#view-string').click();
+        await proteins.locator('svg circle').first().waitFor({state:'attached'});
+        assert.equal(await proteins.locator('svg circle').count(),199);
+        assert.equal(await proteins.locator('svg line').count(),398);
+        await proteins.locator('svg circle').first().dispatchEvent('click',{bubbles:true});
+        assert.equal(await proteins.locator('svg circle.active').count(),1);
+        await page.locator('#view-context').click();
+        assert.equal(await page.locator('#string-associations').isVisible(),false);
+        assert.equal(await page.locator('#map-frame').isVisible(),true);
+      }else{
         await page.locator('#view-other').click();
         await page.locator('#other-pathways').waitFor();
         assert.equal(await page.locator('#other-pathways tbody tr').count(),name==='caudate'?14:0);

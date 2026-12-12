@@ -1,4 +1,4 @@
-"""Check a complete single-library ORA family and its corrected-view graph."""
+"""Check a complete ORA family and its corrected-view graph."""
 
 import argparse
 import json
@@ -14,7 +14,9 @@ from audit_display_sensitivity import read_rows
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("build", type=Path)
-    parser.add_argument("--source", default="GO BP")
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--source", default="GO BP")
+    source.add_argument("--all-sources", action="store_true")
     args = parser.parse_args()
     output = args.build
     config = json.loads((output / "inputs/config.json").read_text())
@@ -22,7 +24,7 @@ def main():
     query = set((output / "inputs/query.txt").read_text().splitlines())
     native = {r["uid"]: r for r in read_rows(output / "tables/all_terms.tsv")}
     memberships = {r["uid"]: set(r["genes"].split(";")) & background
-                   for r in read_rows(output / "inputs/sets.tsv") if r["source"] == args.source}
+                   for r in read_rows(output / "inputs/sets.tsv") if args.all_sources or r["source"] == args.source}
     memberships = {uid: genes for uid, genes in memberships.items()
                    if config["min_set_size"] <= len(genes) <= config["max_set_size"]}
     assert native.keys() == memberships.keys()

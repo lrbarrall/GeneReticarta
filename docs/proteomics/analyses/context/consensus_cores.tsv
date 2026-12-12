@@ -1,3 +1,14 @@
 stable_core	term_count	representative_uid	label	min_pairwise_coassignment
-1	8	R-MMU-5419276	Reactome: Mitochondrial translation termination	1
-2	23	R-MMU-9912633	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	1
+1	26	GO:0019866	GO CC: organelle inner membrane	0.998
+2	10	R-MMU-5419276	Reactome: Mitochondrial translation termination	1
+3	31	GO:0000502	GO CC: proteasome complex	1
+4	15	GO:0007005	GO BP: mitochondrion organization	0.974
+5	3	GO:0006518	GO BP: peptide metabolic process	1
+6	6	CL:29045	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	1
+7	11	GO:0032436	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	1
+8	11	GO:0045669	GO BP: positive regulation of osteoblast differentiation	1
+9	4	CL:11418	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	1
+10	3	CL:27387	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	1
+11	3	GO:0070525	GO BP: tRNA threonylcarbamoyladenosine metabolic process	1
+12	3	CL:23372	STRING clusters: Protein phosphatase type 2A complex	1
+13	7	R-MMU-9748787	Reactome: Azathioprine ADME	1

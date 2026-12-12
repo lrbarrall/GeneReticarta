@@ -1,6 +1,10 @@
 # Mouse cardiac proteomics over-representation example
 
-[Exploratory interactive map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/#context) · [FDR-supported view](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/) · [Build manifest](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/provenance.json)
+[Exploratory interactive map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/#context) · [FDR-supported view](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/) · [Integrated analysis methods](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/comparison.html) · [Build manifest](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/provenance.json)
+
+The live map combines Reactome, WikiPathways, GO Biological Process and Cellular Component, and STRING local clusters on a shared background of 7,119 measured mouse Entrez genes. One BH correction covers all 7,115 tested terms. Use **STRING protein associations** in the same viewer to see the native protein network. These results are conditional on the nominal protein query.
+
+## Original Reactome-only fixture
 
 This independent non-transcriptomic example starts from the normalized PC1468
 sham versus cardiac-injury protein table. The background contains 7,302
@@ -37,3 +41,27 @@ normalized workbook from PC1468 and the versioned
 `https://reactome.org/download/98/UniProt2Reactome_All_Levels.txt` mapping.
 Run `python examples/proteomics_ora/prepare.py WORKBOOK MAPPING EMPTY_OUTPUT_PATH`
 with openpyxl 3.1.5. The saved input provenance records the digests.
+
+## Rebuild the integrated map
+
+Use the existing PC1468 fixture and the dated mouse WikiPathways GMT, the mouse STRING 12.5 species files, and the Bioconductor annotation versions listed in the integrated analysis methods. Copy the included CC0 mouse WikiPathways GMT into `comparison-work/wp.gmt`. Download the three STRING files into the same directory as `aliases.gz`, `terms.gz`, and `links.gz`. The STRING files are mouse taxon 10090 downloads for protein aliases, enrichment terms, and scored protein links. A verified input checksum for each source is in the integrated map's provenance.
+
+```sh
+data=examples/proteomics_ora
+raw=comparison-work
+p="$raw/combined-inputs"
+Rscript --vanilla "$data/compare_go.R" "$data" "$raw"
+python "$data/prepare_comparisons.py" "$raw" "$data" "$p"
+python -m build_interactive_enrichment_map build \
+  --query "$p/combined/query.txt" --background "$p/combined/background.txt" \
+  --sets "$p/combined/sets.tsv" --config "$data/config.json" \
+  --study "PC1468 mouse cardiac injury | Integrated proteomics ORA" \
+  --reference https://doi.org/10.5281/zenodo.23067982 --out "$raw/combined-build"
+python scripts/check_real_ora.py "$raw/combined-build" --all-sources > "$raw/combined-validation.json"
+python scripts/publish_demo.py "$raw/combined-build" "$raw/combined-site"
+Rscript --vanilla "$data/string_layout.R" "$p/string-nodes.tsv" "$p/string-edges.tsv" "$p/string-layout.tsv"
+python "$data/render_string.py" "$p" "$p/string-network.html"
+python "$data/publish_comparisons.py" "$raw" integrated-proteomics
+```
+
+Open `integrated-proteomics/index.html#context`. The HTML includes both enrichment views and the STRING network. The adjacent methods, full term results and manifests are available as separate audit files.

@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PC1468 integrated proteomics map methods</title>
+<style>
+body{max-width:65rem;margin:2rem auto;padding:0 1rem;color:#142c3a;font:1rem/1.55 system-ui}
+a{color:#006481}th,td{padding:.45em .65em;border-bottom:1px solid #ccd8dd;text-align:left}
+table{border-collapse:collapse}caption{caption-side:top;text-align:left;font-weight:600}
+</style><p><a href="./#context">Open the integrated interactive map</a></p>
+<h1>PC1468 integrated proteomics map methods</h1>
+<p>All four annotation collections use one background of 7,119 mouse Entrez genes projected from 7,302 quantified
+protein accessions. The 410 nominal protein hits map to 396 unique query genes. The source study found zero
+FDR-supported individual proteins. These pathway results are conditional on the exploratory query.</p>
+<table><caption>Term counts under one pooled BH correction</caption>
+<thead><tr><th>Collection</th><th>Tested</th><th>BH q &lt; 0.05</th></tr></thead>
+<tbody><tr><th scope="row">GO BP</th><td>4,388</td><td>6</td></tr><tr><th scope="row">GO CC</th><td>586</td><td>10</td></tr><tr><th scope="row">Reactome</th><td>895</td><td>18</td></tr><tr><th scope="row">STRING clusters</th><td>1,114</td><td>14</td></tr><tr><th scope="row">WikiPathways</th><td>132</td><td>2</td></tr></tbody></table>
+<p>Entrez mapping excludes accessions with ambiguous gene mappings and deduplicates genes. STRING cluster membership
+is projected through matched UniProt accessions. Ambiguous STRING-to-Entrez mappings are excluded. The map uses a
+one-sided hypergeometric test for sets with 10–500 measured genes. BH includes zero-hit terms across the combined
+testing family. Links require at least two shared query genes and Jaccard ≥ 0.15, including between collections.</p>
+<p>clusterProfiler agreed on nominal P values and hit sets for 3,675 terms across its separate GO BP and CC
+runs. The integrated map recalculates BH across all collections. The STRING protein-association tab retains native
+STRING protein identifiers and shows associations scoring at least 0.70 among the nominal query accessions mapped
+to STRING. The graph concerns database associations, so it is presented separately within the same HTML.</p>
+<p>Annotation sources include <a href="https://doi.org/10.5281/zenodo.24067822">Reactome v98</a> (CC0),
+<a href="https://data.wikipathways.org/">mouse WikiPathways, 11 December 2026</a> (CC0),
+<a href="https://geneontology.org/page/use-and-license">Gene Ontology Consortium data</a> (CC BY 4.0, mouse OrgDb
+3.22.0 with GO source dated 22 July 2025, GO.db 3.23.1 labels), and
+<a href="https://string-db.org/cgi/access.pl">STRING v12.5</a> (CC BY 4.0, mouse taxon 10090). These data were
+projected onto the measured background. See the provenance for source checksums and mapping details.</p>
+<p><a href="comparison-provenance.json">Mapping, source versions and checks</a> ·
+<a href="all-terms.tsv">Full combined term results</a> · <a href="provenance.json">Build manifest</a></p></html>

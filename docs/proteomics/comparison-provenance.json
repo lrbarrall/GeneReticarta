@@ -1,0 +1,289 @@
+{
+  "wikipathways": {
+    "background": 7119,
+    "query": 396,
+    "annotated_background": 2311,
+    "annotated_query": 116
+  },
+  "go": {
+    "background": 7119,
+    "query": 396,
+    "annotated_background": 7106,
+    "annotated_query": 396
+  },
+  "string": {
+    "background": 7231,
+    "query": 407,
+    "annotated_background": 7188,
+    "annotated_query": 404,
+    "unique_accessions": 7231,
+    "query_accessions_mapped": 407,
+    "ambiguous_accessions": 0,
+    "edge_confidence_min": 0.7,
+    "species_taxid": 10090,
+    "association_links": 398,
+    "proteins_with_links": 199,
+    "isolates": 208
+  },
+  "combined": {
+    "background": 7119,
+    "query": 396,
+    "annotated_background": 7118,
+    "annotated_query": 396,
+    "ambiguous_string_to_gene_ids_excluded": 0
+  },
+  "mapping": {
+    "packages": {
+      "org.Mm.eg.db": "3.22.0",
+      "GO.db": "3.23.1",
+      "clusterProfiler": "4.20.0",
+      "AnnotationDbi": "1.74.0"
+    },
+    "orgdb": [
+      {
+        "name": "DBSCHEMAVERSION",
+        "value": "2.1"
+      },
+      {
+        "name": "Db type",
+        "value": "OrgDb"
+      },
+      {
+        "name": "Supporting package",
+        "value": "AnnotationDbi"
+      },
+      {
+        "name": "DBSCHEMA",
+        "value": "MOUSE_DB"
+      },
+      {
+        "name": "ORGANISM",
+        "value": "Mus musculus"
+      },
+      {
+        "name": "SPECIES",
+        "value": "Mouse"
+      },
+      {
+        "name": "EGSOURCEDATE",
+        "value": "2025-Sep24"
+      },
+      {
+        "name": "EGSOURCENAME",
+        "value": "Entrez Gene"
+      },
+      {
+        "name": "EGSOURCEURL",
+        "value": "ftp://ftp.ncbi.nlm.nih.gov/gene/DATA"
+      },
+      {
+        "name": "CENTRALID",
+        "value": "EG"
+      },
+      {
+        "name": "TAXID",
+        "value": "10090"
+      },
+      {
+        "name": "GOSOURCENAME",
+        "value": "Gene Ontology"
+      },
+      {
+        "name": "GOSOURCEURL",
+        "value": "http://current.geneontology.org/ontology/go-basic.obo"
+      },
+      {
+        "name": "GOSOURCEDATE",
+        "value": "2025-07-22"
+      },
+      {
+        "name": "GOEGSOURCEDATE",
+        "value": "2025-Sep24"
+      },
+      {
+        "name": "GOEGSOURCENAME",
+        "value": "Entrez Gene"
+      },
+      {
+        "name": "GOEGSOURCEURL",
+        "value": "ftp://ftp.ncbi.nlm.nih.gov/gene/DATA"
+      },
+      {
+        "name": "KEGGSOURCENAME",
+        "value": "KEGG GENOME"
+      },
+      {
+        "name": "KEGGSOURCEURL",
+        "value": "ftp://ftp.genome.jp/pub/kegg/genomes"
+      },
+      {
+        "name": "KEGGSOURCEDATE",
+        "value": "2011-Mar15"
+      },
+      {
+        "name": "GPSOURCENAME",
+        "value": "UCSC Genome Bioinformatics (Mus musculus)"
+      },
+      {
+        "name": "GPSOURCEURL",
+        "value": "ftp://hgdownload.cse.ucsc.edu/goldenPath/mm39/database"
+      },
+      {
+        "name": "GPSOURCEDATE",
+        "value": "UTC-Sep26"
+      },
+      {
+        "name": "ENSOURCEDATE",
+        "value": "2025-Sep03"
+      },
+      {
+        "name": "ENSOURCENAME",
+        "value": "Ensembl"
+      },
+      {
+        "name": "ENSOURCEURL",
+        "value": "ftp://ftp.ensembl.org/pub/current_fasta"
+      },
+      {
+        "name": "UPSOURCENAME",
+        "value": "Uniprot"
+      },
+      {
+        "name": "UPSOURCEURL",
+        "value": "http://www.UniProt.org/"
+      },
+      {
+        "name": "UPSOURCEDATE",
+        "value": "Sat Oct  4 10:20:36 2025"
+      }
+    ],
+    "go_db": [
+      {
+        "name": "GOSOURCENAME",
+        "value": "Gene Ontology"
+      },
+      {
+        "name": "GOSOURCEURL",
+        "value": "https://current.geneontology.org/ontology/go-basic.obo"
+      },
+      {
+        "name": "GOSOURCEDATE",
+        "value": "2026-01-23"
+      },
+      {
+        "name": "Db type",
+        "value": "GODb"
+      },
+      {
+        "name": "package",
+        "value": "AnnotationDbi"
+      },
+      {
+        "name": "DBSCHEMA",
+        "value": "GO_DB"
+      },
+      {
+        "name": "GOEGSOURCEDATE",
+        "value": "2026-Mar18"
+      },
+      {
+        "name": "GOEGSOURCENAME",
+        "value": "Entrez Gene"
+      },
+      {
+        "name": "GOEGSOURCEURL",
+        "value": "ftp://ftp.ncbi.nlm.nih.gov/gene/DATA"
+      },
+      {
+        "name": "DBSCHEMAVERSION",
+        "value": "2.1"
+      }
+    ],
+    "unique_accessions": 7123,
+    "excluded_ambiguous_accessions": 31,
+    "mapped_query_accessions": 396,
+    "background_genes": 7119,
+    "query_genes": 396
+  },
+  "source_sha256": {
+    "wp.gmt": "403ec8da939169137ca219286667e4393af169c5f9b4314383b1fea616bf3a24",
+    "aliases.gz": "2f1ccd371548d9db5784d341984209431a26573c3b34f16161bfe9052168159c",
+    "links.gz": "b3318ac1cbd0fe0e81a3d6b0b432352f72733b7cf36d2437423a5cbf2a98e9d0",
+    "terms.gz": "df21a2bc5b790e89dd4d99fd2e22d2e5ace3817ff3b0f0445be436595a4902e1",
+    "go-members.tsv": "24368082f676b2a04f1d783ad211d098b9c6e10437214f7df998cffea3e625f8"
+  },
+  "clusterprofiler_crosscheck": {
+    "bp": {
+      "clusterprofiler_rows": 3274,
+      "max_absolute_p_difference": 9.992007221626409e-16,
+      "matching_hit_sets": true
+    },
+    "cc": {
+      "clusterprofiler_rows": 401,
+      "max_absolute_p_difference": 9.992007221626409e-16,
+      "matching_hit_sets": true
+    }
+  },
+  "ora": {
+    "engine_version": "0.4.2",
+    "inputs_sha256": {
+      "background.txt": "8abf26de4b900b7b14b80d799607d22392d30a662daa5d7a3dbd2648b1043a84",
+      "config.json": "e4d607636d2bc925a5483b6427745392754050a4bc8988584e62ca2f4d2e1da7",
+      "query.txt": "27235a57290ce720f19afe7b4816bdb92dafb42e69dc9c82fc04bb7ec5fb85aa",
+      "sets.tsv": "4ddf08bd7364fb6126d4cd87951e57830302c1c23443080b277077a9d7a0e569"
+    },
+    "background_genes": 7119,
+    "query_genes": 396,
+    "tested_pathways": 7115,
+    "corrected_pathways": 50,
+    "corrected_edges": 561,
+    "corrected_groups": 1,
+    "max_absolute_p_difference": 1.5543122344752192e-15,
+    "max_absolute_bh_difference": 2.4424906541753444e-15
+  },
+  "testing_by_library": {
+    "GO BP": {
+      "tested": 4388,
+      "bh_supported": 6
+    },
+    "GO CC": {
+      "tested": 586,
+      "bh_supported": 10
+    },
+    "Reactome": {
+      "tested": 895,
+      "bh_supported": 18
+    },
+    "STRING clusters": {
+      "tested": 1114,
+      "bh_supported": 14
+    },
+    "WikiPathways": {
+      "tested": 132,
+      "bh_supported": 2
+    }
+  },
+  "annotation_sources": {
+    "Reactome": {
+      "version": "98",
+      "license": "CC0-1.0",
+      "record": "https://doi.org/10.5281/zenodo.24067822"
+    },
+    "WikiPathways": {
+      "version": "2026-12-11",
+      "license": "CC0-1.0",
+      "record": "https://data.wikipathways.org/"
+    },
+    "GO": {
+      "version": "org.Mm.eg.db 3.22.0; GO.db 3.23.1",
+      "license": "CC-BY-4.0",
+      "record": "https://geneontology.org/page/use-and-license"
+    },
+    "STRING": {
+      "version": "12.5",
+      "license": "CC-BY-4.0",
+      "taxon": 10090,
+      "record": "https://string-db.org/cgi/access.pl"
+    }
+  }
+}

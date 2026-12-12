@@ -9,3 +9,5 @@ software/engine/build_interactive_enrichment_map/assets/vendor/** -text -whitesp
 software/engine/build_interactive_enrichment_map/sharing.py -text -whitespace
 # Generated analysis TSVs preserve empty final fields and original line endings.
 docs/**/analyses/**/*.tsv -text whitespace=-blank-at-eol
+examples/proteomics_ora/*.gmt -text whitespace=-blank-at-eol
+docs/proteomics/all-terms.tsv -text whitespace=-blank-at-eol

@@ -1,63 +1,1730 @@
 uid	core	label	terms	compared_terms	mean	minimum	maximum	neighbor_terms	shared_genes
-R-MMU-5419276	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	3	P00158;P00397;P00416;P00848;P03888;P03899;P03911;P03921;P58064;Q14C51;Q3TBW2;Q8BGA9;Q8BK72;Q924T2;Q99N89;Q9CPX7;Q9CQE3;Q9CQF0;Q9CZU4;Q9D8P4;Q9ER88
-R-MMU-5419276	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	0	
-R-MMU-72766	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	3	O09061;P00158;P00397;P00416;P00848;P03888;P03899;P03911;P03921;P49722;P58064;P62984;Q14C51;Q3TBW2;Q8BGA9;Q8BK72;Q924T2;Q99N89;Q9CPX7;Q9CQE3;Q9CQF0;Q9CZU4;Q9D8P4;Q9ER88;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-72766	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	21	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9912633	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9912633	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P97371;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-1236978	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-1236978	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P26151;P49722;P97371;Q61830;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5688426	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5688426	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9711123	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	3	O09061;P00397;P00416;P49722;P56392;P56393;P62984;Q923D2;Q9CY64;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9711123	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	22	O09061;P49722;P62984;Q01853;Q9D975;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5610787	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5610787	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P05214;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9755511	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q01853;Q9D975;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9755511	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	22	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-8951664	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-8951664	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q01853;Q6ZPT1;Q8BIA4;Q8BJL1;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-983169	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-983169	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P26151;P49722;P62984;P97371;Q61830;Q6ZPT1;Q8BIA4;Q8BJL1;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-3858494	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-3858494	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;O88942;P11798;P49722;P62984;P63328;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5607764	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5607764	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;O88942;P49722;P62984;P63328;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-382556	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-382556	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	22	E9Q236;O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-611105	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	5	O35683;P00158;P00397;P00416;P03888;P03899;P03911;P03921;P56392;P56393;Q3THF9;Q8BPE4;Q8JZN5;Q8R033;Q9CQY9
-R-MMU-611105	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	0	
-R-MMU-71291	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-71291	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-110313	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	0	
-R-MMU-110313	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	3	P62984;Q01853
-R-MMU-68867	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-68867	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-69275	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-69275	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P05214;P49722;P62984;P63168;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-201681	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-201681	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q60996;Q6PD03;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5673001	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5673001	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;O88653;P11798;P49722;P62984;Q60996;Q6PD03;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9909615	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9909615	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	22	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9864848	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	3	P00397;P00416;P56392;P56393;Q3THF9;Q8BPE4
-R-MMU-9864848	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	0	
-R-MMU-189445	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	1	Q923D2;Q9CY64
-R-MMU-189445	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	0	
-R-MMU-2467813	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-2467813	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P05214;P49722;P62984;P63168;Q60996;Q6PD03;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-6799198	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	2	O35683;P03888;P03899;P03911;P03921;Q8JZN5;Q8R033;Q9CQY9
-R-MMU-6799198	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	0	
-R-MMU-5693606	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-5693606	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-9707564	1	Reactome: Mitochondrial translation termination	8	7	1.0	1.0	1.0	4	P00397;P00416;P56392;P56393;Q923D2;Q9CY64
-R-MMU-9707564	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	23	0.0	0.0	0.0	0	
-R-MMU-450531	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-450531	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-6807070	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-6807070	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;O88653;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-382551	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	1	O09061;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-382551	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	E9Q236;O09061;P11798;P49722;P62984;Q01853;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-453279	1	Reactome: Mitochondrial translation termination	8	8	0.0	0.0	0.0	2	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
-R-MMU-453279	2	Reactome: Antigen processing: Ub, ATP-independent proteasomal degradation	23	22	1.0	1.0	1.0	21	O09061;P49722;P62984;Q9R1P0;Q9R1P1;Q9R1P4;Q9Z2U0;Q9Z2U1
+GO:0019866	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	13	12034;12865;17705;17708;17710;17711;17716;17718;17719;17721;229211;235169;28080;433904;54405;56046;56428;66052;66142;66343;66377;66821;66826;66836;66925;67876;69089;70397
+GO:0019866	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	6	107732;118451;12034;121022;17705;17708;17710;17711;17716;17718;17719;17721;17827;218506;27397;56322;57837;65111;66242;66258;66419;68653;69089;69773;69956;71365
+GO:0019866	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0019866	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	1	12034;12865;17716;17719;17721;17827;192287;216821;229211;235169;27397;381038;433904;56046;56322;56428;65111;66821;66826;66836;68653;69089;69773;70397
+GO:0019866	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0019866	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0019866	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0019866	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0019866	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0019866	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0019866	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0019866	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0019866	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:16958	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	20	17705;17708;17710;17711;17716;17718;17719;17721
+CL:16958	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+CL:16958	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:16958	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+CL:16958	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16958	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:16958	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:16958	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:16958	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:16958	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:16958	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16958	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:16958	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-5419276	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	15	107732;118451;121022;17705;17708;17710;17711;17716;17718;17719;17721;218506;27397;57837;65111;66242;66258;66419;69089;69956
+R-MMU-5419276	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	107732;118451;121022;17705;17708;17710;17711;17716;17718;17719;17721;218506;27397;57837;65111;66242;66258;66419;69089;69956
+R-MMU-5419276	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-5419276	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-5419276	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5419276	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-5419276	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-5419276	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-5419276	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-5419276	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-5419276	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5419276	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-5419276	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0000502	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0000502	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+GO:0000502	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	103554;19166;19170;19185;19186;19358;228769;26440;26441;26442;26444;26446;269523;30940;66998
+GO:0000502	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0000502	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0000502	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0000502	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	1	19186;19358;228769;269523;30940
+GO:0000502	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0000502	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0000502	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0000502	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0000502	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0000502	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0007005	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	4	108755;12034;12865;17716;17719;17721;17827;192287;216821;229211;235169;27397;381038;433904;56046;56322;56428;65111;66821;66826;66836;68653;69089;69773;70383;70397
+GO:0007005	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0007005	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0007005	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	7	12034;12322;14629;17827;216821;381038;54673;56322;56428;56462;59040;66821;66826;67453;67976;68653;69089;69773;74919;75734;76824
+GO:0007005	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0007005	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0007005	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0007005	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0007005	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0007005	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0007005	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0007005	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0007005	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9912633	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-9912633	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+R-MMU-9912633	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;19186;26440;26441;26442;26444;26446
+R-MMU-9912633	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-9912633	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9912633	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9912633	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9912633	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9912633	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9912633	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9912633	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9912633	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9912633	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-72766	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	10	107732;118451;121022;17705;17708;17710;17711;17716;17718;17719;17721;218506;27397;57837;65111;66242;66258;66419;69089;69956
+R-MMU-72766	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	8	107732;110954;118451;121022;14852;17705;17708;17710;17711;17716;17718;17719;17721;218506;22186;225363;27397;57837;65111;66242;66258;66419;67427;68052;69089;69956
+R-MMU-72766	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	28	110954;17708;17710;19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-72766	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-72766	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-72766	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-72766	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-72766	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-72766	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-72766	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-72766	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-72766	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-72766	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:22498	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:22498	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+CL:22498	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	103554;110616;19166;19170;19185;19186;19358;228769;26440;26441;26442;26444;26446;269523;53312;66998
+CL:22498	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:22498	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22498	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:22498	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	2	110616;19186;19358;228769;269523;53312;68938
+CL:22498	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:22498	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:22498	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:22498	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22498	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:22498	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:22560	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:22560	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26446
+CL:22560	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;26440;26441;26442;26446
+CL:22560	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:22560	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22560	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:22560	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:22560	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:22560	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:22560	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:22560	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22560	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:22560	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0005839	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0005839	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+GO:0005839	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;26440;26441;26442;26444;26446
+GO:0005839	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0005839	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005839	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0005839	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0005839	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0005839	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0005839	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0005839	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005839	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0005839	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:16811	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	20	108755;12865;17705;17708;17710;17711;17716;17718;17719;17721;229211;235169;28080;54405;56046;66142;66343;66377;66821;67636;70383;70397
+CL:16811	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+CL:16811	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:16811	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	2	108755;12865;17710;17716;17719;17721;229211;235169;56046;66821;70383;70397
+CL:16811	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16811	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:16811	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:16811	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:16811	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:16811	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:16811	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16811	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:16811	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-1236978	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-1236978	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+R-MMU-1236978	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	29	14129;17533;19166;19170;19186;26440;26441;26442;26444;26446
+R-MMU-1236978	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-1236978	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-1236978	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-1236978	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-1236978	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-1236978	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-1236978	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-1236978	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-1236978	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-1236978	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0005741	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0005741	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0005741	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0005741	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	5	12034;12895;17827;54673;56428;56462;59040;641376;66826;67453;67976;68653;75734;76824
+GO:0005741	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005741	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0005741	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0005741	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0005741	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0005741	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0005741	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005741	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0005741	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:22508	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:22508	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+CL:22508	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	103554;19166;19170;19185;26440;26441;26442;26444;26446;66998
+CL:22508	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:22508	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22508	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:22508	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:22508	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:22508	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:22508	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:22508	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22508	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:22508	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+WP519	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+WP519	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+WP519	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;19185;19186;26440;26441;26442;26444;26446;66998;74153
+WP519	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+WP519	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+WP519	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+WP519	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+WP519	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+WP519	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+WP519	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+WP519	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+WP519	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+WP519	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+WP295	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	20	12865;17705;17708;17710;17711;17716;17718;17719;17721;28080;54405;66052;66142;66377;66925
+WP295	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+WP295	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+WP295	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+WP295	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+WP295	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+WP295	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+WP295	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+WP295	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+WP295	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+WP295	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+WP295	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+WP295	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0051204	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0051204	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0051204	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0051204	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	6	56322;56428;56462;66821;68653;69089;69773
+GO:0051204	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051204	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0051204	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0051204	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0051204	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0051204	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0051204	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051204	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0051204	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0010257	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	9	108755;17716;17719;17721;229211;235169;66821;69089;70397
+GO:0010257	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	1	17716;17719;17721;69089
+GO:0010257	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0010257	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	1	108755;17716;17719;17721;229211;235169;66821;69089;70397
+GO:0010257	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0010257	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0010257	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0010257	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0010257	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0010257	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0010257	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0010257	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0010257	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-5688426	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-5688426	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5688426	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	110616;19166;19170;19358;22186;22224;26440;26441;26442;26444;26446;269523;30940
+R-MMU-5688426	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-5688426	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5688426	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-5688426	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	2	109359;110616;19358;269523;30940
+R-MMU-5688426	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-5688426	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-5688426	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-5688426	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5688426	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-5688426	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0098803	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	20	12865;17705;17708;17710;17711;17716;17718;17719;17721;28080;54405;66052;66142;66377;66925
+GO:0098803	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+GO:0098803	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0098803	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0098803	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0098803	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0098803	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0098803	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0098803	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0098803	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0098803	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0098803	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0098803	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006119	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	19	12865;17705;17708;17710;17711;17716;17718;17719;17721;269523;28080;54405;56428;66052;66142;66377;66925;67636
+GO:0006119	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+GO:0006119	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	12865;17708;17710;269523;66142
+GO:0006119	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0006119	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006119	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006119	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006119	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006119	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006119	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006119	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006119	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006119	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9711123	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	5	109778;12865;17708;17710;233016;269523;66142
+R-MMU-9711123	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	17708;17710;19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-9711123	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446;269523
+R-MMU-9711123	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-9711123	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9711123	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9711123	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9711123	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9711123	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9711123	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9711123	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9711123	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9711123	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0007006	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0007006	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0007006	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0007006	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	9	12322;14629;216821;56322;56428;56462;59040;66821;66826;67453;68653;69089;69773;74919
+GO:0007006	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0007006	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0007006	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0007006	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0007006	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0007006	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0007006	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0007006	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0007006	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006518	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0006518	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006518	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006518	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0006518	5	GO BP: peptide metabolic process	3	2	1.0	1.0	1.0	1	240028;50492;54381;75805
+GO:0006518	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006518	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006518	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006518	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006518	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006518	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006518	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006518	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:29045	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	2	14584;22122;227620;26384;94181
+CL:29045	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:29045	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:29045	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:29045	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:29045	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	5	1.0	1.0	1.0	5	14584;22122;227620;26384;74091;94181
+CL:29045	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:29045	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:29045	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:29045	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:29045	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:29045	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:29045	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:16199	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	0	
+CL:16199	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	118451;121022;218506;57837;65111;66242;66258;69956
+CL:16199	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:16199	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:16199	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16199	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:16199	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:16199	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:16199	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:16199	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:16199	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16199	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:16199	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0042775	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	21	12865;17710;17711;17716;17718;17719;17721;56428;66052;66142;66925
+GO:0042775	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17710;17711;17716;17718;17719;17721
+GO:0042775	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0042775	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0042775	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0042775	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0042775	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0042775	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0042775	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0042775	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0042775	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0042775	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0042775	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0007007	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0007007	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0007007	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0007007	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	7	216821;56322;66821;66826;67453;68653;69089;69773
+GO:0007007	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0007007	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0007007	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0007007	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0007007	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0007007	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0007007	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0007007	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0007007	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-8951664	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-8951664	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-8951664	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	29	19166;19170;22186;231672;242521;26440;26441;26442;26444;26446;269523;52245;53312;69456;71865;99311
+R-MMU-8951664	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-8951664	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-8951664	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-8951664	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-8951664	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-8951664	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-8951664	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-8951664	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-8951664	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-8951664	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006091	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	16	12041;12865;17705;17708;17710;17711;17716;17718;17719;17721;26384;269523;28080;54405;56428;66052;66142;66377;66681;66925;67636;67876;69089;70383
+GO:0006091	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	1	17705;17708;17710;17711;17716;17718;17719;17721;69089
+GO:0006091	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006091	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0006091	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006091	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006091	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006091	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006091	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006091	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006091	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006091	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006091	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0051205	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0051205	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0051205	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0051205	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	6	56322;56428;56462;66821;68653;69089;69773
+GO:0051205	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051205	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0051205	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0051205	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0051205	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0051205	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0051205	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051205	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0051205	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0033108	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	11	108755;12865;17716;17719;17721;229211;235169;433904;56046;66821;66836;69089;70397
+GO:0033108	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+GO:0033108	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0033108	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	3	108755;12865;17716;17719;17721;229211;235169;433904;56046;66821;66836;69089;70397
+GO:0033108	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0033108	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0033108	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0033108	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0033108	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0033108	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0033108	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0033108	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0033108	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0005763	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	0	
+GO:0005763	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	118451;121022;218506;65111;66242;66258;69956
+GO:0005763	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0005763	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0005763	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005763	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0005763	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0005763	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0005763	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0005763	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0005763	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005763	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0005763	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-983169	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-983169	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-983169	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	14129;17533;19166;19170;19186;22186;231672;242521;26440;26441;26442;26444;26446;71865;74153;74244;76608
+R-MMU-983169	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-983169	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-983169	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-983169	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-983169	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-983169	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-983169	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-983169	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-983169	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-983169	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1902600	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	20	12034;12865;17705;17708;17710;17711;17716;17718;17719;17721;28080;73834
+GO:1902600	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+GO:1902600	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1902600	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:1902600	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1902600	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:1902600	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1902600	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1902600	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1902600	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1902600	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1902600	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1902600	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:16207	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	0	
+CL:16207	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	8	118451;218506;65111;66242;69956
+CL:16207	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:16207	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:16207	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16207	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:16207	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:16207	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:16207	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:16207	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:16207	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16207	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:16207	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-3858494	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-3858494	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-3858494	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	12322;18018;19055;19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-3858494	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-3858494	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-3858494	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-3858494	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-3858494	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-3858494	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-3858494	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-3858494	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-3858494	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-3858494	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0009206	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	16	17705;17716;17718;17719;17721;18102;269523;28080;54405;66052;66377;66826;66925
+GO:0009206	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	1	17705;17716;17718;17719;17721
+GO:0009206	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0009206	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0009206	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0009206	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0009206	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0009206	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0009206	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0009206	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0009206	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0009206	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0009206	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-5607764	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-5607764	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5607764	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	18018;19055;19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5607764	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-5607764	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5607764	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-5607764	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-5607764	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-5607764	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-5607764	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-5607764	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5607764	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-5607764	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0070585	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0070585	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	56322;641376;68653;69773
+GO:0070585	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0070585	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	8	56322;56428;56462;641376;66821;68653;69089;69773
+GO:0070585	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070585	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0070585	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0070585	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0070585	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0070585	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0070585	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070585	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0070585	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-382556	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-382556	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-382556	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;239273;26440;26441;26442;26444;26446;269523
+R-MMU-382556	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-382556	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-382556	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-382556	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	1	22186;269523
+R-MMU-382556	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-382556	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-382556	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-382556	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-382556	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-382556	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0032436	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0032436	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0032436	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	13132;14629;19358;231672;269523;53312;74244;77006
+GO:0032436	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0032436	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0032436	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0032436	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	4	13132;14629;19358;231672;269523;53312;74244;77006
+GO:0032436	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	1	13132;77006
+GO:0032436	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0032436	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0032436	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0032436	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0032436	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1902495	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	19	12865;17705;17708;17710;17711;17716;17718;17719;17721;28080;54405;66142;66377;73834
+GO:1902495	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17705;17708;17710;17711;17716;17718;17719;17721
+GO:1902495	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1902495	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:1902495	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1902495	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:1902495	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1902495	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1902495	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1902495	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1902495	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1902495	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1902495	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-71291	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-71291	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;26440;26441;26442;26444;26446
+R-MMU-71291	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;26440;26441;26442;26444;26446
+R-MMU-71291	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-71291	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-71291	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-71291	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-71291	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-71291	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-71291	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-71291	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-71291	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-71291	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0017004	1	GO CC: organelle inner membrane	26	26	0.026	0.026	0.026	3	17710;433904;56046;66821;66836;70383
+GO:0017004	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0017004	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0017004	4	GO BP: mitochondrion organization	15	14	0.9758571428571428	0.974	1.0	3	433904;56046;66821;67453;70383
+GO:0017004	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0017004	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0017004	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0017004	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0017004	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0017004	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0017004	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0017004	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0017004	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0046349	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	2	14584;227620;26384;94181
+GO:0046349	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0046349	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0046349	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0046349	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0046349	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	5	1.0	1.0	1.0	5	14584;227620;26384;94181
+GO:0046349	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0046349	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0046349	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0046349	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0046349	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0046349	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0046349	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0045669	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0045669	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0045669	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0045669	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0045669	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0045669	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0045669	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0045669	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	3	15951;17002;17125;19055;381308;381629
+GO:0045669	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0045669	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0045669	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0045669	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0045669	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-611105	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	21	108755;12865;17708;17710;17711;17716;17718;17719;17721;229211;54405;66142;66343;66377;67876
+R-MMU-611105	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	2	17708;17710;17711;17716;17718;17719;17721
+R-MMU-611105	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-611105	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+R-MMU-611105	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-611105	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-611105	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-611105	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-611105	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-611105	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-611105	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-611105	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-611105	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1901293	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	15	108147;108156;12041;14584;15452;17705;17716;17718;17719;17721;18102;22122;227620;26384;269523;28080;331487;54405;66052;66377;66826;66925;94181
+GO:1901293	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+GO:1901293	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1901293	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:1901293	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1901293	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	4	14584;22122;227620;26384;94181
+GO:1901293	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1901293	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1901293	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1901293	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1901293	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1901293	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1901293	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0070069	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	13	12865;17708;17710;17711;66142;70383
+GO:0070069	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+GO:0070069	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	12865;17708;17710;66142
+GO:0070069	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	1	17710;70383
+GO:0070069	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070069	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0070069	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0070069	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0070069	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0070069	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0070069	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070069	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0070069	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:11418	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:11418	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:11418	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:11418	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:11418	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:11418	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:11418	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:11418	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:11418	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	3	1.0	1.0	1.0	3	107885;108147;108156;211389;232087;59010
+CL:11418	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:11418	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:11418	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:11418	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0048524	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0048524	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0048524	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0048524	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0048524	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0048524	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0048524	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	1	19358;20815;56491;67738
+GO:0048524	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0048524	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0048524	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0048524	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0048524	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0048524	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:23001	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:23001	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:23001	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	1	52245;69456;99311
+CL:23001	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:23001	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:23001	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:23001	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:23001	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:23001	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:23001	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:23001	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:23001	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:23001	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0098798	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	1	107732;118451;12034;121022;17827;218506;27397;56322;65111;66242;66258;66419;68653;69773;69956;71365
+GO:0098798	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	107732;118451;121022;218506;27397;65111;66242;66258;66419;69956
+GO:0098798	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0098798	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	4	12034;17827;56322;641376;68653;69773
+GO:0098798	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0098798	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0098798	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0098798	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0098798	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0098798	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0098798	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0098798	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0098798	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-5610787	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-5610787	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5610787	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5610787	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-5610787	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5610787	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-5610787	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-5610787	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-5610787	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-5610787	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-5610787	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5610787	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-5610787	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-110313	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-110313	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+R-MMU-110313	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	2	22186;269523
+R-MMU-110313	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-110313	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-110313	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-110313	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	2	22224;269523;56791;74153
+R-MMU-110313	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-110313	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-110313	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-110313	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-110313	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-110313	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:27387	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:27387	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:27387	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:27387	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:27387	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:27387	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:27387	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:27387	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:27387	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:27387	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	2	1.0	1.0	1.0	2	14533;20615;67774
+CL:27387	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:27387	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:27387	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0031970	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0031970	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0031970	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0031970	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0031970	5	GO BP: peptide metabolic process	3	2	1.0	1.0	1.0	1	50492;75805
+GO:0031970	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0031970	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0031970	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0031970	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0031970	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0031970	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0031970	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0031970	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0043171	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0043171	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0043171	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0043171	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0043171	5	GO BP: peptide metabolic process	3	2	1.0	1.0	1.0	2	240028;50492;54381;75805
+GO:0043171	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0043171	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0043171	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0043171	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0043171	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0043171	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0043171	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0043171	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0033143	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0033143	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0033143	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0033143	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0033143	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0033143	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0033143	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	1	13132;77006
+GO:0033143	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	3	108655;12034;67890;77006;94186
+GO:0033143	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0033143	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0033143	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0033143	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0033143	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-5673001	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-5673001	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5673001	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	12322;19166;19170;22186;226849;26440;26441;26442;26444;26446;26931;56692
+R-MMU-5673001	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-5673001	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5673001	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-5673001	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-5673001	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-5673001	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-5673001	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-5673001	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5673001	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-5673001	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:16082	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	1	107732;118451;121022;218506;27397;57837;65111;66242;66258;66419;69089;69956
+CL:16082	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	107732;118451;121022;218506;27397;57837;65111;66242;66258;66419;69089;69956
+CL:16082	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:16082	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:16082	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16082	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:16082	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:16082	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:16082	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:16082	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:16082	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16082	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:16082	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0000266	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0000266	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0000266	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0000266	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	3	56428;67453;70383;75734;76824
+GO:0000266	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0000266	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0000266	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0000266	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0000266	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0000266	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0000266	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0000266	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0000266	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0015935	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	0	
+GO:0015935	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	118451;121022;218506;65111;66242;66258;67427;68052;69956
+GO:0015935	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0015935	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0015935	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0015935	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0015935	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0015935	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0015935	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0015935	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0015935	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0015935	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0015935	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0055022	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0055022	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0055022	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0055022	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0055022	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0055022	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0055022	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0055022	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	3	108655;11640;12391;14609
+GO:0055022	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0055022	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0055022	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0055022	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0055022	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0070536	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0070536	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0070536	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	109359;110616;269523;30940
+GO:0070536	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0070536	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070536	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0070536	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	3	110616;269523;30940
+GO:0070536	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0070536	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0070536	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0070536	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070536	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0070536	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-201681	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-201681	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-201681	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;226849;26440;26441;26442;26444;26446;26931
+R-MMU-201681	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-201681	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-201681	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-201681	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-201681	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-201681	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-201681	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-201681	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-201681	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	3	226849;26931
+R-MMU-201681	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9909615	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-9909615	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-9909615	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446;269523
+R-MMU-9909615	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-9909615	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9909615	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9909615	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	1	22186;269523
+R-MMU-9909615	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9909615	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9909615	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9909615	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9909615	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9909615	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0018958	1	GO CC: organelle inner membrane	26	25	0.99816	0.998	1.0	1	67903;76089
+GO:0018958	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0018958	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0018958	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0018958	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0018958	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0018958	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0018958	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0018958	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0018958	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0018958	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0018958	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0018958	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0051036	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0051036	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0051036	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0051036	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0051036	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051036	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0051036	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0051036	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0051036	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0051036	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	2	1.0	1.0	1.0	2	14533;20615;67774
+GO:0051036	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051036	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0051036	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0070525	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0070525	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0070525	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0070525	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0070525	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0070525	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0070525	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0070525	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0070525	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0070525	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0070525	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	2	1.0	1.0	1.0	2	68291;70359;72085
+GO:0070525	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0070525	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:17153	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:17153	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	12034;17827;56322;641376;68653;69773
+CL:17153	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:17153	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	9	12034;17827;381038;56322;641376;67976;68653;69773
+CL:17153	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:17153	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:17153	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:17153	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:17153	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:17153	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:17153	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:17153	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:17153	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-69002	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-69002	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-69002	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-69002	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-69002	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-69002	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-69002	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-69002	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-69002	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-69002	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-69002	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-69002	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-69002	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0042440	1	GO CC: organelle inner membrane	26	25	0.99816	0.998	1.0	3	109778;233016;67903;70383;76089
+GO:0042440	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0042440	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0042440	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0042440	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0042440	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0042440	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0042440	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0042440	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0042440	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0042440	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0042440	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0042440	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9864848	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	12	12865;17708;17710;66142;66343;67876
+R-MMU-9864848	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+R-MMU-9864848	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	12865;17708;17710;66142
+R-MMU-9864848	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+R-MMU-9864848	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9864848	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9864848	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9864848	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9864848	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9864848	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9864848	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9864848	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9864848	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-446219	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-446219	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+R-MMU-446219	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-446219	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-446219	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-446219	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	5	1.0	1.0	1.0	5	14584;22122;74091;94181
+R-MMU-446219	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-446219	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-446219	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-446219	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-446219	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-446219	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-446219	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0009226	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	2	14584;22122;227620;26384;94181
+GO:0009226	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0009226	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0009226	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0009226	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0009226	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	5	1.0	1.0	1.0	5	14584;22122;227620;26384;94181
+GO:0009226	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0009226	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0009226	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0009226	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0009226	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0009226	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0009226	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-189445	1	GO CC: organelle inner membrane	26	25	0.99816	0.998	1.0	2	109778;233016;70383
+R-MMU-189445	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+R-MMU-189445	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-189445	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+R-MMU-189445	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-189445	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-189445	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-189445	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-189445	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-189445	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-189445	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-189445	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-189445	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-6799198	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	16	108755;17716;17718;17719;17721;229211;54405;66377
+R-MMU-6799198	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	1	17716;17718;17719;17721
+R-MMU-6799198	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-6799198	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+R-MMU-6799198	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-6799198	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-6799198	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-6799198	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-6799198	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-6799198	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-6799198	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-6799198	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-6799198	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-5693606	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-5693606	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5693606	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-5693606	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-5693606	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5693606	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-5693606	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-5693606	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-5693606	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-5693606	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-5693606	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-5693606	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-5693606	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9707564	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	14	109778;12865;17708;17710;233016;66142
+R-MMU-9707564	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+R-MMU-9707564	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	109778;12865;17708;17710;233016;66142
+R-MMU-9707564	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+R-MMU-9707564	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9707564	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9707564	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9707564	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9707564	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9707564	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9707564	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9707564	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9707564	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0071243	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0071243	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0071243	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0071243	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0071243	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0071243	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0071243	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	2	269523;74244
+GO:0071243	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0071243	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0071243	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0071243	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0071243	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0071243	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0005742	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0005742	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	17827;641376;68653
+GO:0005742	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0005742	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	3	17827;641376;68653
+GO:0005742	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005742	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0005742	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0005742	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0005742	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0005742	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0005742	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005742	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0005742	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:11472	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:11472	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:11472	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:11472	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:11472	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:11472	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:11472	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:11472	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:11472	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	3	1.0	1.0	1.0	1	211389;232087;59010
+CL:11472	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:11472	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:11472	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:11472	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1902108	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:1902108	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:1902108	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1902108	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	2	12322;14629;56428;59040;74919
+GO:1902108	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1902108	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:1902108	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1902108	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1902108	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1902108	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1902108	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1902108	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1902108	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:16521	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:16521	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:16521	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:16521	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:16521	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:16521	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:16521	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:16521	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:16521	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:16521	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:16521	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	2	1.0	1.0	1.0	2	13434;15547;68291;70359;72085
+CL:16521	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:16521	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1903008	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:1903008	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:1903008	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1903008	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:1903008	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1903008	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:1903008	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	2	22224;269523;67509
+GO:1903008	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1903008	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1903008	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1903008	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1903008	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1903008	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0061136	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0061136	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0061136	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	3	110616;13132;14629;19186;19358;228769;231672;269523;30940;53312;67903;74244;77006
+GO:0061136	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0061136	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0061136	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0061136	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	4	110616;13132;14629;19358;231672;269523;30940;53312;74244;77006
+GO:0061136	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0061136	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0061136	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0061136	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0061136	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0061136	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-69275	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-69275	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-69275	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446;56455
+R-MMU-69275	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-69275	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-69275	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-69275	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-69275	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-69275	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-69275	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-69275	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-69275	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-69275	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0043161	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0043161	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0043161	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	110616;19055;19166;19185;19358;22224;228769;231672;26440;26441;26442;26444;26446;26931;269523;53312;74244;76608
+GO:0043161	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0043161	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0043161	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0043161	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	2	110616;13132;14629;19358;228769;231672;269523;53312;67903;74244;77006
+GO:0043161	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0043161	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0043161	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0043161	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0043161	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0043161	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006054	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0006054	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006054	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006054	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0006054	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006054	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	5	1.0	1.0	1.0	5	26384;74091;94181
+GO:0006054	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006054	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006054	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006054	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006054	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006054	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006054	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0055093	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	1	17705;17711
+GO:0055093	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+GO:0055093	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0055093	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0055093	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0055093	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0055093	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0055093	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0055093	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0055093	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0055093	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0055093	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0055093	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0000159	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0000159	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0000159	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	2	226849;26931
+GO:0000159	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0000159	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0000159	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0000159	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0000159	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0000159	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0000159	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0000159	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0000159	12	STRING clusters: Protein phosphatase type 2A complex	3	2	1.0	1.0	1.0	2	110854;226849;26931
+GO:0000159	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:17216	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:17216	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	17827;641376;68653
+CL:17216	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:17216	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	3	17827;641376;68653
+CL:17216	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:17216	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:17216	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:17216	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:17216	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:17216	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:17216	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:17216	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:17216	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:23372	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:23372	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:23372	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	2	226849;26931
+CL:23372	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:23372	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:23372	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:23372	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:23372	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:23372	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:23372	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:23372	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:23372	12	STRING clusters: Protein phosphatase type 2A complex	3	2	1.0	1.0	1.0	2	110854;226849;26931
+CL:23372	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9748787	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-9748787	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+R-MMU-9748787	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-9748787	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-9748787	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9748787	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9748787	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9748787	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9748787	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9748787	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9748787	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9748787	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9748787	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	1	14859;15452;18102;239273
+GO:0006040	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	1	14584;227620;26384;94181
+GO:0006040	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006040	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006040	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0006040	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006040	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	5	1.0	1.0	1.0	5	14584;227620;26384;74091;94181
+GO:0006040	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006040	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006040	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006040	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006040	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006040	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006040	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-450531	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-450531	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-450531	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-450531	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-450531	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-450531	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-450531	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-450531	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-450531	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-450531	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-450531	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-450531	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-450531	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:14010	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:14010	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:14010	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	12215;20501;20516;239273;67760
+CL:14010	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:14010	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:14010	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:14010	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:14010	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:14010	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:14010	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:14010	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:14010	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:14010	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	3	12215;20501;239273;67760
+R-MMU-9748784	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-9748784	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+R-MMU-9748784	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+R-MMU-9748784	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-9748784	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9748784	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9748784	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9748784	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9748784	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9748784	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9748784	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9748784	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9748784	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	3	12215;14859;15452;18102;20501;239273
+R-MMU-382551	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-382551	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-382551	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	12322;19166;19170;22186;239273;26440;26441;26442;26444;26446;269523
+R-MMU-382551	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-382551	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-382551	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-382551	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-382551	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-382551	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-382551	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-382551	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-382551	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-382551	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	1	12215;20501;20516;239273;67760
+GO:0042771	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0042771	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0042771	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0042771	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0042771	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0042771	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0042771	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0042771	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	2	15951;381308
+GO:0042771	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0042771	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0042771	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0042771	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0042771	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0033146	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0033146	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0033146	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0033146	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0033146	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0033146	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0033146	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0033146	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	2	12034;67890;77006;94186
+GO:0033146	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0033146	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0033146	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0033146	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0033146	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1905330	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:1905330	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:1905330	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1905330	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:1905330	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1905330	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:1905330	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1905330	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	4	108655;12034;12391;14609
+GO:1905330	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1905330	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1905330	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1905330	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1905330	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006839	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0006839	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006839	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006839	4	GO BP: mitochondrion organization	15	14	0.9962857142857143	0.974	1.0	4	12322;12895;14629;56428;59040;67453;74919
+GO:0006839	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006839	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006839	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006839	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006839	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006839	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006839	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006839	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006839	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006123	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	9	12865;17710;66142
+GO:0006123	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+GO:0006123	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	12865;17710;66142
+GO:0006123	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0006123	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006123	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006123	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006123	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006123	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006123	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006123	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006123	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006123	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0034551	1	GO CC: organelle inner membrane	26	26	0.026	0.026	0.026	1	433904;56046;66821
+GO:0034551	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0034551	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0034551	4	GO BP: mitochondrion organization	15	14	0.9758571428571428	0.974	1.0	1	433904;56046;66821
+GO:0034551	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0034551	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0034551	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0034551	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0034551	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0034551	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0034551	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0034551	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0034551	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0072337	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0072337	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0072337	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0072337	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0072337	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0072337	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0072337	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0072337	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0072337	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0072337	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0072337	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0072337	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0072337	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	3	14609;239273;67760
+GO:0006857	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0006857	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006857	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006857	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0006857	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006857	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006857	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006857	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006857	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006857	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006857	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006857	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006857	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	1	14609;239273
+GO:0002861	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0002861	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0002861	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	1	14129;26440
+GO:0002861	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0002861	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0002861	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0002861	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0002861	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0002861	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0002861	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0002861	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0002861	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0002861	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0046653	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0046653	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0046653	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0046653	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0046653	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0046653	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0046653	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0046653	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0046653	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	3	1.0	1.0	1.0	2	107885;108147;108156
+GO:0046653	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0046653	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0046653	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0046653	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-6807070	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-6807070	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-6807070	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446;56692
+R-MMU-6807070	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-6807070	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-6807070	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-6807070	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-6807070	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-6807070	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-6807070	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-6807070	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-6807070	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-6807070	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0030964	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	16	17716;17718;17719;17721;54405;66377
+GO:0030964	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	1	17716;17718;17719;17721
+GO:0030964	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0030964	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:0030964	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0030964	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0030964	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0030964	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0030964	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0030964	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0030964	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0030964	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0030964	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:6181	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:6181	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:6181	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:6181	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:6181	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:6181	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:6181	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	1	56791;74153
+CL:6181	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:6181	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:6181	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:6181	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:6181	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:6181	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0051148	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0051148	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0051148	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0051148	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0051148	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051148	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0051148	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0051148	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	4	108655;11640;12391;17125;18018
+GO:0051148	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0051148	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0051148	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0051148	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0051148	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0030316	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0030316	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0030316	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0030316	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0030316	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0030316	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0030316	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0030316	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	3	108655;17002;18018;19055
+GO:0030316	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0030316	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0030316	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0030316	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0030316	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0008033	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0008033	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0008033	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0008033	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0008033	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0008033	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0008033	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0008033	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0008033	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0008033	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0008033	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	2	1.0	1.0	1.0	2	13434;15547;68291;70359;72085
+GO:0008033	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0008033	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:22635	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:22635	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:22635	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	2	110616;19358;269523;68938
+CL:22635	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:22635	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22635	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:22635	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	5	110616;19358;269523
+CL:22635	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:22635	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:22635	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:22635	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:22635	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:22635	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-2467813	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-2467813	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-2467813	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;226849;26440;26441;26442;26444;26446;26931;56455
+R-MMU-2467813	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-2467813	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-2467813	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-2467813	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-2467813	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-2467813	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-2467813	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-2467813	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-2467813	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	2	226849;26931
+R-MMU-2467813	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0019079	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0019079	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0019079	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0019079	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0019079	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0019079	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0019079	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	5	19358;20815;269523;56491;67738;74244
+GO:0019079	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0019079	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0019079	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0019079	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0019079	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0019079	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0060307	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0060307	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0060307	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0060307	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0060307	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0060307	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0060307	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0060307	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	2	12391;14609
+GO:0060307	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0060307	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0060307	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0060307	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0060307	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0031083	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0031083	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0031083	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0031083	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0031083	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0031083	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0031083	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0031083	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0031083	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0031083	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	2	1.0	1.0	1.0	2	14533;20615
+GO:0031083	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0031083	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0031083	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006515	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0006515	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006515	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006515	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0006515	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006515	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006515	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	10	1.0	1.0	1.0	3	110616;269523;67509
+GO:0006515	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006515	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0006515	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006515	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006515	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006515	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1903293	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:1903293	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:1903293	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	1	226849;26931
+GO:1903293	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:1903293	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1903293	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:1903293	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1903293	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1903293	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1903293	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1903293	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1903293	12	STRING clusters: Protein phosphatase type 2A complex	3	2	1.0	1.0	1.0	2	110854;226849;26931
+GO:1903293	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+R-MMU-9954709	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+R-MMU-9954709	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	1	110954;19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-9954709	3	GO CC: proteasome complex	31	30	1.0	1.0	1.0	28	19166;19170;22186;26440;26441;26442;26444;26446
+R-MMU-9954709	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+R-MMU-9954709	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9954709	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+R-MMU-9954709	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+R-MMU-9954709	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+R-MMU-9954709	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+R-MMU-9954709	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+R-MMU-9954709	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+R-MMU-9954709	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+R-MMU-9954709	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0140053	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	1	107732;118451;121022;218506;27397;65111;66242;66258;66419;69956
+GO:0140053	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	107732;118451;121022;218506;27397;65111;66242;66258;66419;69956
+GO:0140053	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0140053	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0140053	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0140053	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0140053	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0140053	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0140053	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0140053	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0140053	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0140053	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0140053	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0006575	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0006575	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0006575	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0006575	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0006575	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006575	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0006575	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0006575	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0006575	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	3	1.0	1.0	1.0	2	107885;108147;108156
+GO:0006575	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0006575	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0006575	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0006575	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0005840	1	GO CC: organelle inner membrane	26	26	0.0017692307692307693	0.0	0.002	1	107732;118451;121022;218506;27397;65111;66242;66258;66419;69956
+GO:0005840	2	Reactome: Mitochondrial translation termination	10	9	1.0	1.0	1.0	9	107732;110954;118451;121022;14852;218506;22186;225363;27397;65111;66242;66258;66419;67427;68052;69956
+GO:0005840	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0005840	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0005840	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005840	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0005840	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0005840	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0005840	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0005840	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0005840	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0005840	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0005840	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:0014047	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0014047	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0014047	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0014047	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0014047	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0014047	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0014047	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0014047	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:0014047	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0014047	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0014047	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0014047	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0014047	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	1	14609;67760
+CL:19290	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:19290	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:19290	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:19290	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:19290	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:19290	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:19290	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:19290	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	2	67890;77006
+CL:19290	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:19290	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:19290	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:19290	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:19290	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+CL:14159	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+CL:14159	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+CL:14159	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+CL:14159	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+CL:14159	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+CL:14159	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+CL:14159	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+CL:14159	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+CL:14159	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+CL:14159	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+CL:14159	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+CL:14159	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+CL:14159	13	Reactome: Azathioprine ADME	7	6	1.0	1.0	1.0	2	12215;20501;67760
+GO:0001649	1	GO CC: organelle inner membrane	26	26	0.0	0.0	0.0	0	
+GO:0001649	2	Reactome: Mitochondrial translation termination	10	10	0.0	0.0	0.0	0	
+GO:0001649	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:0001649	4	GO BP: mitochondrion organization	15	15	0.0	0.0	0.0	0	
+GO:0001649	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0001649	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	0	
+GO:0001649	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:0001649	8	GO BP: positive regulation of osteoblast differentiation	11	10	1.0	1.0	1.0	4	15951;17002;17125;18018;19055;381308;381629
+GO:0001649	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:0001649	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:0001649	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:0001649	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:0001649	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	
+GO:1901137	1	GO CC: organelle inner membrane	26	25	0.99976	0.998	1.0	15	108147;108156;14584;15452;17705;17716;17718;17719;17721;18102;22122;227620;26384;269523;28080;331487;54405;66052;66377;66681;66826;66925;94181
+GO:1901137	2	Reactome: Mitochondrial translation termination	10	10	0.002	0.002	0.002	0	
+GO:1901137	3	GO CC: proteasome complex	31	31	0.0	0.0	0.0	0	
+GO:1901137	4	GO BP: mitochondrion organization	15	15	0.0034666666666666665	0.0	0.026	0	
+GO:1901137	5	GO BP: peptide metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1901137	6	STRING clusters: Nucleotide-sugar biosynthetic process, and Galactose catabolism	6	6	0.0	0.0	0.0	3	14584;22122;227620;26384;94181
+GO:1901137	7	GO BP: positive regulation of proteasomal ubiquitin-dependent protein catabolic process	11	11	0.0	0.0	0.0	0	
+GO:1901137	8	GO BP: positive regulation of osteoblast differentiation	11	11	0.0	0.0	0.0	0	
+GO:1901137	9	STRING clusters: One carbon pool by folate, and De novo AMP biosynthetic process	4	4	0.0	0.0	0.0	0	
+GO:1901137	10	STRING clusters: Mixed, incl. BLOC complex, and Melanin biosynthesis	3	3	0.0	0.0	0.0	0	
+GO:1901137	11	GO BP: tRNA threonylcarbamoyladenosine metabolic process	3	3	0.0	0.0	0.0	0	
+GO:1901137	12	STRING clusters: Protein phosphatase type 2A complex	3	3	0.0	0.0	0.0	0	
+GO:1901137	13	Reactome: Azathioprine ADME	7	7	0.0	0.0	0.0	0	

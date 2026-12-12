@@ -30,35 +30,38 @@
     }
   },
   "inputs": {
-    "background.txt": "9f3fc22173ba78e9d1fcb6e59adfb38347a7e824e49d7e77058b53ef6eff515f",
+    "background.txt": "8abf26de4b900b7b14b80d799607d22392d30a662daa5d7a3dbd2648b1043a84",
     "config.json": "e4d607636d2bc925a5483b6427745392754050a4bc8988584e62ca2f4d2e1da7",
-    "query.txt": "6eac6d3381db8b12590ff39db7cf249cc6341ee72528de29caff35ac361062e2",
-    "sets.tsv": "3ac87192d8fb91cb96ceaae5ed4d87ffcf5b96bbc2f1b03846c1c99655c3bba6"
+    "query.txt": "27235a57290ce720f19afe7b4816bdb92dafb42e69dc9c82fc04bb7ec5fb85aa",
+    "sets.tsv": "4ddf08bd7364fb6126d4cd87951e57830302c1c23443080b277077a9d7a0e569"
   },
-  "study": "PC1468 mouse cardiac injury proteomics",
+  "study": "PC1468 mouse cardiac injury | Integrated proteomics ORA",
   "reference": "https://doi.org/10.5281/zenodo.23067982",
   "status": "complete",
   "outputs": {
-    "analyses/context/coassignment.tsv": "5bfcf5271b11d020111331a2a03c4ceb4f5db8689106d5aed85c3ea858838408",
-    "analyses/context/consensus_cores.tsv": "7a0255d9f1edd94ebe1edd36ce6ca632a7e8d3c508a87ef232f28758ae24bbb6",
-    "analyses/context/consensus_terms.tsv": "60cef0e24dfeb75bbab6cac36de0d3a50b4d4cdc27687db04ae31b2f98c07f30",
-    "analyses/context/membership_core_profiles.tsv": "db9cab06c1e0b204c45898b5cc9261f58a3e8c86c7a4da15f564edec1511fb57",
-    "analyses/context/membership_evidence.json": "775d6ed481524de71f96955424dd9a9737a24ecf2abec2a4e737288a01d39dde",
-    "analyses/context/membership_evidence.tsv": "43d3fc0894d76950aa3678577e4f1bebd93a8bf2cb67328f79764af16809d586",
-    "analyses/context/protocol.json": "520e23f278ee5159bedef92125815b18e4350805138632e9bbe1171c22076dda",
-    "analyses/context/runs.tsv": "5dea4d7c1400faf77b139a96de75ec957911dcb9376b6c21e9b475a589cd1a78",
-    "analyses/fdr/coassignment.tsv": "942b5e12b091a993ca69cb5e4fff4340c070e7ff7495db127b30749c13099609",
-    "analyses/fdr/consensus_cores.tsv": "930dcd035c50cdf879ccbdac4b5446b71b55ee244fd85a5d5cdd39b7d976fe55",
-    "analyses/fdr/consensus_terms.tsv": "321e216269cd1cd57a023ee863a925c106805a89183e0632861333635953582b",
-    "analyses/fdr/membership_core_profiles.tsv": "cd65b06d74a95866342abeccbaf3054b14f98ea4069b324f9645c13f581f22f8",
-    "analyses/fdr/membership_evidence.json": "d1d0c2dfbeb9bdde1b2e4f051b1871bc31598a82e3a253d1b7856a74ab6ae327",
-    "analyses/fdr/membership_evidence.tsv": "0da479b781f9485ba335b4a103ee93642928f50be583db6016daa08e7d945420",
-    "analyses/fdr/protocol.json": "58a15f24a00bfa11ab23a3e6b29933bac5fe41e87cec0b4035e8f8ea67746741",
-    "analyses/fdr/runs.tsv": "e8508149ab3e86b81f815ed80ccd93931b1331fb72e3d57278af45e83f89f366",
-    "context.svg": "d155d2e3c258ba2815f8b6132a3993ae25480e054905562bb0bc75c0595b16b5",
-    "index.html": "2afbbf98457917547f1c7da3c9e0e5dfafa626d8107ddf34b305f0b913e29979",
-    "map.svg": "3f3099a14b18b62264e0622902d92ac9af78a60a228dd1790cce0d532345aa3b",
-    "map_data.json": "6f6915954af37d2da24be9936d28caacdae740a49525a3fe7f259099b524c3e3"
+    "analyses/context/coassignment.tsv": "7b393782e55195f0279c1c6c48f912647fe74f8f9bc52a6aac54fd7c5ec5f46d",
+    "analyses/context/consensus_cores.tsv": "db36ebce799da5a7799d1535baa025fc7e7585ac111408da4c93c2ac18a660f1",
+    "analyses/context/consensus_terms.tsv": "5ce00ec1185a9ea09234a72b52156bb550a1275b1d44de4c2449545106349f57",
+    "analyses/context/membership_core_profiles.tsv": "130d19f169b034a7de4ff426a47aa650d014b22bd7f083e60d20cead5ae8c646",
+    "analyses/context/membership_evidence.json": "072bbe715dae75e70e1c24a1efb6773bd0b409f43eb166465047c8d8c1070cd7",
+    "analyses/context/membership_evidence.tsv": "626ce751daad8c1f9ed8707f71dea0c7f8c3d155eb1f60d2cd985c834d0fbbcd",
+    "analyses/context/protocol.json": "c58c710b67ba4ec0e68d3cd7757fde69f65814ccb3c1cf693893d9c155869d9e",
+    "analyses/context/runs.tsv": "00a32527bd1855d496162423db3be4c925cd48404797b62a729c13f070c8d923",
+    "analyses/fdr/coassignment.tsv": "88e2d50d56226e59eff6a84943a0bd9c2e32d585a57db0e532ed8515d2007921",
+    "analyses/fdr/consensus_cores.tsv": "a665619898d8561748d5025ce597eb304392354f38e8fd84793ffd6b978fb16d",
+    "analyses/fdr/consensus_terms.tsv": "18263884af87fe39082f96c6943f86435b555416a05b9ac63a790b420cc30bca",
+    "analyses/fdr/membership_core_profiles.tsv": "851586e09f33f8754e2bfeb4a4ef7bfcdcb0a47c3b7c526ffd64b2d50bee4aa0",
+    "analyses/fdr/membership_evidence.json": "685b8fa274681d511f40bd5ebe88c939816b7a2649b8b553541403e50b66ff25",
+    "analyses/fdr/membership_evidence.tsv": "aa444eec49e8621839d5541271400bd382b5aac56007182fc827d604ccebdcbe",
+    "analyses/fdr/protocol.json": "c35b50cb319bf4c10a38abe18a33a4905c02752c71d9be492f7dcdcebbd17f75",
+    "analyses/fdr/runs.tsv": "a9d1ba150b81e5a0ff2a5a43a9cbc4eaa05db157219d54cf700f2ca315714e4e",
+    "context.svg": "92074c754f35a0febadeaa794be1a1d0ce58f74075f3af8afb982fd8e5aa47d5",
+    "index.html": "8940ae56a086bb6018a139981c81351ba7f06278e4aedd658f5015ee63ac3561",
+    "map.svg": "5ac55d669478100ba579deb8cdf64a62b9128aa76273ba0d8ec4b7427f23b161",
+    "map_data.json": "bc11b198e2d413bfb4a934f2117cb461daba6b53a75c65f32b5b5c20129f366f",
+    "all-terms.tsv": "df67e2468a9b2cf182199f3a48f7db30b3fbc915681c762653d107b1d64ad771",
+    "comparison.html": "a41a35b6a4edb08f1da068f7e762ebecb1bfc4cc8f3d6d88b7285ce47f403501",
+    "comparison-provenance.json": "36fc9e9fc04ffb915fbe04416a77a1b2007624da5b707180513f9bc51788fd8e"
   },
   "inputs_note": "Digests refer to canonical inputs after engine normalization.",
   "engine_version": "0.4.2",
@@ -76,8 +79,8 @@
         "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
         "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
         "scope": "Fixed displayed graph for this evidence view",
-        "terms_assessed": 80,
-        "links": 2860
+        "terms_assessed": 50,
+        "links": 561
       },
       "context": {
         "algorithm": "louvain",
@@ -88,9 +91,32 @@
         "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
         "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
         "scope": "Fixed displayed graph for this evidence view",
-        "terms_assessed": 31,
-        "links": 289
+        "terms_assessed": 133,
+        "links": 837
       }
+    }
+  },
+  "annotation_sources": {
+    "Reactome": {
+      "version": "98",
+      "license": "CC0-1.0",
+      "record": "https://doi.org/10.5281/zenodo.24067822"
+    },
+    "WikiPathways": {
+      "version": "2026-12-11",
+      "license": "CC0-1.0",
+      "record": "https://data.wikipathways.org/"
+    },
+    "GO": {
+      "version": "org.Mm.eg.db 3.22.0; GO.db 3.23.1",
+      "license": "CC-BY-4.0",
+      "record": "https://geneontology.org/page/use-and-license"
+    },
+    "STRING": {
+      "version": "12.5",
+      "license": "CC-BY-4.0",
+      "taxon": 10090,
+      "record": "https://string-db.org/cgi/access.pl"
     }
   }
 }
