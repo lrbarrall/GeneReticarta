@@ -7,7 +7,7 @@
   const svg=document.getElementById('network');
   if(!input||!bar||!viewport||!svg)return;
   // Put the control beside the graphic, after the optional analyses and exports.
-  viewport.before(bar);
+  (viewport.closest('.map-workspace')||viewport).before(bar);
   const style=document.createElement('style');
   style.textContent=`
     .figure-shell{overflow:clip}

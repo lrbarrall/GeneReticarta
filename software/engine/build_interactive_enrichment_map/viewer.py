@@ -108,7 +108,7 @@ def _build_single_viewer(tables, out, metadata, config):
       }
       if(geneLine)geneLines.push(geneLine);
       geneLines.forEach((line,index)=>{
-        const span=el("tspan",{x:0,dy:index===0?-(geneLines.length-1)*9:18},text);
+        const span=el("tspan",{x:0,dy:(index===0?-(geneLines.length-1)*9:18)*textScale()},text);
         span.textContent=line;
       });''')
     html=html.replace('font-size: 12.0px','font-size: 20.0px').replace('font-size: 19.0px','font-size: 32.0px')

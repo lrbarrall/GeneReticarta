@@ -65,46 +65,43 @@ def estimate_label(lines: list[str], font_size: float) -> tuple[float, float]:
     return width, height
 
 def place_labels(labels: list[dict[str, object]]) -> None:
-    for label in labels:
-        label["cx"] = float(label["anchor_x"])
-        label["cy"] = float(label["anchor_y"])
-
+    anchors = [(float(label["anchor_x"]), float(label["anchor_y"])) for label in labels]
+    widths = [float(label["width"]) for label in labels]
+    heights = [float(label["height"]) for label in labels]
+    xs = [x for x, _ in anchors]
+    ys = [y for _, y in anchors]
+    bounds = [(38+w/2, VIEW_W-38-w/2, 116+h/2, VIEW_H-130-h/2)
+              for w, h in zip(widths, heights)]
     for _ in range(260):
-        for label in labels:
-            label["cx"] = float(label["cx"]) + (float(label["anchor_x"]) - float(label["cx"])) * 0.012
-            label["cy"] = float(label["cy"]) + (float(label["anchor_y"]) - float(label["cy"])) * 0.012
+        for i, (x, y) in enumerate(anchors):
+            xs[i] += (x-xs[i])*0.012
+            ys[i] += (y-ys[i])*0.012
+        for i, (aw, ah) in enumerate(zip(widths, heights)):
+            x, y = xs[i], ys[i]
+            for j in range(i+1, len(labels)):
+                bx = xs[j]
+                overlap_x = (aw+widths[j])/2+3-abs(x-bx)
+                if overlap_x <= 0:
+                    continue
+                by = ys[j]
+                overlap_y = (ah+heights[j])/2+2-abs(y-by)
+                if overlap_y <= 0:
+                    continue
+                if overlap_x < overlap_y:
+                    push = overlap_x*0.50*(-1 if x < bx else 1)
+                    x += push
+                    xs[j] = bx-push
+                else:
+                    push = overlap_y*0.50*(-1 if y < by else 1)
+                    y += push
+                    ys[j] = by-push
+            xs[i], ys[i] = x, y
+        for i, (left, right, top, bottom) in enumerate(bounds):
+            xs[i] = min(right, max(left, xs[i]))
+            ys[i] = min(bottom, max(top, ys[i]))
+    for label, x, y in zip(labels, xs, ys):
+        label["cx"], label["cy"] = x, y
 
-        for i, a in enumerate(labels):
-            aw = float(a["width"])
-            ah = float(a["height"])
-            acx = float(a["cx"])
-            acy = float(a["cy"])
-            for b in labels[i + 1 :]:
-                bw = float(b["width"])
-                bh = float(b["height"])
-                bcx = float(b["cx"])
-                bcy = float(b["cy"])
-                overlap_x = (aw + bw) / 2 + 3 - abs(acx - bcx)
-                overlap_y = (ah + bh) / 2 + 2 - abs(acy - bcy)
-                if overlap_x > 0 and overlap_y > 0:
-                    if overlap_x < overlap_y:
-                        direction = -1 if acx < bcx else 1
-                        push = overlap_x * 0.50
-                        acx += direction * push
-                        b["cx"] = bcx - direction * push
-                    else:
-                        direction = -1 if acy < bcy else 1
-                        push = overlap_y * 0.50
-                        acy += direction * push
-                        b["cy"] = bcy - direction * push
-            a["cx"] = acx
-            a["cy"] = acy
-
-        for label in labels:
-            w = float(label["width"])
-            h = float(label["height"])
-            label["cx"] = min(VIEW_W - 38 - w / 2, max(38 + w / 2, float(label["cx"])))
-            label["cy"] = min(VIEW_H - 130 - h / 2, max(116 + h / 2, float(label["cy"])))
 
 def marker_points(source_group: str, radius: float) -> str:
     if source_group == "Reactome":
@@ -983,6 +980,7 @@ def build_html(payload: dict[str, object]) -> str:
 
     const edgeElements = new Map();
     const edgeLabelElements = new Map();
+    const edgeIndices = new Map(payload.edges.map((edge,index) => [edge,index]));
     payload.edges.forEach((edge, index) => {{
       const line = el("line", {{
         class: "edge",
@@ -999,6 +997,10 @@ def build_html(payload: dict[str, object]) -> str:
       }}, edgeLayer);
       edgeElements.set(edge, line);
 
+    }});
+
+    function createEdgeLabel(edge) {{
+      const index = edgeIndices.get(edge);
       if (edge.gene_label) {{
         const dx = edge.x2 - edge.x1;
         const dy = edge.y2 - edge.y1;
@@ -1006,7 +1008,6 @@ def build_html(payload: dict[str, object]) -> str:
         if (angle > 90 || angle < -90) angle += 180;
         const group = el("g", {{
           class: "edge-gene-label",
-          transform: edgeLabelTransform(edge),
           "data-source": edge.source,
           "data-target": edge.target,
           "data-index": index
@@ -1018,8 +1019,10 @@ def build_html(payload: dict[str, object]) -> str:
         }}, group);
         text.textContent = edge.gene_label;
         edgeLabelElements.set(edge, group);
+        group.setAttribute("transform", edgeLabelTransform(edge));
+        return group;
       }}
-    }});
+    }}
 
     for (const node of payload.nodes) {{
       const labelLink = el("line", {{

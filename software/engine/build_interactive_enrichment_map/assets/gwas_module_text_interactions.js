@@ -31,8 +31,12 @@ function labelCollisionIndex(boxes,cellSize=256) {
   boxes.forEach(add);return {add,clear};
 }
 
+let textMetricsKey;
 function syncTextMetrics(focused) {
   const scale=textScale();
+  const key=scale+'|'+(selectedModuleId||'');
+  if(key===textMetricsKey)return;
+  textMetricsKey=key;
   svg.style.setProperty('--map-text-scale',scale);
   labelElements.forEach(label=>{
     label.querySelectorAll('tspan').forEach((span,index)=>
@@ -209,13 +213,20 @@ function layoutModuleFocus(resetZoom=false) {
 
 let selectedModuleId=null;
 
+const moduleEdges = new Map();
+for (const edge of payload.edges) {
+  const key = String(nodeById.get(edge.source).module);
+  if (key !== String(nodeById.get(edge.target).module)) continue;
+  if (!moduleEdges.has(key)) moduleEdges.set(key, []);
+  moduleEdges.get(key).push(edge);
+}
+
 function internalModuleEdges(moduleId) {
-  const key=String(moduleId);
-  return payload.edges.filter(edge=>String(nodeById.get(edge.source).module)===key&&
-    String(nodeById.get(edge.target).module)===key);
+  return moduleEdges.get(String(moduleId)) || [];
 }
 
 function clearModuleSelection() {
+  if(!selectedModuleId)return;
   selectedModuleId=null;
   svg.classList.remove('module-selection');
   viewport.classList.remove('module-viewport');
@@ -246,23 +257,11 @@ function setModuleReadout() {
 function highlightModuleSelection() {
   const ids=new Set((nodesByModule.get(selectedModuleId)||[]).map(node=>node.id));
   const edges=internalModuleEdges(selectedModuleId);
+  refreshGeneLabels();
   svg.classList.add('has-selection','module-selection');
   viewport.classList.add('module-viewport');
   svg.dataset.selectedModule=selectedModuleId;
-  svg.querySelectorAll('.node-marker,.label-group[data-id],.label-link').forEach(item=>{
-    const member=ids.has(item.dataset.id);
-    item.classList.toggle('dimmed',!member);
-    item.classList.toggle('is-module-member',member);
-    item.classList.toggle('is-active',member);
-    item.classList.remove('is-selected','is-expanded');
-    if(item.matches('.label-group'))item.setAttribute('aria-pressed','false');
-  });
-  svg.querySelectorAll('.edge,.edge-gene-label').forEach(item=>{
-    const internal=ids.has(item.dataset.source)&&ids.has(item.dataset.target);
-    item.classList.toggle('is-related',internal);
-    item.classList.toggle('dimmed',!internal);
-    item.classList.remove('is-inspected');
-  });
+  updateSelectionHighlights(ids, edges, null, true);
   svg.querySelectorAll('.module-hull,.module-link,.module-label').forEach(item=>{
     const selected=String(item.dataset.module)===selectedModuleId;
     item.classList.toggle('is-active',selected);
@@ -293,7 +292,7 @@ function selectModule(moduleId,event) {
 function renderModuleDetails(moduleId) {
   const module=moduleById.get(moduleId);
   const members=nodesByModule.get(moduleId)||[];
-  const edges=internalModuleEdges(moduleId).sort((a,b)=>(b.similarity??b.jaccard)-(a.similarity??a.jaccard));
+  const edges=[...internalModuleEdges(moduleId)].sort((a,b)=>(b.similarity??b.jaccard)-(a.similarity??a.jaccard));
   const panel=document.getElementById('details');panel.replaceChildren();
   const title=document.createElement('strong');title.textContent=module.theme_label;
   const stats=document.createElement('p');stats.className='evidence-facts';
@@ -466,7 +465,8 @@ function cancelLayoutAnimation() {
 
 function animateLayout(targets) {
   cancelLayoutAnimation();
-  const from=new Map(Array.from(nodePositions,([id,position])=>[id,{...position}]));
+  const from=new Map(Array.from(targets.keys(),id=>[id,{...nodePositions.get(id)}]));
+  const movedEdges=new Set([...targets.keys()].flatMap(id=>relatedEdges.get(id)||[]));
   const duration=(document.getElementById('auto-fit')?.checked||window.matchMedia('(prefers-reduced-motion: reduce)').matches)?0:320;
   let start=null; svg.classList.add('layout-moving');
   const step=time=>{
@@ -479,7 +479,7 @@ function animateLayout(targets) {
         next[key]=old[key]+(target[key]-old[key])*eased;
       applyNodeLayout(id,next);
     }
-    for(const edge of payload.edges) updateEdgePosition(edge);
+    for(const edge of movedEdges) updateEdgePosition(edge);
     if(t<1) layoutFrame=requestAnimationFrame(step);
     else {layoutFrame=null;svg.classList.remove('layout-moving');window.__enrichmentCamera?.layoutComplete();}
   };
@@ -497,23 +497,36 @@ function setHoverReadout(node) {
   hoverSummary.append(name,info);
 }
 
+let highlightedNodes=new Set();
+let highlightedEdges=new Set();
+function updateSelectionHighlights(nodes,edges,selected,moduleFocus){
+  for(const id of new Set([...highlightedNodes,...nodes])){
+    const active=nodes.has(id);
+    const label=labelElements.get(id);
+    for(const item of [markerElements.get(id),label,labelLinkElements.get(id)]){
+      if(!item)continue;
+      item.classList.remove('dimmed');
+      item.classList.toggle('is-active',moduleFocus?active:id===selected);
+      item.classList.toggle('is-selected',id===selected);
+      item.classList.toggle('is-module-member',moduleFocus&&active);
+      item.classList.toggle('is-expanded',!moduleFocus&&active);
+    }
+    label?.setAttribute('aria-pressed',String(id===selected));
+  }
+  const currentEdges=new Set(edges);
+  for(const edge of new Set([...highlightedEdges,...currentEdges])){
+    const item=edgeElements.get(edge);
+    item.classList.remove('dimmed','is-inspected');
+    item.classList.toggle('is-related',currentEdges.has(edge));
+  }
+  highlightedNodes=nodes;
+  highlightedEdges=currentEdges;
+}
+
 function highlightSelection(id) {
   const related=relatedEdges.get(id)||[];
   const active=new Set([id]);related.forEach(edge=>{active.add(edge.source);active.add(edge.target);});
-  svg.querySelectorAll('.node-marker,.label-group[data-id],.label-link').forEach(item=>{
-    const selected=item.dataset.id===id;
-    item.classList.toggle('dimmed',!active.has(item.dataset.id));
-    item.classList.toggle('is-active',selected);
-    item.classList.toggle('is-selected',selected);
-    item.classList.toggle('is-expanded',active.has(item.dataset.id));
-    if(item.matches('.label-group'))item.setAttribute('aria-pressed',String(selected));
-  });
-  svg.querySelectorAll('.edge,.edge-gene-label').forEach(item=>{
-    item.classList.remove('is-inspected');
-    const isRelated=item.dataset.source===id||item.dataset.target===id;
-    item.classList.toggle('dimmed',!isRelated);
-    item.classList.toggle('is-related',isRelated);
-  });
+  updateSelectionHighlights(active, related, id, false);
   focusStatus.textContent=`Focus view · ${active.size-1} connected pathways · unrelated tiles hidden until Reset`;
   if(spreadControl.checked){document.getElementById('node-count').textContent=active.size;document.getElementById('edge-count').textContent=related.length;}
   document.getElementById('restore-overview').disabled=false;
@@ -533,6 +546,7 @@ function expandNeighborhood(id) {
   restoreHoverVisuals();
   const entering=!expandedPathwayId;
   expandedPathwayId=id;suppressHover=false;
+  refreshGeneLabels();
   svg.classList.toggle('focus-layout',spreadControl.checked);
   svg.classList.add('has-selection');
   if(spreadControl.checked){
@@ -546,6 +560,8 @@ function resetExpandedNeighborhood() {
   window.__enrichmentCamera?.newView();
   clearModuleSelection();
   cancelLayoutAnimation();restoreHoverVisuals();expandedPathwayId=null;suppressHover=false;focusGeometry=null;
+  refreshGeneLabels();
+  updateSelectionHighlights(new Set(),[],null,false);
   setCanvasSize(false);
   svg.classList.remove('focus-layout','has-selection');restoreOriginalPositions();clearFocus();
   focusStatus.textContent='Module overview';document.getElementById('restore-overview').disabled=true;
@@ -553,16 +569,21 @@ function resetExpandedNeighborhood() {
 }
 
 function handleBackgroundClick(event) {
-  if(event.target.closest('.label-group,.node-marker,.module-hull'))return;
+  if(event.target.closest('.label-group,.node-marker,.module-hull,.edge'))return;
   if(expandedPathwayId||selectedModuleId)resetAll();
 }
 svg.addEventListener('click',handleBackgroundClick);
 
+let hoveredElements=[];
+let hoveredNodes=[];
 function restoreHoverVisuals(){
+  const hadHover=hoverId!==null;
   hoverId=null;svg.classList.remove('has-hover');
   hoverOverlay.replaceChildren();
-  svg.querySelectorAll('.is-hovered,.is-hover-neighbor,.is-hover-related').forEach(item=>item.classList.remove('is-hovered','is-hover-neighbor','is-hover-related'));
-  for(const node of payload.nodes){const position=nodePositions.get(node.id);if(position){setMarkerPosition(node,position);setLabelPosition(node,position);}}
+  for(const item of hoveredElements)item.classList.remove('is-hovered','is-hover-neighbor','is-hover-related');
+  for(const key of hoveredNodes)setMarkerPosition(nodeById.get(key),nodePositions.get(key));
+  hoveredElements=[];hoveredNodes=[];
+  if(hadHover&&!selectedModuleId&&!expandedPathwayId)refreshGeneLabels();
 }
 
 function focusNode(id) {
@@ -575,14 +596,19 @@ function focusNode(id) {
     (String(nodeById.get(edge.source).module)===selectedModuleId&&String(nodeById.get(edge.target).module)===selectedModuleId));
   const active=new Set([id]);hoverEdges.forEach(e=>{active.add(e.source);active.add(e.target);});
   svg.classList.add('has-hover');
-  svg.querySelectorAll('.node-marker,.label-group[data-id],.label-link').forEach(item=>{
-    item.classList.toggle('is-hovered',item.dataset.id===id);
-    item.classList.toggle('is-hover-neighbor',active.has(item.dataset.id)&&item.dataset.id!==id);
-  });
-  svg.querySelectorAll('.edge,.edge-gene-label').forEach(item=>item.classList.toggle('is-hover-related',item.dataset.source===id||item.dataset.target===id));
+  refreshGeneLabels();
+  for(const edge of hoverEdges){
+    for(const element of [edgeElements.get(edge),edgeLabelElements.get(edge)]){
+      if(element){element.classList.add('is-hover-related');hoveredElements.push(element);}
+    }
+  }
   for(const key of active){
+    for(const element of [markerElements.get(key),labelElements.get(key),labelLinkElements.get(key)]){
+      if(element){element.classList.add(key===id?'is-hovered':'is-hover-neighbor');hoveredElements.push(element);}
+    }
     const member=nodeById.get(key),position=nodePositions.get(key);
     setMarkerPosition(member,{...position,nodeScale:position.nodeScale*(key===id?1.3:1.1)});
+    hoveredNodes.push(key);
   }
   const label=labelElements.get(id),position=nodePositions.get(id),box=label.querySelector('rect').getBBox();
   const cx=position.labelX+(box.x+box.width/2)*position.labelScale;
@@ -660,6 +686,7 @@ function renderDetails(id) {
 }
 
 function resetAll() {
+  clearPair();
   resetExpandedNeighborhood();zoomIndex=0;applyZoom(false);
   document.getElementById('search-status').textContent='';
   document.getElementById('search-results').replaceChildren();
@@ -676,7 +703,25 @@ spacingControl.addEventListener('input',()=>{
   if(selectedModuleId){layoutModuleFocus();return;}
   if(expandedPathwayId&&spreadControl.checked)animateLayout(buildExpandedLayout(expandedPathwayId));
 });
-genesControl.addEventListener('change',()=>svg.classList.toggle('show-edge-genes',genesControl.checked));
+function refreshGeneLabels(){
+  const selected=selectedModuleId ? internalModuleEdges(selectedModuleId) : relatedEdges.get(expandedPathwayId)||[];
+  const desired=new Set(genesControl.checked ? [...selected,...(relatedEdges.get(hoverId)||[])] : []);
+  for(const [edge,label] of edgeLabelElements){
+    if(!desired.has(edge)){label.remove();edgeLabelElements.delete(edge);}
+  }
+  const related=new Set(selected);
+  const hovered=new Set(relatedEdges.get(hoverId)||[]);
+  for(const edge of desired){
+    const label=edgeLabelElements.get(edge)||createEdgeLabel(edge);
+    if(!label)continue;
+    label.classList.toggle('is-related',related.has(edge));
+    label.classList.toggle('is-hover-related',hovered.has(edge));
+  }
+}
+genesControl.addEventListener('change',()=>{
+  svg.classList.toggle('show-edge-genes',genesControl.checked);
+  refreshGeneLabels();
+});
 document.getElementById('text-size').addEventListener('input',changeTextSize);
 document.getElementById('find').addEventListener('click',()=>{
   const query=document.getElementById('search').value.trim().toLowerCase();
@@ -705,3 +750,53 @@ svg.querySelectorAll('.module-label').forEach(group=>{
 document.addEventListener('keydown',event=>{if(event.key==='Escape')resetAll();});
 setHoverReadout(null);
 window.__gwasMap={focusNode,focusModule,clearFocus,expandNeighborhood,resetExpandedNeighborhood};
+
+const pairPanel=document.getElementById('pair-inspector');
+const pairResults=document.getElementById('pair-result');
+const pairCandidates=document.getElementById('pair-candidates');
+const pairInputs=[document.getElementById('pair-first'),document.getElementById('pair-second')];
+const pathwayNames=new Map();
+for(const node of payload.nodes){
+  const name=node.description;
+  pathwayNames.set(name,(pathwayNames.get(name)||0)+1);
+}
+const pairNames=new Map(payload.nodes.map(node=>[node.id,pathwayNames.get(node.description)===1
+  ?node.description:`${node.description} [${node.uid||node.id}]`]));
+const pairIds=new Map([...pairNames].map(([id,name])=>[name,id]));
+for(const name of [...pairIds.keys()].sort((a,b)=>a.localeCompare(b))){
+  const option=document.createElement('option');
+  option.value=name;pairCandidates.append(option);
+}
+function showPair(edge){
+  const {source,target}=edge;
+  pairInputs[0].value=pairNames.get(source);
+  pairInputs[1].value=pairNames.get(target);
+  const genes=edge.shared_gene_symbols.split(';').filter(Boolean);
+  const summary=document.createElement('strong');
+  summary.textContent=`${genes.length} shared genes · ${payload.meta.similarity_label||'Jaccard'} ${fmt(edge.similarity??edge.jaccard,3)}`;
+  const list=document.createElement('p');
+  list.id='pair-genes';list.textContent=genes.join(', ');
+  pairResults.replaceChildren(summary,list);
+}
+function findPair(){
+  const [a,b]=pairInputs.map(input=>pairIds.get(input.value.trim()));
+  if(!a||!b||a===b){
+    pairResults.textContent='Choose two different pathways from the suggestions.';
+    return;
+  }
+  const edge=relatedEdges.get(a).find(e=>e.source===b||e.target===b);
+  if(edge)showPair(edge);
+  else pairResults.textContent='No displayed link connects these pathways in this view.';
+}
+document.getElementById('pair-find').addEventListener('click',findPair);
+for(const input of pairInputs)input.addEventListener('keydown',event=>{
+  if(event.key==='Enter'){event.preventDefault();findPair();}
+});
+svg.addEventListener('click',event=>{
+  const line=event.target.closest('.edge[data-index]');
+  if(line)showPair(payload.edges[Number(line.dataset.index)]);
+});
+function clearPair(){
+  pairPanel.reset();
+  pairResults.textContent='Select a link on the map or look up two pathways.';
+}

@@ -1,0 +1,2416 @@
+{
+  "mode": "batch",
+  "repeats": 5,
+  "browser": "151.0.7922.34",
+  "cpu": "Apple M4",
+  "datasets": {
+    "caudate": {
+      "panel": [
+        {
+          "batchMs": 442.85375,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.79999999701977
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.799999997019768,
+              "secondFrameMs": 33.70000000298023
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.299999997019768,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.400000005960464
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.299999997019768,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.30000000447035,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.299999997019768,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.900000005960464,
+              "secondFrameMs": 33.30000000447035
+            }
+          ]
+        },
+        {
+          "batchMs": 436.52758299999914,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.5
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 34
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.599999994039536,
+              "secondFrameMs": 32.399999998509884
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.399999998509884
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.19999999552965,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.400000005960464,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 0.09999999403953552,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 17.299999997019768,
+              "secondFrameMs": 33.19999999552965
+            }
+          ]
+        },
+        {
+          "batchMs": 439.5712079999994,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 0.3999999985098839,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.700000002980232,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.80000000447035,
+              "secondFrameMs": 34.30000000447035
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 15.5,
+              "secondFrameMs": 31.299999997019768
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 18.700000002980232,
+              "secondFrameMs": 34.30000000447035
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 18.19999999552965,
+              "secondFrameMs": 33.599999994039536
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.399999998509884,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.399999998509884,
+              "secondFrameMs": 33.099999994039536
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33
+            }
+          ]
+        },
+        {
+          "batchMs": 438.84950000000026,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.700000002980232,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.799999997019768,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.100000001490116
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 0.09999999403953552,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 17.599999994039536,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.600000001490116,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.30000000447035,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 0.3999999985098839,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 18.099999994039536,
+              "secondFrameMs": 34
+            }
+          ]
+        },
+        {
+          "batchMs": 436.38050000000294,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.400000005960464,
+              "secondFrameMs": 33.400000005960464
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.700000002980232,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.5,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.700000002980232,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 0.4000000059604645,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.400000005960464,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 17.799999997019768,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.399999998509884,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 18.200000002980232,
+              "secondFrameMs": 33.70000000298023
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16,
+              "secondFrameMs": 33
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 17.19999999552965,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.299999997019768,
+              "secondFrameMs": 33
+            }
+          ]
+        }
+      ],
+      "cytoscape": [
+        {
+          "batchMs": 3425.4511249999996,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 280.6000000014901,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 283.69999999552965,
+              "secondFrameMs": 299.3999999985099
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 75,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 84.19999999552965,
+              "secondFrameMs": 100.39999999850988
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 181.29999999701977,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 183.89999999850988,
+              "secondFrameMs": 200.20000000298023
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 280.80000000447035,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 284.90000000596046,
+              "secondFrameMs": 299.90000000596046
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 280.40000000596046,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 283.30000000447035,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 280.70000000298023,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 283.6000000014901,
+              "secondFrameMs": 299.70000000298023
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 281,
+              "actionMs": 0.5,
+              "firstFrameMs": 284.5,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 280.3999999985099,
+              "actionMs": 0.5,
+              "firstFrameMs": 283.69999999552965,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 280.19999999552965,
+              "actionMs": 0.6999999955296516,
+              "firstFrameMs": 283.8999999985099,
+              "secondFrameMs": 298.8999999985099
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 282.59999999403954,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284.8999999985099,
+              "secondFrameMs": 301
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 281.20000000298023,
+              "actionMs": 0.5,
+              "firstFrameMs": 284,
+              "secondFrameMs": 299.90000000596046
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 281,
+              "actionMs": 0.5999999940395355,
+              "firstFrameMs": 283.79999999701977,
+              "secondFrameMs": 299.8999999985099
+            }
+          ]
+        },
+        {
+          "batchMs": 3479.247625000001,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 284.70000000298023,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 285.1000000014901,
+              "secondFrameMs": 299.70000000298023
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 40.69999999552965,
+              "actionMs": 0.5,
+              "firstFrameMs": 50.29999999701977,
+              "secondFrameMs": 66.59999999403954
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 218.10000000149012,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 218.60000000149012,
+              "secondFrameMs": 233.39999999850988
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 286.70000000298023,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 287.6000000014901,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 285.20000000298023,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 286,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 284.29999999701977,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284.8999999985099,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 283.3999999985099,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 283.8999999985099,
+              "secondFrameMs": 299
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 285.29999999701977,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 285.69999999552965,
+              "secondFrameMs": 301
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 284.19999999552965,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 284.59999999403954,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 284.19999999552965,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 284.59999999403954,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 285.1000000014901,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 285.6000000014901,
+              "secondFrameMs": 300.1000000014901
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 284.19999999552965,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 299.09999999403954,
+              "secondFrameMs": 316.79999999701977
+            }
+          ]
+        },
+        {
+          "batchMs": 3484.698208,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 277.80000000447035,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 285.20000000298023,
+              "secondFrameMs": 299.3999999985099
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 30.80000000447035,
+              "actionMs": 1,
+              "firstFrameMs": 34.600000001490116,
+              "secondFrameMs": 50.70000000298023
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 226.79999999701977,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 234.5,
+              "secondFrameMs": 249.79999999701977
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 277.1000000014901,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284.1000000014901,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 277.09999999403954,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 284.8999999985099,
+              "secondFrameMs": 299.79999999701977
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 276.69999999552965,
+              "actionMs": 0.5,
+              "firstFrameMs": 284.8999999985099,
+              "secondFrameMs": 300.19999999552965
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 276.8999999985099,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 284.20000000298023,
+              "secondFrameMs": 299.20000000298023
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 278.09999999403954,
+              "actionMs": 0.6999999955296516,
+              "firstFrameMs": 285,
+              "secondFrameMs": 300.3999999985099
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 277.1000000014901,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 284.5,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 278.30000000447035,
+              "actionMs": 0.5,
+              "firstFrameMs": 285.1000000014901,
+              "secondFrameMs": 299.80000000447035
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 279.6000000014901,
+              "actionMs": 0.5,
+              "firstFrameMs": 284.1000000014901,
+              "secondFrameMs": 300.79999999701977
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 277.6000000014901,
+              "actionMs": 0.5,
+              "firstFrameMs": 283.1000000014901,
+              "secondFrameMs": 299.8999999985099
+            }
+          ]
+        },
+        {
+          "batchMs": 3479.9927500000013,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 281.19999999552965,
+              "actionMs": 0.5999999940395355,
+              "firstFrameMs": 283.5,
+              "secondFrameMs": 299.5
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 32.400000005960464,
+              "actionMs": 0.8000000044703484,
+              "firstFrameMs": 35.80000000447035,
+              "secondFrameMs": 49.900000005960464
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 230.10000000149012,
+              "actionMs": 0.5,
+              "firstFrameMs": 233.90000000596046,
+              "secondFrameMs": 249.90000000596046
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 280.8999999985099,
+              "actionMs": 0.5999999940395355,
+              "firstFrameMs": 284,
+              "secondFrameMs": 299.5
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 280.70000000298023,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 284.30000000447035,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 280.3999999985099,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284.79999999701977,
+              "secondFrameMs": 300.3999999985099
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 280,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 285.1000000014901,
+              "secondFrameMs": 300.29999999701977
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 279.80000000447035,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 283,
+              "secondFrameMs": 299.90000000596046
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 279,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 284.20000000298023,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 279.3999999985099,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 284.6000000014901,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 280.1000000014901,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 283.6000000014901,
+              "secondFrameMs": 298.70000000298023
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 280.79999999701977,
+              "actionMs": 0.5,
+              "firstFrameMs": 285.3999999985099,
+              "secondFrameMs": 300.69999999552965
+            }
+          ]
+        },
+        {
+          "batchMs": 3477.8932499999974,
+          "samples": [
+            {
+              "key": "term_14|term_7",
+              "domMs": 289.30000000447035,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 290.20000000298023,
+              "secondFrameMs": 301
+            },
+            {
+              "key": "term_1|term_4",
+              "domMs": 42.70000000298023,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 50.20000000298023,
+              "secondFrameMs": 66.29999999701977
+            },
+            {
+              "key": "term_2|term_4",
+              "domMs": 221.20000000298023,
+              "actionMs": 0.5,
+              "firstFrameMs": 234.5,
+              "secondFrameMs": 250.30000000447035
+            },
+            {
+              "key": "term_25|term_26",
+              "domMs": 269.8999999985099,
+              "actionMs": 0.5999999940395355,
+              "firstFrameMs": 284.59999999403954,
+              "secondFrameMs": 300.19999999552965
+            },
+            {
+              "key": "term_14|term_25",
+              "domMs": 270.70000000298023,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 283.80000000447035,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_17|term_23",
+              "domMs": 271.1000000014901,
+              "actionMs": 0.5,
+              "firstFrameMs": 271.79999999701977,
+              "secondFrameMs": 283.29999999701977
+            },
+            {
+              "key": "term_12|term_17",
+              "domMs": 288.30000000447035,
+              "actionMs": 0.5,
+              "firstFrameMs": 300.70000000298023,
+              "secondFrameMs": 316.5
+            },
+            {
+              "key": "term_21|term_4",
+              "domMs": 270.5,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 284.79999999701977,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_30|term_4",
+              "domMs": 270.70000000298023,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 284,
+              "secondFrameMs": 300.20000000298023
+            },
+            {
+              "key": "term_10|term_25",
+              "domMs": 270.6000000014901,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 283,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_17|term_25",
+              "domMs": 269.3999999985099,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 283.6000000014901,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_18|term_19",
+              "domMs": 268.6000000014901,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 283.8999999985099,
+              "secondFrameMs": 299.8999999985099
+            }
+          ]
+        }
+      ]
+    },
+    "reheat": {
+      "panel": [
+        {
+          "batchMs": 435.94770900000003,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.100000001490116,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 19.100000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 18.80000000447035,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 18.799999997019768,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 18.30000000447035,
+              "secondFrameMs": 32.400000005960464
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 20.200000002980232,
+              "secondFrameMs": 34.400000005960464
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 0.09999999403953552,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 19.5,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.899999998509884,
+              "secondFrameMs": 33.399999998509884
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 20.5,
+              "secondFrameMs": 34.399999998509884
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 18.30000000447035,
+              "secondFrameMs": 32.30000000447035
+            }
+          ]
+        },
+        {
+          "batchMs": 436.32166700000016,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.200000002980232,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 18.899999998509884,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 18.799999997019768,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 18.899999998509884,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 0.09999999403953552,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 19.19999999552965,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.100000001490116,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.400000005960464
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 19.200000002980232,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 19.200000002980232,
+              "secondFrameMs": 33.5
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 19.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 21.100000001490116,
+              "secondFrameMs": 33.600000001490116
+            }
+          ]
+        },
+        {
+          "batchMs": 436.20391599999857,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 19.100000001490116,
+              "secondFrameMs": 33.399999998509884
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.19999999552965,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 19.19999999552965,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 19.399999998509884,
+              "secondFrameMs": 34.100000001490116
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 18.19999999552965,
+              "secondFrameMs": 32.29999999701977
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.19999999552965,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 20.5,
+              "secondFrameMs": 33.599999994039536
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 20.600000001490116,
+              "secondFrameMs": 33.100000001490116
+            }
+          ]
+        },
+        {
+          "batchMs": 435.3572920000006,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 18.100000001490116,
+              "secondFrameMs": 32.899999998509884
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.600000001490116
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 18.899999998509884,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.200000002980232,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 0.4000000059604645,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 19.100000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.299999997019768,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.399999998509884,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.5,
+              "secondFrameMs": 33.399999998509884
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 19.19999999552965,
+              "secondFrameMs": 33.099999994039536
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.20000000298023
+            }
+          ]
+        },
+        {
+          "batchMs": 435.02100000000064,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 18.899999998509884,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 0.09999999403953552,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 19.099999994039536,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.100000001490116,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 19.30000000447035,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19.099999994039536,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 0.3999999985098839,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 19.5,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 0.3999999985098839,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 19.299999997019768,
+              "secondFrameMs": 33.399999998509884
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 19,
+              "secondFrameMs": 33.100000001490116
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 18.899999998509884,
+              "secondFrameMs": 33
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 19.399999998509884,
+              "secondFrameMs": 33.19999999552965
+            }
+          ]
+        }
+      ],
+      "cytoscape": [
+        {
+          "batchMs": 3430.650167,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 269.8999999985099,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 270.69999999552965,
+              "secondFrameMs": 283.5
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 73.10000000149012,
+              "actionMs": 1,
+              "firstFrameMs": 83.5,
+              "secondFrameMs": 99.60000000149012
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 185.90000000596046,
+              "actionMs": 0.8000000044703484,
+              "firstFrameMs": 186.40000000596046,
+              "secondFrameMs": 200
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 287.70000000298023,
+              "actionMs": 0.9000000059604645,
+              "firstFrameMs": 288.5,
+              "secondFrameMs": 300.1000000014901
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 285.8999999985099,
+              "actionMs": 1.1000000014901161,
+              "firstFrameMs": 286.8999999985099,
+              "secondFrameMs": 299.5
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 287.8999999985099,
+              "actionMs": 1,
+              "firstFrameMs": 288.6000000014901,
+              "secondFrameMs": 299.3999999985099
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 287.80000000447035,
+              "actionMs": 1,
+              "firstFrameMs": 288.80000000447035,
+              "secondFrameMs": 300.8999999985099
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 285.30000000447035,
+              "actionMs": 1.1000000014901161,
+              "firstFrameMs": 286.1000000014901,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 287.3999999985099,
+              "actionMs": 1,
+              "firstFrameMs": 288.29999999701977,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 285.8999999985099,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 286.6000000014901,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 287.3999999985099,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 288.1000000014901,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 286.19999999552965,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 286.8999999985099,
+              "secondFrameMs": 299.79999999701977
+            }
+          ]
+        },
+        {
+          "batchMs": 3442.4029999999984,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 275.6000000014901,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 285.70000000298023,
+              "secondFrameMs": 301
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 60.5,
+              "actionMs": 1.1000000014901161,
+              "firstFrameMs": 66.5,
+              "secondFrameMs": 82.69999999552965
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 191.39999999850988,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 201.70000000298023,
+              "secondFrameMs": 217.10000000149012
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 275.5,
+              "actionMs": 1.2999999970197678,
+              "firstFrameMs": 284.69999999552965,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 273.69999999552965,
+              "actionMs": 1.1000000014901161,
+              "firstFrameMs": 283.79999999701977,
+              "secondFrameMs": 298.8999999985099
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 275,
+              "actionMs": 1.1999999955296516,
+              "firstFrameMs": 284.79999999701977,
+              "secondFrameMs": 300.8999999985099
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 274.79999999701977,
+              "actionMs": 1,
+              "firstFrameMs": 283.79999999701977,
+              "secondFrameMs": 299.79999999701977
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 274.80000000447035,
+              "actionMs": 1,
+              "firstFrameMs": 285.1000000014901,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 274.8999999985099,
+              "actionMs": 1,
+              "firstFrameMs": 283.80000000447035,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 274.29999999701977,
+              "actionMs": 0.6999999955296516,
+              "firstFrameMs": 283.69999999552965,
+              "secondFrameMs": 299.79999999701977
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 274,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 283.70000000298023,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 274.70000000298023,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 282.70000000298023,
+              "secondFrameMs": 299
+            }
+          ]
+        },
+        {
+          "batchMs": 3445.9901249999966,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 281.30000000447035,
+              "actionMs": 0.8000000044703484,
+              "firstFrameMs": 285,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 56.5,
+              "actionMs": 1.2000000029802322,
+              "firstFrameMs": 66.79999999701977,
+              "secondFrameMs": 83
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 195.60000000149012,
+              "actionMs": 0.6999999955296516,
+              "firstFrameMs": 200.89999999850988,
+              "secondFrameMs": 215.60000000149012
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 280.80000000447035,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 286.20000000298023,
+              "secondFrameMs": 300.5
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 280.70000000298023,
+              "actionMs": 1.2000000029802322,
+              "firstFrameMs": 284.5,
+              "secondFrameMs": 299.70000000298023
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 281,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 284.8999999985099,
+              "secondFrameMs": 301
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 279.69999999552965,
+              "actionMs": 1,
+              "firstFrameMs": 285,
+              "secondFrameMs": 299.19999999552965
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 280.20000000298023,
+              "actionMs": 1.1000000014901161,
+              "firstFrameMs": 284.70000000298023,
+              "secondFrameMs": 300.79999999701977
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 279.6000000014901,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 283.5,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 279.70000000298023,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 283.29999999701977,
+              "secondFrameMs": 298.8999999985099
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 280.20000000298023,
+              "actionMs": 1,
+              "firstFrameMs": 284.8999999985099,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 281.1000000014901,
+              "actionMs": 1,
+              "firstFrameMs": 284.70000000298023,
+              "secondFrameMs": 300
+            }
+          ]
+        },
+        {
+          "batchMs": 3430.041707999997,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 271,
+              "actionMs": 0.5999999940395355,
+              "firstFrameMs": 271.79999999701977,
+              "secondFrameMs": 282.59999999403954
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 73.89999999850988,
+              "actionMs": 1.2000000029802322,
+              "firstFrameMs": 84.39999999850988,
+              "secondFrameMs": 100.60000000149012
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 186.5,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 187.19999999552965,
+              "secondFrameMs": 199.5
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 286.30000000447035,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 287,
+              "secondFrameMs": 300.30000000447035
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 286.79999999701977,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 287.5,
+              "secondFrameMs": 299.3999999985099
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 287.8999999985099,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 288.6000000014901,
+              "secondFrameMs": 300.6000000014901
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 287,
+              "actionMs": 0.8000000044703484,
+              "firstFrameMs": 288,
+              "secondFrameMs": 299.80000000447035
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 285.5,
+              "actionMs": 1,
+              "firstFrameMs": 286.3999999985099,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 286.69999999552965,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 287.3999999985099,
+              "secondFrameMs": 300.19999999552965
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 287.30000000447035,
+              "actionMs": 0.8000000044703484,
+              "firstFrameMs": 288.1000000014901,
+              "secondFrameMs": 299.6000000014901
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 286.79999999701977,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 287.5,
+              "secondFrameMs": 299.29999999701977
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 288,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 288.79999999701977,
+              "secondFrameMs": 300.79999999701977
+            }
+          ]
+        },
+        {
+          "batchMs": 3447.365958000002,
+          "samples": [
+            {
+              "key": "term_77|term_85",
+              "domMs": 275.70000000298023,
+              "actionMs": 0.7999999970197678,
+              "firstFrameMs": 283.1000000014901,
+              "secondFrameMs": 298.70000000298023
+            },
+            {
+              "key": "term_21|term_44",
+              "domMs": 56.70000000298023,
+              "actionMs": 1,
+              "firstFrameMs": 66.80000000447035,
+              "secondFrameMs": 84.10000000149012
+            },
+            {
+              "key": "term_77|term_96",
+              "domMs": 191.29999999701977,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 201.89999999850988,
+              "secondFrameMs": 215.89999999850988
+            },
+            {
+              "key": "term_69|term_86",
+              "domMs": 276.70000000298023,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 284.70000000298023,
+              "secondFrameMs": 300.1000000014901
+            },
+            {
+              "key": "term_28|term_31",
+              "domMs": 275,
+              "actionMs": 1.0999999940395355,
+              "firstFrameMs": 284.59999999403954,
+              "secondFrameMs": 300.79999999701977
+            },
+            {
+              "key": "term_39|term_49",
+              "domMs": 274.29999999701977,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 284.79999999701977,
+              "secondFrameMs": 299.70000000298023
+            },
+            {
+              "key": "term_68|term_7",
+              "domMs": 275,
+              "actionMs": 0.9000000059604645,
+              "firstFrameMs": 285.20000000298023,
+              "secondFrameMs": 299.90000000596046
+            },
+            {
+              "key": "term_18|term_85",
+              "domMs": 274.5,
+              "actionMs": 1.1000000014901161,
+              "firstFrameMs": 284.80000000447035,
+              "secondFrameMs": 298.90000000596046
+            },
+            {
+              "key": "term_68|term_77",
+              "domMs": 276.5,
+              "actionMs": 0.6999999955296516,
+              "firstFrameMs": 286.3999999985099,
+              "secondFrameMs": 301.09999999403954
+            },
+            {
+              "key": "term_23|term_69",
+              "domMs": 274.8999999985099,
+              "actionMs": 0.8999999985098839,
+              "firstFrameMs": 284.1000000014901,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_23|term_39",
+              "domMs": 275.8999999985099,
+              "actionMs": 1,
+              "firstFrameMs": 283.8999999985099,
+              "secondFrameMs": 299
+            },
+            {
+              "key": "term_59|term_64",
+              "domMs": 275.6000000014901,
+              "actionMs": 0.7000000029802322,
+              "firstFrameMs": 284.5,
+              "secondFrameMs": 300.70000000298023
+            }
+          ]
+        }
+      ]
+    },
+    "ora": {
+      "panel": [
+        {
+          "batchMs": 302.6310830000002,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 16.700000002980232,
+              "secondFrameMs": 33.5
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.299999997019768,
+              "secondFrameMs": 33.100000001490116
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.100000001490116,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 15.599999994039536,
+              "secondFrameMs": 33.29999999701977
+            }
+          ]
+        },
+        {
+          "batchMs": 303.2360420000041,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16.299999997019768,
+              "secondFrameMs": 33
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.399999998509884,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 0.09999999403953552,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 16.399999998509884,
+              "secondFrameMs": 33.099999994039536
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 0.4000000059604645,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 16.30000000447035,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.69999999552965,
+              "secondFrameMs": 33.600000001490116
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.399999998509884
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 15.899999998509884,
+              "secondFrameMs": 33.399999998509884
+            }
+          ]
+        },
+        {
+          "batchMs": 302.2136249999967,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16.69999999552965,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.09999999403953552,
+              "firstFrameMs": 16.599999994039536,
+              "secondFrameMs": 33.5
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.700000002980232,
+              "secondFrameMs": 34
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 15.5,
+              "secondFrameMs": 32.5
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.299999997019768,
+              "secondFrameMs": 33.29999999701977
+            }
+          ]
+        },
+        {
+          "batchMs": 302.66570800000045,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16.599999994039536,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.30000000447035
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.20000000298023
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 16.700000002980232,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.600000001490116
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 15.700000002980232,
+              "secondFrameMs": 32.20000000298023
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 17.200000002980232,
+              "secondFrameMs": 34.30000000447035
+            }
+          ]
+        },
+        {
+          "batchMs": 302.1343329999945,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 0.29999999701976776,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 16.69999999552965,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16.600000001490116,
+              "secondFrameMs": 33.5
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 0.20000000298023224,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 17.200000002980232,
+              "secondFrameMs": 33.80000000447035
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 0.19999999552965164,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 16.599999994039536,
+              "secondFrameMs": 33.29999999701977
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.5,
+              "secondFrameMs": 33.19999999552965
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 0.10000000149011612,
+              "actionMs": 0.10000000149011612,
+              "firstFrameMs": 16.700000002980232,
+              "secondFrameMs": 33.80000000447035
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 0.30000000447034836,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 16.30000000447035,
+              "secondFrameMs": 32.80000000447035
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 0.4000000059604645,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 16.400000005960464,
+              "secondFrameMs": 33.30000000447035
+            }
+          ]
+        }
+      ],
+      "cytoscape": [
+        {
+          "batchMs": 2278.6019580000066,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 280.70000000298023,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 283.80000000447035,
+              "secondFrameMs": 299.40000000596046
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 30.700000002980232,
+              "actionMs": 0.6000000014901161,
+              "firstFrameMs": 36.100000001490116,
+              "secondFrameMs": 50.20000000298023
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 229,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 233.5,
+              "secondFrameMs": 249.79999999701977
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 280.1000000014901,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 285.3999999985099,
+              "secondFrameMs": 300.6000000014901
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 278.09999999403954,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 283.19999999552965,
+              "secondFrameMs": 299.3999999985099
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 280.09999999403954,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 283.59999999403954,
+              "secondFrameMs": 299.29999999701977
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 280.69999999552965,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 284.3999999985099,
+              "secondFrameMs": 300.5
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 279.79999999701977,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 283.79999999701977,
+              "secondFrameMs": 299.8999999985099
+            }
+          ]
+        },
+        {
+          "batchMs": 2262.924874999997,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 284.5,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 285.3999999985099,
+              "secondFrameMs": 300.29999999701977
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 39.69999999552965,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 49.599999994039536,
+              "secondFrameMs": 66.09999999403954
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 216,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 217.39999999850988,
+              "secondFrameMs": 233.30000000447035
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 281.70000000298023,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 284.20000000298023,
+              "secondFrameMs": 299
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 284.1000000014901,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 284.90000000596046,
+              "secondFrameMs": 299.90000000596046
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 281.70000000298023,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 285.5,
+              "secondFrameMs": 301
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 283.20000000298023,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 283.8999999985099,
+              "secondFrameMs": 300.20000000298023
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 282.19999999552965,
+              "actionMs": 0.19999999552965164,
+              "firstFrameMs": 284.5,
+              "secondFrameMs": 299.79999999701977
+            }
+          ]
+        },
+        {
+          "batchMs": 2274.7367500000037,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 281,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 283.69999999552965,
+              "secondFrameMs": 299.8999999985099
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 30.599999994039536,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 35.29999999701977,
+              "secondFrameMs": 49.599999994039536
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 230.80000000447035,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 234,
+              "secondFrameMs": 250.30000000447035
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 279.40000000596046,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 283.70000000298023,
+              "secondFrameMs": 300
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 278.3999999985099,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284.3999999985099,
+              "secondFrameMs": 299.70000000298023
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 278.69999999552965,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 283.79999999701977,
+              "secondFrameMs": 299.79999999701977
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 278.8999999985099,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 285.3999999985099,
+              "secondFrameMs": 300.1000000014901
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 279.90000000596046,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 283.6000000014901,
+              "secondFrameMs": 299.70000000298023
+            }
+          ]
+        },
+        {
+          "batchMs": 2262.5782499999987,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 283.8999999985099,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 284.79999999701977,
+              "secondFrameMs": 299.20000000298023
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 41.399999998509884,
+              "actionMs": 0.5999999940395355,
+              "firstFrameMs": 51.29999999701977,
+              "secondFrameMs": 67.39999999850988
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 215.09999999403954,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 217.39999999850988,
+              "secondFrameMs": 233.09999999403954
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 282.6000000014901,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 285.30000000447035,
+              "secondFrameMs": 300.1000000014901
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 282,
+              "actionMs": 0.5,
+              "firstFrameMs": 284.3999999985099,
+              "secondFrameMs": 300.1000000014901
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 282,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 283.70000000298023,
+              "secondFrameMs": 299.90000000596046
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 283.09999999403954,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284,
+              "secondFrameMs": 299.5
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 283.20000000298023,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 285.20000000298023,
+              "secondFrameMs": 300.5
+            }
+          ]
+        },
+        {
+          "batchMs": 2277.7402500000026,
+          "samples": [
+            {
+              "key": "term_2|term_9",
+              "domMs": 273.3999999985099,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 284.20000000298023,
+              "secondFrameMs": 299.20000000298023
+            },
+            {
+              "key": "term_10|term_8",
+              "domMs": 27.100000001490116,
+              "actionMs": 0.4000000059604645,
+              "firstFrameMs": 34.20000000298023,
+              "secondFrameMs": 50.30000000447035
+            },
+            {
+              "key": "term_3|term_6",
+              "domMs": 221.70000000298023,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 235.20000000298023,
+              "secondFrameMs": 250
+            },
+            {
+              "key": "term_1|term_11",
+              "domMs": 271.20000000298023,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 284.20000000298023,
+              "secondFrameMs": 300.80000000447035
+            },
+            {
+              "key": "term_4|term_5",
+              "domMs": 269.90000000596046,
+              "actionMs": 0.30000000447034836,
+              "firstFrameMs": 283.40000000596046,
+              "secondFrameMs": 299.1000000014901
+            },
+            {
+              "key": "term_4|term_6",
+              "domMs": 272,
+              "actionMs": 0.29999999701976776,
+              "firstFrameMs": 283.20000000298023,
+              "secondFrameMs": 300.20000000298023
+            },
+            {
+              "key": "term_11|term_8",
+              "domMs": 270.90000000596046,
+              "actionMs": 0.20000000298023224,
+              "firstFrameMs": 283.80000000447035,
+              "secondFrameMs": 299.80000000447035
+            },
+            {
+              "key": "term_12|term_13",
+              "domMs": 271.09999999403954,
+              "actionMs": 0.3999999985098839,
+              "firstFrameMs": 284.09999999403954,
+              "secondFrameMs": 299.69999999552965
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

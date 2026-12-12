@@ -36,18 +36,28 @@ def edges_for(rows, cfg):
     metric = cfg.get('similarity_metric', 'jaccard')
     cutoff = cfg[f'min_{metric}']
     gene_sets = [set(filter(None, r['hits'].split(';'))) for r in rows]
-    result=[]
-    for i,a in enumerate(rows):
-        genes_a = gene_sets[i]
-        for k,b in enumerate(rows[i+1:], i+1):
-            genes_b = gene_sets[k]
-            shared = genes_a & genes_b
-            if len(shared) < cfg['min_shared_genes']:
+    postings = {}
+    for index, genes in enumerate(gene_sets):
+        for gene in genes:
+            postings.setdefault(gene, []).append(index)
+    result = []
+    for i, genes_a in enumerate(gene_sets):
+        counts = {}
+        for gene in genes_a:
+            for k in reversed(postings[gene]):
+                if k <= i:
+                    break
+                counts[k] = counts.get(k, 0) + 1
+        for k in sorted(counts):
+            count = counts[k]
+            if count < cfg['min_shared_genes']:
                 continue
-            jaccard = len(shared) / len(genes_a | genes_b)
-            score = len(shared) / min(len(genes_a), len(genes_b)) if metric == 'overlap' else jaccard
+            genes_b = gene_sets[k]
+            jaccard = count / (len(genes_a) + len(genes_b) - count)
+            score = count / min(len(genes_a), len(genes_b)) if metric == 'overlap' else jaccard
             if score >= cutoff:
-                result.append({'from': a['uid'], 'to': b['uid'], 'shared_n': len(shared),
+                shared = genes_a & genes_b
+                result.append({'from': rows[i]['uid'], 'to': rows[k]['uid'], 'shared_n': count,
                                'jaccard': jaccard, 'similarity': score,
                                'shared_genes': ';'.join(sorted(shared)), 'edge_type': 'shared query genes'})
     return result

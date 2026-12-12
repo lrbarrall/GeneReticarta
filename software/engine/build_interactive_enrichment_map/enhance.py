@@ -22,7 +22,47 @@ def enhance_viewer(html):
         '<span id="search-status" role="status"></span></div><div id="search-results" class="search-results"></div>')
     html=html.replace('Select a pathway to inspect its evidence and exact shared genes.',
         'Select a pathway or module to inspect its evidence and exact shared genes.')
+    # Put exact link evidence beside the map while leaving pathway tables in place.
+    viewport = '<div class="network-viewport"'
+    html = html.replace(viewport, '<div class="map-workspace">'+viewport, 1)
+    details = '<div id="details"'
+    panel = """
+      <aside class="pair-sidebar" aria-label="Shared-gene lookup">
+        <form id="pair-inspector">
+          <h2>Shared genes</h2>
+          <label for="pair-first">First pathway</label>
+          <input id="pair-first" list="pair-candidates" type="search" required autocomplete="off">
+          <label for="pair-second">Second pathway</label>
+          <input id="pair-second" list="pair-candidates" type="search" required autocomplete="off">
+          <datalist id="pair-candidates"></datalist>
+          <button id="pair-find" type="button">Find shared genes</button>
+          <div id="pair-result" aria-live="polite">Select a link on the map or look up two pathways.</div>
+        </form>
+      </aside></div>
+    """
+    html = html.replace(details, panel+details, 1)
     css='''
+      .map-workspace {display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,260px);align-items:start;}
+      .pair-sidebar {position:sticky;top:72px;min-width:0;padding:14px;border-left:1px solid #dbe5e9;background:#f8fafc;}
+      #pair-inspector {display:grid;gap:7px;font-size:13px;}
+      #pair-inspector h2 {font-size:17px;margin:0 0 4px;}
+      #pair-inspector input,#pair-inspector button {font:inherit;max-width:100%;min-height:32px;}
+      #pair-inspector button {color:#fff;background:#0e7490;border:0;border-radius:4px;cursor:pointer;}
+      #pair-result {max-height:min(32vh,300px);overflow:auto;overflow-wrap:anywhere;}
+      #pair-result p {margin:6px 0 0;}
+      .has-selection:not(.module-selection) .label-group[data-id]:not(.is-expanded) {opacity:.23;}
+      .has-selection:not(.module-selection) .node-marker:not(.is-expanded),
+      .has-selection:not(.module-selection) .label-link:not(.is-expanded) {opacity:.13;}
+      .focus-layout .label-group[data-id]:not(.is-expanded) {opacity:.55;}
+      .focus-layout .node-marker:not(.is-expanded) {opacity:.45;}
+      .edge {cursor:pointer;pointer-events:stroke;}
+      .focus-layout .edge:not(.is-related) {pointer-events:none;}
+      @media(max-width:760px) {
+        .map-workspace {display:flex;flex-direction:column;}
+        .map-workspace .network-viewport {width:100%;}
+        .pair-sidebar {position:static;order:-1;box-sizing:border-box;width:100%;border:0;border-bottom:1px solid #dbe5e9;}
+      }
+
       .label-group:not(.module-label) text {font-size:calc(20px * var(--map-text-scale,1));}
       .module-label text {font-size:calc(32px * var(--map-text-scale,1));}
       .edge-gene-label text {font-size:calc(15px * var(--map-text-scale,1));fill:#111827;stroke:white;stroke-width:4;paint-order:stroke fill;font-weight:700;}

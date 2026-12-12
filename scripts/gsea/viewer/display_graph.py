@@ -28,7 +28,7 @@ def add_background_reset(template):
  let start=null;
  viewport.addEventListener('pointerdown',e=>{start={x:e.clientX,y:e.clientY};},true);
  viewport.addEventListener('click',e=>{
-   if(e.target.closest('.label-group,.node-marker,button,input,a'))return;
+   if(e.target.closest('.label-group,.node-marker,.edge,button,input,a'))return;
    if(e.target.closest('.module-hull')&&!expandedPathwayId&&!selectedModuleId)return;
    if(e.detail>0&&start&&Math.hypot(e.clientX-start.x,e.clientY-start.y)>5)return;
    e.preventDefault();e.stopImmediatePropagation();window.resetAll();window.__enrichmentCamera?.fit();

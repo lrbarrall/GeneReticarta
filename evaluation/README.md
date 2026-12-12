@@ -1,5 +1,7 @@
 # Installation and analysis verification
 
+See the [matched shared-gene panel comparison](recipient_benchmark/PANEL_COMPARISON.md) for accuracy, browser response times and the development build profile.
+
 The current release pins the R packages that passed clean installs on Ubuntu x86-64 and macOS arm64. The package versions are in the release lock. The earlier release's exact resolved environments are retained as a historical record. For Windows, see the [WSL build instructions and native browser checks](../docs/WINDOWS.md). [Pinned R packages](../scripts/r-dependencies.lock.tsv) · [Earlier CI environments](v0.1.1-ci-environments.json)
 
 The original artificial ORA example returns 12 tests, nine corrected terms, nine links and three modules. The unequal-P example uses six size-eligible sets, including one zero-hit set. Exact combinatorics, SciPy survival probabilities and independent pooled BH agree with the complete result table. The command and summary report one corrected term overall, one in the corrected viewer and zero in the analysis-stage module graph. [Cross-check](ora-cross-check.tsv)

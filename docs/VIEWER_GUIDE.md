@@ -16,6 +16,12 @@ In the GSEA overview, each pathway label sits immediately to the right of its ma
 
 Click on a pathway to explore its connections. Click a module heading to isolate its members and internal connections. Hover highlights a pathway, its direct neighbours and their connecting edges; hit targets and the camera stay fixed. Blank background, Escape or Return to modules restores the overview. Module colours identify membership; module-heading leader lines are omitted.
 
+## Look up the genes shared by two pathways
+
+In maps rebuilt from the development source, select a visible link to show both pathways, the similarity score and the complete shared-gene list in the **Shared genes** panel. You can also type into **First pathway** and **Second pathway**, choose both names from the suggestions, and select **Find shared genes**. This works with gene labels switched off and keeps the current map view. If the two displayed pathways have no link, the panel reports that outcome for the current view. It does not test for enrichment or recompute overlap below the display cutoff.
+
+The panel sits beside the map at desktop widths and above the map at smaller widths. Long lists scroll within the panel. The pathway and module detail tables remain available. Historical standalone HTML files contain the viewer present at build time. Rebuild from the development source to use the panel in an existing example.
+
 ## Text, fit and zoom
 
 The **Label size** slider increases text and repacks the overview to accommodate it. Its readout gives the fitted pathway-label font size in pixels. Auto-fit keeps the complete current view inside the viewing box, which limits the displayed font size on dense maps.
@@ -24,7 +30,7 @@ The **+** button enlarges the drawing and text together, switching to manual zoo
 
 ## Genes and optional analysis overlays
 
-Use Gene labels or the G shortcut to display complete shared-gene lists. Search finds pathways or exact gene identifiers. Optional analysis overlays remain off until selected and provide short explanations. Stability frequencies describe the specified analysis rather than biological probabilities.
+Use **Gene labels** or **G** to show complete shared-gene lists on the links in the current focus. The viewer creates those labels on demand. Search finds pathways or exact gene identifiers. Optional analysis overlays remain off until selected and provide short explanations. Stability frequencies describe the specified analysis rather than biological probabilities.
 
 ## Export and offline use
 
@@ -34,7 +40,7 @@ Download current view as PDF captures the current network view, including module
 
 ORA displays selected-gene overlap; GSEA displays native signed NES and leading-edge overlap. NES is not pathway fold change or activation. Connections do not establish independent genetic effects. Display filtering does not change the underlying enrichment P values, correction family or source gene statistics. Library, cohort and selection differences prevent a power ranking from corrected-pathway counts.
 
-See the [reviewer checks](../evaluation/README.md) for the exercised browser states, remaining dense-label limitations and the distinction between the archived public engine and the atlas viewer.
+See the [shared-gene panel benchmark](../evaluation/recipient_benchmark/PANEL_COMPARISON.md) for the matched comparison with Cytoscape. See the [reviewer checks](../evaluation/README.md) for the exercised browser states, remaining dense-label limitations and the distinction between the archived public engine and the atlas viewer.
 
 ## Build and cite
 
