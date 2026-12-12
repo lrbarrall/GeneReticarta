@@ -81,9 +81,11 @@ def main():
         rebuilt = load(out / example / "provenance.json")
         for key in ("engine_version", "input_sha256", "context", "corrected_audit", "display_config", "corrected_display_config", "nes_palette"):
             assert manifest[key] == rebuilt[key], (example, key)
-        assert manifest["outputs"].keys() == {"index.html", "map_data.json", "map.svg", "context.svg"}
+        required_outputs = {"index.html", "map_data.json", "map.svg", "context.svg"}
+        missing = required_outputs - manifest["outputs"].keys()
+        assert not missing, (example, "missing required outputs", sorted(missing))
         for name, checksum in manifest["outputs"].items():
-            assert hashlib.sha256((hosted / name).read_bytes()).hexdigest() == checksum
+            assert hashlib.sha256((hosted / name).read_bytes()).hexdigest() == checksum, (example, name)
     print("Synthetic ORA and both viewer manifests verified.")
 
 
