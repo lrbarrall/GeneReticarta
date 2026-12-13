@@ -19,15 +19,32 @@ jobs:
             architecture: arm64
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
+    env:
+      R_VERSION: '4.6.1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: r-lib/actions/setup-r@v2
+        if: runner.os == 'Linux'
         with:
-          r-version: '4.6.1'
+          r-version: ${{ env.R_VERSION }}
           use-public-rspm: false
+      - name: Install pinned R and Fortran on macOS
+        if: runner.os == 'macOS'
+        run: |
+          # Use the installers selected by setup-r, without its R package-check tools.
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/gfortran.pkg" \
+            https://github.com/R-macos/gcc-14-branch/releases/download/gcc-14.2-darwin-r2.1/gfortran-14.2-universal.pkg
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/R.pkg" \
+            "https://github.com/r-hub/R/releases/download/v${R_VERSION}/R-${R_VERSION}-${{ matrix.architecture }}.pkg"
+          sudo installer -pkg "$RUNNER_TEMP/gfortran.pkg" -target /
+          sudo installer -pkg "$RUNNER_TEMP/R.pkg" -target /
+          r_home=/Library/Frameworks/R.framework/Resources
+          sudo sed -i '' 's/-fopenmp//g' "$r_home/etc/Makeconf"
+          echo /opt/gfortran/bin >> "$GITHUB_PATH"
+          echo "$r_home/bin" >> "$GITHUB_PATH"
       - name: Linux build libraries
         if: runner.os == 'Linux'
         run: |
@@ -36,6 +53,7 @@ jobs:
       - name: Install build and validation dependencies
         run: |
           test "$(uname -m)" = '${{ matrix.architecture }}'
+          Rscript --vanilla -e 'stopifnot(getRversion() == Sys.getenv("R_VERSION"))'
           version=$(python -c 'import tomllib; print(tomllib.load(open("software/engine/pyproject.toml", "rb"))["project"]["version"])')
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then
             test "$GITHUB_REF_NAME" = "v$version"
@@ -51,6 +69,7 @@ jobs:
         with:
           name: verification-${{ matrix.os }}
           include-hidden-files: true
+          if-no-files-found: ${{ success() && 'error' || 'warn' }}
           path: |
             .Rlib/r-versions.tsv
             .Rlib/python-versions.txt
