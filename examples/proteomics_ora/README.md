@@ -1,6 +1,6 @@
 # Mouse cardiac proteomics over-representation example
 
-[Exploratory interactive map](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/#context) · [FDR-supported view](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/) · [Integrated analysis methods](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/comparison.html) · [Build manifest](https://lrbarrall.github.io/interactive-gene-set-enrichment-maps/proteomics/provenance.json)
+[Exploratory interactive map](https://lrbarrall.github.io/GeneReticarta/proteomics/#context) · [FDR-supported view](https://lrbarrall.github.io/GeneReticarta/proteomics/) · [Integrated analysis methods](https://lrbarrall.github.io/GeneReticarta/proteomics/comparison.html) · [Build manifest](https://lrbarrall.github.io/GeneReticarta/proteomics/provenance.json)
 
 The live map combines Reactome, WikiPathways, GO Biological Process and Cellular Component, and STRING local clusters on a shared background of 7,119 measured mouse Entrez genes. One BH correction covers all 7,115 tested terms. Use **STRING protein associations** in the same viewer to see the native protein network. These results are conditional on the nominal protein query.
 
@@ -26,7 +26,7 @@ quantities are available from the original record.
 
 ```sh
 data=examples/proteomics_ora
-python -m build_interactive_enrichment_map build \
+gene-reticarta build \
   --query "$data/query.txt" --background "$data/background.txt" \
   --sets "$data/sets.tsv" --config "$data/config.json" \
   --study "PC1468 mouse cardiac injury proteomics" \
@@ -52,7 +52,7 @@ raw=comparison-work
 p="$raw/combined-inputs"
 Rscript --vanilla "$data/compare_go.R" "$data" "$raw"
 python "$data/prepare_comparisons.py" "$raw" "$data" "$p"
-python -m build_interactive_enrichment_map build \
+gene-reticarta build \
   --query "$p/combined/query.txt" --background "$p/combined/background.txt" \
   --sets "$p/combined/sets.tsv" --config "$data/config.json" \
   --study "PC1468 mouse cardiac injury | Integrated proteomics ORA" \

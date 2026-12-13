@@ -1,7 +1,5 @@
 name: Recipient benchmark scale
 on:
-  push:
-    branches: [codex/recipient-scale]
   workflow_dispatch:
 permissions:
   contents: read
