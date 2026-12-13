@@ -69,7 +69,6 @@ jobs:
         with:
           name: verification-${{ matrix.os }}
           include-hidden-files: true
-          if-no-files-found: ${{ success() && 'error' || 'warn' }}
           path: |
             .Rlib/r-versions.tsv
             .Rlib/python-versions.txt
