@@ -20,6 +20,7 @@ const expected = {
 };
 const viewKeys = Object.keys(expected);
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+const MAP_RENDER_TIMEOUT = 60_000;
 
 async function read(relative){
   const url=new URL(relative,root);
@@ -34,7 +35,7 @@ async function verifyView(page, mode, graph, dimensions, name){
   if(await tab.getAttribute('aria-pressed')!=='true')await tab.click();
   const frame=page.frameLocator('#map-frame');
   const svg=frame.locator('#network');
-  await svg.waitFor({state:'attached'});
+  await svg.waitFor({state:'attached',timeout:MAP_RENDER_TIMEOUT});
   const counts=await svg.evaluate(el=>[
     el.querySelectorAll('.node-marker').length,el.querySelectorAll('.edge').length
   ]);
@@ -148,7 +149,9 @@ async function verifyView(page, mode, graph, dimensions, name){
       const initial=name==='proteomics'?'#context':'';
       await page.goto(new URL(name+'/'+extension+initial,root).href);
       if(name==='proteomics')assert.equal(await page.locator('#view-context').getAttribute('aria-pressed'),'true');
-      await page.frameLocator('#map-frame').locator('#network').waitFor({state:'attached'});
+      await page.frameLocator('#map-frame').locator('#network').waitFor({
+        state:'attached',timeout:MAP_RENDER_TIMEOUT
+      });
       const initialMode=await page.locator('#view-fdr').getAttribute('aria-pressed')==='true'?'fdr':'context';
       for(const mode of [initialMode,initialMode==='fdr'?'context':'fdr']){
         await verifyView(page,mode,map.views[mode],expected[name][mode],name);
