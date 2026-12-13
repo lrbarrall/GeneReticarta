@@ -1,6 +1,14 @@
 name: Current browser viewers
 on:
   workflow_dispatch:
+    inputs:
+      macos_runner:
+        description: 'macOS browser runner (Intel is a fallback for OS coverage)'
+        type: choice
+        default: macos-26
+        options:
+          - macos-26
+          - macos-26-intel
   push:
     branches: [main]
     paths:
@@ -26,8 +34,6 @@ jobs:
           - {os: windows-2025, browser: chrome}
           - {os: windows-2025, browser: edge}
           - {os: windows-2025, browser: firefox}
-          - {os: macos-26, browser: chromium}
-          - {os: macos-26, browser: webkit}
           - {os: ubuntu-24.04, browser: chromium}
           - {os: ubuntu-24.04, browser: firefox}
     steps:
@@ -44,3 +50,25 @@ jobs:
         run: npx playwright install --with-deps ${{ matrix.browser }}
       - name: Verify the current offline maps
         run: node tests/check_development_demos.cjs ${{ matrix.browser }} docs
+
+  offline-macos:
+    name: Chromium and WebKit / ${{ inputs.macos_runner || 'macos-26' }}
+    runs-on: ${{ inputs.macos_runner || 'macos-26' }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Install Playwright
+        run: npm install --no-package-lock --no-save playwright@1.62.1
+      - name: Install Chromium and WebKit
+        id: browsers
+        run: npx playwright install chromium webkit
+      - name: Verify the current offline maps in Chromium
+        run: node tests/check_development_demos.cjs chromium docs
+      - name: Verify the current offline maps in WebKit
+        if: ${{ !cancelled() && steps.browsers.outcome == 'success' }}
+        run: node tests/check_development_demos.cjs webkit docs
