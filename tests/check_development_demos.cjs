@@ -7,6 +7,10 @@ const {fileURLToPath,pathToFileURL} = require('node:url');
 const browsers = require('playwright');
 
 const [browserName, base] = process.argv.slice(2);
+const channels = {chrome: 'chrome', edge: 'msedge'};
+const channel = channels[browserName];
+const browserType = channel ? browsers.chromium : browsers[browserName];
+const usesChromium = browserType === browsers.chromium;
 const root = base.startsWith('https://') ? new URL(base.replace(/\/?$/, '/')) :
   pathToFileURL(path.resolve(base)+path.sep);
 const expected = {
@@ -106,7 +110,7 @@ async function verifyView(page, mode, graph, dimensions, name){
   await frame.locator('#reset').click();
   assert.equal((await visibleLabels()).length,graph.nodes.length);
 
-  if(browserName==='chromium' && (name!=='proteomics'||mode==='context')){
+  if(usesChromium && (name!=='proteomics'||mode==='context')){
     const download=page.waitForEvent('download',{timeout:20000});
     await frame.locator('#download-view-pdf').click();
     const pdf=await download;
@@ -119,7 +123,9 @@ async function verifyView(page, mode, graph, dimensions, name){
 (async ()=>{
   const home=(await read('index.html')).toString();
   for(const key of viewKeys)assert.ok(home.includes('href="'+key+'/"'));
-  const browser=await browsers[browserName].launch();
+  assert.ok(browserType, `Unknown browser: ${browserName}`);
+  const browser=await browserType.launch(channel ? {channel} : {});
+  console.log(browserName, browser.version(), process.platform, process.arch);
   try {
     for(const name of viewKeys){
       const manifest=JSON.parse(await read(name+'/provenance.json'));
@@ -155,6 +161,18 @@ async function verifyView(page, mode, graph, dimensions, name){
         assert.equal(await proteins.locator('svg line').count(),398);
         await proteins.locator('svg circle').first().dispatchEvent('click',{bubbles:true});
         assert.equal(await proteins.locator('svg circle.active').count(),1);
+        for (const [id, filename, count] of [
+          ['nodes-download', 'string-nodes.tsv', 407],
+          ['edges-download', 'string-edges.tsv', 398],
+        ]) {
+          const [file] = await Promise.all([
+            page.waitForEvent('download'),
+            proteins.locator('#'+id).click(),
+          ]);
+          assert.equal(file.suggestedFilename(), filename);
+          const contents = await fs.readFile(await file.path(), 'utf8');
+          assert.equal(contents.trimEnd().split(/\r?\n/).length - 1, count);
+        }
         await page.locator('#view-context').click();
         assert.equal(await page.locator('#string-associations').isVisible(),false);
         assert.equal(await page.locator('#map-frame').isVisible(),true);

@@ -1,0 +1,46 @@
+name: Current browser viewers
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/**'
+      - 'tests/check_development_demos.cjs'
+      - '.github/workflows/verify-current-viewers.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'tests/check_development_demos.cjs'
+      - '.github/workflows/verify-current-viewers.yml'
+permissions:
+  contents: read
+jobs:
+  offline:
+    name: ${{ matrix.browser }} / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {os: windows-2025, browser: chrome}
+          - {os: windows-2025, browser: edge}
+          - {os: windows-2025, browser: firefox}
+          - {os: macos-26, browser: chromium}
+          - {os: macos-26, browser: webkit}
+          - {os: ubuntu-24.04, browser: chromium}
+          - {os: ubuntu-24.04, browser: firefox}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.22.3'
+      - name: Install Playwright
+        run: npm install --no-package-lock --no-save playwright@1.62.1
+      - name: Install browser
+        if: matrix.browser != 'chrome' && matrix.browser != 'edge'
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Verify the current offline maps
+        run: node tests/check_development_demos.cjs ${{ matrix.browser }} docs
