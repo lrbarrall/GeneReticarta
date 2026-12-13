@@ -9,6 +9,10 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Keep workflow dispatch on the v0.4.1 benchmark protocol source as well as its wheel.
+          ref: adf2b8c0333f8ebefcebe1bdd2098c2a745d422b
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12.14'

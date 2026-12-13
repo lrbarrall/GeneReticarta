@@ -11,6 +11,10 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Keep workflow dispatch on the v0.4.2 release source as well as its wheel.
+          ref: 234a7ada189cef8c9ee58afee502218ef841f5ba
+          persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12.14'
