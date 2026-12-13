@@ -2,7 +2,7 @@
 
 GeneReticarta builds interactive gene set enrichment maps. Build and share a pathway-overlap network as a single interactive HTML file. The ORA workflow starts from a selected gene list and an eligible background. The signed GSEA workflow starts from an existing results table and preserves the source probabilities, signed scores and leading-edge genes. The generated map opens in a browser offline and supports pathway and module focus, exact shared-gene labels, and current-view PDF export.
 
-The GSEA overview keeps pathway labels beside their markers and positions module headings above their groups. Maps built with v0.4.2 can show exact shared genes in a side panel when you select a link or look up two pathways. [Viewer guide](docs/VIEWER_GUIDE.md)
+The GSEA overview keeps pathway labels beside their markers and positions module headings above their groups. Select a link or look up two pathways to see their exact shared genes. [Viewer guide](docs/VIEWER_GUIDE.md) · [GeneReticarta v0.4.3 release](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3)
 
 | Start here | What it demonstrates |
 | --- | --- |
@@ -69,8 +69,10 @@ Existing Python imports from `build_interactive_enrichment_map` and the
 
 Lorna Barrall and Consuelo Walss-Bass maintain this standalone software repository. GeneReticarta **0.4.3** introduces the new package and command names. The engine includes the shared-gene panel, on-demand labels and exact indexed overlap calculation. The signed viewer code, examples and validation checks are versioned by this repository. The original schizophrenia atlas remains available as a separate research-results gallery. [Source atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [MIT license](LICENSE) · [Citation metadata](CITATION.cff) · [Unified v0.4.1 Zenodo archive](https://doi.org/10.5281/zenodo.25065676) · [Data and dependency notices](NOTICE.md)
 
-The v0.4.1 Zenodo archive preserves the earlier engine, signed GSEA viewer, offline examples and manuscript verification materials. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.
+The v0.4.3 GitHub release contains the Python wheel and a reproducibility archive with source, the R package, offline maps, and verification records. The v0.4.1 Zenodo archive preserves the earlier engine, signed GSEA viewer, offline examples and reference verification materials. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.
 
 ## Current browser verification
 
 The [Current browser viewers workflow](https://github.com/lrbarrall/GeneReticarta/actions/workflows/verify-current-viewers.yml) opens the current GitHub Pages artifacts from local files. It checks the BrainSeq caudate, ReHeaT and integrated PC1468 maps, including their manifests, evidence tabs, pathway and module focus, shared genes and the PC1468 STRING downloads. The matrix uses Chrome, Edge and Playwright Firefox on Windows Server 2025, Chromium and WebKit on macOS, and Chromium and Playwright Firefox on Ubuntu. Chromium-based jobs also exercise PDF export. The historical Windows workflow continues to verify the archived v0.4.1 files.
+
+The current examples passed seven browser and operating-system combinations. The v0.4.3 release suite rebuilt the examples and uploaded verification artifacts on Ubuntu 24.04 x86-64 and macOS 26 arm64. [Browser verification](https://github.com/lrbarrall/GeneReticarta/actions/runs/49161467229) · [Release verification](https://github.com/lrbarrall/GeneReticarta/actions/runs/49176037370)
