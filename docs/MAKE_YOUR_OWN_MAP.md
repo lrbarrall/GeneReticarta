@@ -4,7 +4,7 @@ Choose the workflow for the data you have. [Build an ORA map](#1-obtain-the-buil
 
 ## 1. Obtain the build software
 
-The open-source analysis engine is **build_interactive_enrichment_map 0.4.2**, a Python package that calls R. The [installable wheel](../software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl), [editable source](../software/engine/) and license are included in this public repository. No login, private access or author-provided file is required. It is not an R package installed with `install.packages()`.
+**GeneReticarta** provides the `gene_reticarta` Python package and the `gene-reticarta` command. An [installable wheel](../software/gene_reticarta-0.4.3-py3-none-any.whl), [engine source](../software/engine/) and [R interface](../software/GeneReticarta/) are available without an account.
 
 Use Python 3.12, the version exercised on both hosted runners, and install R, with `Rscript` on your PATH. The hosted installs used R 4.6.2. Download/extract this public repository, open a terminal in its root folder, and run:
 
@@ -12,7 +12,7 @@ Use Python 3.12, the version exercised on both hosted runners, and install R, wi
 python -m venv .venv
 # macOS/Linux:
 source .venv/bin/activate
-python -m pip install software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl
+python -m pip install software/gene_reticarta-0.4.3-py3-none-any.whl
 Rscript --vanilla scripts/install_r_dependencies.R .Rlib
 ```
 
@@ -42,7 +42,7 @@ Give every pathway a unique `uid`; separate its member genes with semicolons. `s
 With the virtual environment active, run from the repository root:
 
 ```sh
-python -m build_interactive_enrichment_map build \
+gene-reticarta build \
   --query examples/make_your_own_map/query.txt \
   --background examples/make_your_own_map/background.txt \
   --sets examples/make_your_own_map/sets.tsv \
@@ -78,7 +78,7 @@ Download or clone this repository and open a terminal at its root. Use Python 3.
 python -m venv .venv
 # macOS/Linux
 source .venv/bin/activate
-python -m pip install software/build_interactive_enrichment_map-0.4.2-py3-none-any.whl
+python -m pip install software/gene_reticarta-0.4.3-py3-none-any.whl
 mkdir reheat-input
 curl -fL https://raw.githubusercontent.com/saezlab/reheat/3af79e23d1ce4245f5fa6c2baf13b1a57d37e0d8/data/GSEA_results.rds -o reheat-input/GSEA_results.rds
 ```
@@ -156,4 +156,4 @@ Share the generated HTML, or host `index.html` with GitHub Pages for a public in
 
 ## Cite the tool
 
-If you use this software, cite Barrall and Walss-Bass (2026), **build_interactive_enrichment_map**, version **0.4.2**, [GitHub release](https://github.com/lrbarrall/interactive-gene-set-enrichment-maps/releases/tag/v0.4.2). See [citation metadata](../CITATION.cff). Record the version, configuration and repository commit used; also cite your study data, annotation providers and analysis packages.
+If you use this software, cite Barrall and Walss-Bass (2026), **GeneReticarta**, version **0.4.3**, [GitHub repository](https://github.com/lrbarrall/GeneReticarta). See [citation metadata](../CITATION.cff). Record the version, configuration and repository commit used; also cite your study data, annotation providers and analysis packages.

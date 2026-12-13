@@ -1,0 +1,15 @@
+Package: GeneReticarta
+Type: Package
+Title: Interactive Gene Set Enrichment Maps
+Version: 0.4.3
+Authors@R: c(
+    person("Lorna", "Barrall", role = "aut"),
+    person("Consuelo", "Walss-Bass", role = c("aut", "cre"), email = "Consuelo.WalssBass@uth.tmc.edu"))
+Description: Builds standalone interactive maps from over-representation
+    analyses by calling the GeneReticarta command-line tool from R. The
+    resulting files include the pathway map, results and build provenance.
+License: MIT + file LICENSE
+Encoding: UTF-8
+SystemRequirements: GeneReticarta command-line tool, Python (>= 3.9)
+URL: https://github.com/lrbarrall/GeneReticarta
+BugReports: https://github.com/lrbarrall/GeneReticarta/issues

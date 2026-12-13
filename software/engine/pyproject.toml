@@ -3,9 +3,9 @@ requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "build_interactive_enrichment_map"
-version = "0.4.2"
-description = "Reproducible gene-list enrichment maps with offline interactive HTML and PDF export"
+name = "gene_reticarta"
+version = "0.4.3"
+description = "GeneReticarta builds offline interactive gene set enrichment maps"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
@@ -17,10 +17,11 @@ classifiers = ["Development Status :: 5 - Production/Stable", "Intended Audience
 schizophrenia = ["openpyxl==3.1.5", "et-xmlfile==2.0.0"]
 
 [project.scripts]
+gene-reticarta = "build_interactive_enrichment_map.cli:main"
 build-interactive-enrichment-map = "build_interactive_enrichment_map.cli:main"
 
 [tool.setuptools]
-packages = ["build_interactive_enrichment_map"]
+packages = ["gene_reticarta", "build_interactive_enrichment_map"]
 
 [tool.setuptools.package-data]
 build_interactive_enrichment_map = ["*.R", "assets/*.js", "assets/*.css", "assets/vendor/*"]

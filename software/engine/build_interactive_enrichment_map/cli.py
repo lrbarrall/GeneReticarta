@@ -171,7 +171,7 @@ def run(args):
     selected_library = args.r_library or os.environ.get("IGEM_R_LIBRARY")
     if selected_library:
         env["R_LIBS_USER"] = str(Path(selected_library).resolve())
-    provenance = dict(software="build_interactive_enrichment_map", version=__version__,
+    provenance = dict(software="GeneReticarta", version=__version__,
                       Python=sys.version, platform=platform.platform(),
                       analysis_sha256=digest(source), config=cfg,
                       inputs={p.name:digest(p) for p in sorted(inputs.iterdir())},
@@ -212,7 +212,7 @@ def run(args):
     print("Open: " + str(out/"index.html"))
 
 def main():
-    parser = argparse.ArgumentParser(description="Build an exploratory GWAS gene-list enrichment map")
+    parser = argparse.ArgumentParser(description="GeneReticarta builds interactive gene set enrichment maps")
     parser.add_argument("--version", action="version", version=__version__)
     sub = parser.add_subparsers(dest="command", required=True)
     build = sub.add_parser("build", help="Compute ORA, modules, static SVG and offline interactive map")

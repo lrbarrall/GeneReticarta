@@ -99,7 +99,7 @@ To recompute after installing the engine and its R dependencies, run from this
 folder (use a new output directory):
 
 ```sh
-python -m build_interactive_enrichment_map build --query inputs/query.txt --background inputs/background.txt --sets inputs/sets.tsv --config inputs/config.json --study "Reproduced enrichment map" --out reproduced-map
+gene-reticarta build --query inputs/query.txt --background inputs/background.txt --sets inputs/sets.tsv --config inputs/config.json --study "Reproduced enrichment map" --out reproduced-map
 ```
 
 If a project R library was used, add `--r-library /path/to/.Rlib`. If present,
@@ -128,7 +128,7 @@ The original tool output is retained in `inputs/original_results.tsv`. No enrich
 or multiplicity correction was recomputed. Reproduce this imported map with:
 
 ```sh
-python -m build_interactive_enrichment_map import --results inputs/results.tsv --out reproduced-map
+gene-reticarta import --results inputs/results.tsv --out reproduced-map
 ```
 
 '''+readme[end:]

@@ -111,7 +111,7 @@ def import_results(results, *, out, adapter='canonical', source=None, correction
         correction_families=sorted({r['tool']+' | '+r['source']+' | '+r['adjustment_method']+' | '+r['correction_scope'] for r in rows}))
     (tables/'summary.json').write_text(json.dumps(summary,indent=2))
     build_viewer(tables,out,dict(study=study,reference=reference),cfg)
-    provenance=dict(software='build_interactive_enrichment_map',version=__version__,mode='import',status='complete',
+    provenance=dict(software='GeneReticarta',version=__version__,mode='import',status='complete',
         config=cfg,study=study,reference=reference,adapter=adapter,inputs={p.name:digest(p) for p in inputs.iterdir()},
         outputs={str(p.relative_to(out)):digest(p) for p in out.rglob('*') if p.is_file()})
     (out/'provenance.json').write_text(json.dumps(provenance,indent=2))
