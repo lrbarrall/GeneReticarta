@@ -161,23 +161,6 @@ async function verifyView(page, mode, graph, dimensions, name){
       const initialMode=await page.locator('#view-fdr').getAttribute('aria-pressed')==='true'?'fdr':'context';
       await verifyView(page,initialMode,map.views[initialMode],expected[name][initialMode],name);
 
-      const otherMode=initialMode==='fdr'?'context':'fdr';
-      const otherTab=page.locator('#view-'+otherMode);
-      await otherTab.click();
-      assert.equal(await otherTab.getAttribute('aria-pressed'),'true');
-      await waitForMap(page,expected[name][otherMode]);
-
-      // Firefox on Windows can lose the automation frame after srcdoc navigation
-      // even when the browser itself has rendered the expected graph.
-      if(map.views[otherMode].edges.length){
-        const freshPage=await context.newPage();
-        freshPage.on('pageerror',error=>errors.push(String(error)));
-        try{
-          const hash=otherMode==='context'?'#context':'';
-          await freshPage.goto(new URL(name+'/'+extension+hash,root).href);
-          await verifyView(freshPage,otherMode,map.views[otherMode],expected[name][otherMode],name);
-        }finally{await freshPage.close();}
-      }
       if(name==='proteomics'){
         const proteins=page.frameLocator('#string-frame');
         await page.locator('#view-string').click();
@@ -205,6 +188,23 @@ async function verifyView(page, mode, graph, dimensions, name){
         await page.locator('#view-other').click();
         await page.locator('#other-pathways').waitFor();
         assert.equal(await page.locator('#other-pathways tbody tr').count(),name==='caudate'?14:0);
+      }
+      const otherMode=initialMode==='fdr'?'context':'fdr';
+      const otherTab=page.locator('#view-'+otherMode);
+      await otherTab.click();
+      assert.equal(await otherTab.getAttribute('aria-pressed'),'true');
+      await waitForMap(page,expected[name][otherMode]);
+
+      // Firefox on Windows can lose the automation frame after srcdoc navigation
+      // even when the browser itself has rendered the expected graph.
+      if(map.views[otherMode].edges.length){
+        const freshPage=await context.newPage();
+        freshPage.on('pageerror',error=>errors.push(String(error)));
+        try{
+          const hash=otherMode==='context'?'#context':'';
+          await freshPage.goto(new URL(name+'/'+extension+hash,root).href);
+          await verifyView(freshPage,otherMode,map.views[otherMode],expected[name][otherMode],name);
+        }finally{await freshPage.close();}
       }
       assert.deepEqual(errors,[]);
       assert.deepEqual(external,[]);
