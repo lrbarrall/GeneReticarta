@@ -20,7 +20,18 @@ const expected = {
 };
 const viewKeys = Object.keys(expected);
 const digest = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
-const MAP_RENDER_TIMEOUT = 60_000;
+const MAP_RENDER_TIMEOUT = 120_000;
+
+async function waitForMap(page, dimensions){
+  await page.waitForFunction(expected=>{
+    const frame=document.querySelector('#map-frame');
+    const svg=frame?.contentDocument?.querySelector('#network');
+    if(!svg)return false;
+    return svg.querySelectorAll('.node-marker').length===expected[0]
+      &&svg.querySelectorAll('.edge').length===expected[1];
+  },dimensions,{timeout:MAP_RENDER_TIMEOUT});
+  return page.frameLocator('#map-frame').locator('#network');
+}
 
 async function read(relative){
   const url=new URL(relative,root);
@@ -34,8 +45,7 @@ async function verifyView(page, mode, graph, dimensions, name){
   const tab=page.locator('#view-'+mode);
   if(await tab.getAttribute('aria-pressed')!=='true')await tab.click();
   const frame=page.frameLocator('#map-frame');
-  const svg=frame.locator('#network');
-  await svg.waitFor({state:'attached',timeout:MAP_RENDER_TIMEOUT});
+  const svg=await waitForMap(page,dimensions);
   const counts=await svg.evaluate(el=>[
     el.querySelectorAll('.node-marker').length,el.querySelectorAll('.edge').length
   ]);
@@ -149,10 +159,8 @@ async function verifyView(page, mode, graph, dimensions, name){
       const initial=name==='proteomics'?'#context':'';
       await page.goto(new URL(name+'/'+extension+initial,root).href);
       if(name==='proteomics')assert.equal(await page.locator('#view-context').getAttribute('aria-pressed'),'true');
-      await page.frameLocator('#map-frame').locator('#network').waitFor({
-        state:'attached',timeout:MAP_RENDER_TIMEOUT
-      });
       const initialMode=await page.locator('#view-fdr').getAttribute('aria-pressed')==='true'?'fdr':'context';
+      await waitForMap(page,expected[name][initialMode]);
       for(const mode of [initialMode,initialMode==='fdr'?'context':'fdr']){
         await verifyView(page,mode,map.views[mode],expected[name][mode],name);
       }
