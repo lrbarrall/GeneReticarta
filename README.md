@@ -2,7 +2,7 @@
 
 GeneReticarta builds interactive gene set enrichment maps. Build and share a pathway-overlap network as a single interactive HTML file. The ORA workflow starts from a selected gene list and an eligible background. The signed GSEA workflow starts from an existing results table and preserves the source probabilities, signed scores and leading-edge genes. The generated map opens in a browser offline and supports pathway and module focus, exact shared-gene labels, and current-view PDF export.
 
-The GSEA overview keeps pathway labels beside their markers and positions module headings above their groups. Select a link or look up two pathways to see their exact shared genes. [Viewer guide](docs/VIEWER_GUIDE.md) · [GeneReticarta v0.4.3 release](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3)
+The GSEA overview keeps pathway labels beside their markers and positions module headings above their groups. Select a link or look up two pathways to see their exact shared genes. [Viewer guide](docs/VIEWER_GUIDE.md) · [GeneReticarta v0.4.3 release](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3) · [v0.4.3 Zenodo archive and citation](https://doi.org/10.5281/zenodo.25169438)
 
 | Start here | What it demonstrates |
 | --- | --- |
