@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 import sys
 
+from build_interactive_enrichment_map import __version__
+
 
 def load(path):
     return json.loads(path.read_text())
@@ -79,13 +81,17 @@ def main():
         hosted = Path(__file__).resolve().parents[1] / "docs" / example
         manifest = load(hosted / "provenance.json")
         rebuilt = load(out / example / "provenance.json")
-        for key in ("engine_version", "input_sha256", "context", "corrected_audit", "display_config", "corrected_display_config", "nes_palette"):
+        # Published fixtures retain their original engine version. A rebuild identifies
+        # the installed engine even when the underlying results and settings are identical.
+        assert rebuilt["engine_version"] == __version__, (example, "rebuilt engine_version")
+        for key in ("input_sha256", "context", "corrected_audit", "display_config", "corrected_display_config", "nes_palette"):
             assert manifest[key] == rebuilt[key], (example, key)
         required_outputs = {"index.html", "map_data.json", "map.svg", "context.svg"}
-        missing = required_outputs - manifest["outputs"].keys()
-        assert not missing, (example, "missing required outputs", sorted(missing))
-        for name, checksum in manifest["outputs"].items():
-            assert hashlib.sha256((hosted / name).read_bytes()).hexdigest() == checksum, (example, name)
+        for directory, provenance in ((hosted, manifest), (out / example, rebuilt)):
+            missing = required_outputs - provenance["outputs"].keys()
+            assert not missing, (directory, "missing required outputs", sorted(missing))
+            for name, checksum in provenance["outputs"].items():
+                assert hashlib.sha256((directory / name).read_bytes()).hexdigest() == checksum, (directory, name)
     print("Synthetic ORA and both viewer manifests verified.")
 
 
