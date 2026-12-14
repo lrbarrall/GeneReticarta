@@ -1,0 +1,12 @@
+{
+  "viewer": "v0.4.3",
+  "browser": "151.0.7922.34",
+  "cpu": "Apple M4",
+  "observations_per_arm": 160,
+  "exact_gene_lists_per_arm": 160,
+  "median_selection_to_exact_dom_ms": {
+    "panel": 0.20000000298023224,
+    "cytoscape": 275.55000000447035
+  },
+  "scope": "Scripted selection after the answer surface was opened."
+}

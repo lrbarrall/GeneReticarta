@@ -1,0 +1,21 @@
+dataset	view	metric	cutoff	cap	candidates	removed_initial	removed_by_cap	removed_final	displayed	edges	groups	largest_group	retained_id_jaccard_vs_default
+reheat	context	Jaccard	0.1	100	533	101	332	27	73	211	5	37	0.342105
+reheat	context	Jaccard	0.1	none	533	101	0	0	432	2895	4	327	0.185185
+reheat	context	Jaccard	0.15	100	533	168	265	26	74	185	9	18	0.400000
+reheat	context	Jaccard	0.15	none	533	168	0	0	365	1934	11	256	0.219178
+reheat	context	Jaccard	0.2	100	533	224	209	30	70	162	9	21	0.485149
+reheat	context	Jaccard	0.2	none	533	224	0	0	309	1396	17	154	0.258900
+reheat	context	Jaccard	0.25	100	533	261	172	30	70	146	7	30	0.562500
+reheat	context	Jaccard	0.25	none	533	261	0	0	272	1071	20	94	0.294118
+reheat	context	Jaccard	0.375	100	533	344	89	20	80	147	15	9	1.000000
+reheat	context	Jaccard	0.375	none	533	344	0	0	189	592	26	30	0.423280
+reheat	context	Jaccard	0.6	100	533	446	0	0	87	168	17	13	0.227941
+reheat	context	Jaccard	0.6	none	533	446	0	0	87	168	17	13	0.227941
+reheat	context	Overlap	0.375	100	533	101	332	31	69	179	6	19	0.366972
+reheat	context	Overlap	0.375	none	533	101	0	0	432	2497	7	316	0.185185
+reheat	context	Overlap	0.6	100	533	205	228	35	65	136	9	18	0.407767
+reheat	context	Overlap	0.6	none	533	205	0	0	328	1314	15	233	0.243902
+reheat	context	Equal-weight combined	0.375	100	533	200	233	35	65	142	9	18	0.421569
+reheat	context	Equal-weight combined	0.375	none	533	200	0	0	333	1417	14	233	0.240240
+reheat	context	Equal-weight combined	0.6	100	533	343	90	25	75	133	13	16	0.703297
+reheat	context	Equal-weight combined	0.6	none	533	343	0	0	190	532	20	52	0.377551

@@ -1,0 +1,5 @@
+analysis	full_tests	full_corrected	alternative_tests	alternative_corrected	gained	lost_among_retained
+Caudate ORA	3228	13	3041	16	3	0
+Caudate GSEA	6015	49	5707	44	0	1
+ReHeaT GSEA	5998	0	4589	0	0	0
+PC1468 ORA	7115	50	5018	59	9	0

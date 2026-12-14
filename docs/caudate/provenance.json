@@ -1,6 +1,6 @@
 {
   "mode": "published GSEA with atlas display selection and layout",
-  "engine_version": "0.4.2",
+  "engine_version": "0.4.3",
   "input_sha256": "4030db0ba342381836a5329128c7076a01540787e6186b9a8fb0fd27f7a47a59",
   "supplied_tests": 5707,
   "corrected_terms": 45,
@@ -52,7 +52,7 @@
     "analyses/context/membership_core_profiles.tsv": "07394625c3b72661bdfd4b96555aa2a7eede39060f3d7800f6cca8dce48efab1",
     "analyses/context/membership_evidence.json": "27476a2fe150118a1922ac83bab5f9856d3803db92bec8eb716ff8af34f1bd89",
     "analyses/context/membership_evidence.tsv": "ddd601a6ce52f4192982dc5522f9cf27083192786c48e2fd3b5562bc06da69e2",
-    "analyses/context/protocol.json": "edee522dcb916d9e9170ade3e49141bafef738f70033aba19bb9e58f7c5ca9fe",
+    "analyses/context/protocol.json": "27e97e852032a1ce40627214f87045aea75230031a0c2284fea1127cde962707",
     "analyses/context/runs.tsv": "2b038733eb83d865550ff8c65a72c0c33be693e33ace110738c2ff5697bd455e",
     "analyses/fdr/coassignment.tsv": "f2c835a491609b55efba688d7f69d3634acbcea253006a5670738a96df9af759",
     "analyses/fdr/consensus_cores.tsv": "9603df49d3a843f09df5a94843282524d7d5a850f5e11248d94218839036b95c",
@@ -60,7 +60,7 @@
     "analyses/fdr/membership_core_profiles.tsv": "f81add369563b8d57b100260c9d3b073c4b9b9ef5925134c794a043eea93db84",
     "analyses/fdr/membership_evidence.json": "2ca54c546c30752ce974c43aba48e308143eadb74b0ed55a44341c34fdd36a33",
     "analyses/fdr/membership_evidence.tsv": "c4b687651e4bc7a2ee920ad5a9eb1490951010df0a0b29e4b3940b2caffc27ad",
-    "analyses/fdr/protocol.json": "8a8127d3f63c547bacab6b3cf8cd6e15a234476eaea27a1ac392b41443331715",
+    "analyses/fdr/protocol.json": "ebe5c6bdb8e4e6d717b9a5517574347c764b283ddafbcce117efdcf429242673",
     "analyses/fdr/runs.tsv": "2b7fce8ec1d59695d2392cf4a916778182148418add47d08dc83622ad2aaf4e0",
     "context.svg": "0f2fc8dfec40c612e9ab7f81b933ad2956bcd481441d861abdfa2f70fb0c00da",
     "index.html": "ed0f053415ac3d83b9ebd9e0fc428f22ae2fc57dc80ea4bd3a0899518d85dfb6",
@@ -69,7 +69,7 @@
   },
   "nes_palette": "blue-orange",
   "build_channel": "release",
-  "release_tag": "v0.4.2",
+  "release_tag": "v0.4.3",
   "demo_processing": {
     "script": "scripts/publish_demo.py",
     "membership": {

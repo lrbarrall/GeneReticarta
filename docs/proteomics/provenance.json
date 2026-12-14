@@ -1,6 +1,6 @@
 {
-  "software": "build_interactive_enrichment_map",
-  "version": "0.4.2",
+  "software": "GeneReticarta",
+  "version": "0.4.3",
   "Python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
   "platform": "macOS-27.2.1-arm64-arm-64bit",
   "analysis_sha256": "68b6b2f9b33f2c158561fa4666f5774dfd590712752231b715cc2fd1f48700b2",
@@ -39,13 +39,14 @@
   "reference": "https://doi.org/10.5281/zenodo.23067982",
   "status": "complete",
   "outputs": {
+    "all-terms.tsv": "df67e2468a9b2cf182199f3a48f7db30b3fbc915681c762653d107b1d64ad771",
     "analyses/context/coassignment.tsv": "7b393782e55195f0279c1c6c48f912647fe74f8f9bc52a6aac54fd7c5ec5f46d",
     "analyses/context/consensus_cores.tsv": "db36ebce799da5a7799d1535baa025fc7e7585ac111408da4c93c2ac18a660f1",
     "analyses/context/consensus_terms.tsv": "5ce00ec1185a9ea09234a72b52156bb550a1275b1d44de4c2449545106349f57",
     "analyses/context/membership_core_profiles.tsv": "130d19f169b034a7de4ff426a47aa650d014b22bd7f083e60d20cead5ae8c646",
     "analyses/context/membership_evidence.json": "072bbe715dae75e70e1c24a1efb6773bd0b409f43eb166465047c8d8c1070cd7",
     "analyses/context/membership_evidence.tsv": "626ce751daad8c1f9ed8707f71dea0c7f8c3d155eb1f60d2cd985c834d0fbbcd",
-    "analyses/context/protocol.json": "c58c710b67ba4ec0e68d3cd7757fde69f65814ccb3c1cf693893d9c155869d9e",
+    "analyses/context/protocol.json": "ec9aecc0feec419a18a21bbee28ac0c16b9d321c4cc0e8b1b70060771bb79d6c",
     "analyses/context/runs.tsv": "00a32527bd1855d496162423db3be4c925cd48404797b62a729c13f070c8d923",
     "analyses/fdr/coassignment.tsv": "88e2d50d56226e59eff6a84943a0bd9c2e32d585a57db0e532ed8515d2007921",
     "analyses/fdr/consensus_cores.tsv": "a665619898d8561748d5025ce597eb304392354f38e8fd84793ffd6b978fb16d",
@@ -53,20 +54,19 @@
     "analyses/fdr/membership_core_profiles.tsv": "851586e09f33f8754e2bfeb4a4ef7bfcdcb0a47c3b7c526ffd64b2d50bee4aa0",
     "analyses/fdr/membership_evidence.json": "685b8fa274681d511f40bd5ebe88c939816b7a2649b8b553541403e50b66ff25",
     "analyses/fdr/membership_evidence.tsv": "aa444eec49e8621839d5541271400bd382b5aac56007182fc827d604ccebdcbe",
-    "analyses/fdr/protocol.json": "c35b50cb319bf4c10a38abe18a33a4905c02752c71d9be492f7dcdcebbd17f75",
+    "analyses/fdr/protocol.json": "aa824de911f67d5ce3cb4f7349aa5a29c875c71e352d304b33e8b21a840220de",
     "analyses/fdr/runs.tsv": "a9d1ba150b81e5a0ff2a5a43a9cbc4eaa05db157219d54cf700f2ca315714e4e",
-    "context.svg": "92074c754f35a0febadeaa794be1a1d0ce58f74075f3af8afb982fd8e5aa47d5",
-    "index.html": "8940ae56a086bb6018a139981c81351ba7f06278e4aedd658f5015ee63ac3561",
-    "map.svg": "5ac55d669478100ba579deb8cdf64a62b9128aa76273ba0d8ec4b7427f23b161",
-    "map_data.json": "bc11b198e2d413bfb4a934f2117cb461daba6b53a75c65f32b5b5c20129f366f",
-    "all-terms.tsv": "df67e2468a9b2cf182199f3a48f7db30b3fbc915681c762653d107b1d64ad771",
+    "comparison-provenance.json": "66cb3fbced3ee493cb7a9c886034b0c3b45bb4193bdf89b25cebaad8f5235750",
     "comparison.html": "a41a35b6a4edb08f1da068f7e762ebecb1bfc4cc8f3d6d88b7285ce47f403501",
-    "comparison-provenance.json": "36fc9e9fc04ffb915fbe04416a77a1b2007624da5b707180513f9bc51788fd8e"
+    "context.svg": "92074c754f35a0febadeaa794be1a1d0ce58f74075f3af8afb982fd8e5aa47d5",
+    "index.html": "19c06990bd2059d9582e0a2b66e26b1f9ac84d30975bfe83a0b75131b3107595",
+    "map.svg": "5ac55d669478100ba579deb8cdf64a62b9128aa76273ba0d8ec4b7427f23b161",
+    "map_data.json": "ce00922e71231d42a014ec942ff1a36e333d739d489900f3b4eb91996c9c7020"
   },
   "inputs_note": "Digests refer to canonical inputs after engine normalization.",
-  "engine_version": "0.4.2",
+  "engine_version": "0.4.3",
   "build_channel": "release",
-  "release_tag": "v0.4.2",
+  "release_tag": "v0.4.3",
   "demo_processing": {
     "script": "scripts/publish_demo.py",
     "membership": {
@@ -118,5 +118,9 @@
       "taxon": 10090,
       "record": "https://string-db.org/cgi/access.pl"
     }
+  },
+  "string_panel_provenance": {
+    "source": "Archived PC1468 integrated viewer at publication revision 9032559; STRING v12.5 network reused unchanged.",
+    "html_sha256": "0b7759904e1e994b2f28a735c1f0188505643c3e1d8be9a21607d1318542a791"
   }
 }
