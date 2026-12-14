@@ -3,12 +3,12 @@ on:
   workflow_dispatch:
     inputs:
       macos_runner:
-        description: 'macOS browser runner (Intel is a fallback for OS coverage)'
+        description: 'macOS browser runner (select macos-26 for Apple Silicon coverage)'
         type: choice
-        default: macos-26
+        default: macos-26-intel
         options:
-          - macos-26
           - macos-26-intel
+          - macos-26
   push:
     branches: [main]
     paths:
@@ -52,8 +52,8 @@ jobs:
         run: node tests/check_development_demos.cjs ${{ matrix.browser }} docs
 
   offline-macos:
-    name: Chromium and WebKit / ${{ inputs.macos_runner || 'macos-26' }}
-    runs-on: ${{ inputs.macos_runner || 'macos-26' }}
+    name: Chromium and WebKit / ${{ inputs.macos_runner || 'macos-26-intel' }}
+    runs-on: ${{ inputs.macos_runner || 'macos-26-intel' }}
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4

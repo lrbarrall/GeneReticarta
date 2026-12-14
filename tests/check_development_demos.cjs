@@ -162,13 +162,34 @@ async function verifyView(page, mode, graph, dimensions, name){
       await verifyView(page,initialMode,map.views[initialMode],expected[name][initialMode],name);
 
       if(name==='proteomics'){
-        const proteins=page.frameLocator('#string-frame');
         await page.locator('#view-string').click();
-        await proteins.locator('svg circle').first().waitFor({state:'attached'});
-        assert.equal(await proteins.locator('svg circle').count(),199);
-        assert.equal(await proteins.locator('svg line').count(),398);
-        await proteins.locator('svg circle').first().dispatchEvent('click',{bubbles:true});
-        assert.equal(await proteins.locator('svg circle.active').count(),1);
+        assert.equal(await page.locator('#view-string').getAttribute('aria-pressed'),'true');
+        assert.equal(await page.locator('#map-frame').isVisible(),false);
+        const stringFrame=page.locator('#string-frame');
+        // Observe the srcdoc directly, as for the enrichment map. Firefox can
+        // track the document in the DOM before Playwright tracks its frame.
+        try{
+          await page.waitForFunction(()=>{
+            const svg=document.querySelector('#string-frame')?.contentDocument?.querySelector('svg');
+            return svg?.querySelectorAll('circle').length===199
+              && svg.querySelectorAll('line').length===398;
+          },undefined,{timeout:MAP_RENDER_TIMEOUT});
+        }catch(error){
+          const state=await stringFrame.evaluate(frame=>({
+            srcdoc:frame.hasAttribute('srcdoc'),
+            readyState:frame.contentDocument?.readyState,
+            nodes:frame.contentDocument?.querySelectorAll('svg circle').length,
+            links:frame.contentDocument?.querySelectorAll('svg line').length,
+          }));
+          throw new Error(`STRING graph did not render: ${JSON.stringify(state)}; page errors: ${JSON.stringify(errors)}`,{cause:error});
+        }
+        await stringFrame.evaluate(frame=>{
+          const marker=frame.contentDocument.querySelector('svg circle');
+          marker.dispatchEvent(new MouseEvent('click',{bubbles:true}));
+        });
+        assert.equal(await stringFrame.evaluate(frame=>
+          frame.contentDocument.querySelectorAll('svg circle.active').length),1);
+        const proteins=stringFrame.contentFrame();
         for (const [id, filename, count] of [
           ['nodes-download', 'string-nodes.tsv', 407],
           ['edges-download', 'string-edges.tsv', 398],
