@@ -1,6 +1,6 @@
 # Installation and analysis verification
 
-The [v0.4.3 manuscript analysis](manuscript-v0.4.3/README.md) reports the current GSEA and ORA results, testing-family checks and repeated Cytoscape timing. See the [earlier matched shared-gene panel comparison](recipient_benchmark/PANEL_COMPARISON.md) for the original accuracy, browser response and development profiling records.
+See the [matched shared-gene panel comparison](recipient_benchmark/PANEL_COMPARISON.md) for accuracy, browser response times and the development build profile.
 
 The current release pins the R packages that passed clean installs on Ubuntu x86-64 and macOS arm64. The package versions are in the release lock. The earlier release's exact resolved environments are retained as a historical record. For Windows, see the [WSL build instructions and native browser checks](../docs/WINDOWS.md). [Pinned R packages](../scripts/r-dependencies.lock.tsv) · [Earlier CI environments](v0.1.1-ci-environments.json)
 

@@ -10,7 +10,7 @@ The GSEA overview keeps pathway labels beside their markers and positions module
 | [BrainSeq caudate corrected GSEA](https://lrbarrall.github.io/GeneReticarta/caudate/) | GO and Reactome subset of the original 6,015-test family. The corrected network has 31 pathways and 80 links, with 14 separate rows. The exploratory network has 78 pathways and 200 links. |
 | [ReHeaT exploratory GSEA](https://lrbarrall.github.io/GeneReticarta/reheat/) | GO subset of the original 5,998-test family. The exploratory network shows 96 pathways and 201 links. |
 | [Mouse cardiac proteomics ORA](https://lrbarrall.github.io/GeneReticarta/proteomics/#context) | One map combines Reactome, WikiPathways, GO BP and CC, and STRING clusters, with a separate association tab in the viewer. [FDR-supported view](https://lrbarrall.github.io/GeneReticarta/proteomics/) · [Rebuild instructions](examples/proteomics_ora/README.md) |
-| [v0.4.3 manuscript analysis](evaluation/manuscript-v0.4.3/README.md) | Rebuilt GSEA and ORA examples, testing-family and display sensitivity results, and the matched comparison with Cytoscape. |
+| [Shared-gene panel benchmark](evaluation/recipient_benchmark/PANEL_COMPARISON.md) | Matched browser comparison with Cytoscape and before-and-after build profiling. |
 | [Validation checks and threshold analysis](evaluation/README.md) · [Related tools](evaluation/related_tools.md) | Clean-install versions, unequal-P ORA cross-check and Jaccard sensitivity on frozen inputs. |
 
 ## Quick start
@@ -70,10 +70,6 @@ Existing Python imports from `build_interactive_enrichment_map` and the
 Lorna Barrall and Consuelo Walss-Bass maintain this standalone software repository. GeneReticarta **0.4.3** introduces the new package and command names. The engine includes the shared-gene panel, on-demand labels and exact indexed overlap calculation. The signed viewer code, examples and validation checks are versioned by this repository. The original schizophrenia atlas remains available as a separate research-results gallery. [Source atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [MIT license](LICENSE) · [Citation metadata](CITATION.cff) · [Unified v0.4.1 Zenodo archive](https://doi.org/10.5281/zenodo.25065676) · [Data and dependency notices](NOTICE.md)
 
 The v0.4.3 GitHub release contains the Python wheel and a reproducibility archive with source, the R package, offline maps, and verification records. The v0.4.1 Zenodo archive preserves the earlier engine, signed GSEA viewer, offline examples and reference verification materials. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.
-
-## Manuscript analysis
-
-The v0.4.3 rebuild reproduced the BrainSeq and ReHeaT GSEA maps, the pooled and directional BrainSeq ORA, and the integrated PC1468 ORA. The analysis record includes the corrected counts, exact gene-set comparisons and the repeated 32-link browser benchmark. [Manuscript analysis and supporting data](evaluation/manuscript-v0.4.3/README.md)
 
 ## Current browser verification
 

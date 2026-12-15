@@ -1,7 +1,5 @@
 # Shared-gene panel and matched browser comparison
 
-The [v0.4.3 manuscript analysis](../manuscript-v0.4.3/README.md#matched-shared-gene-timing) reports the repeat on the archived release. The development-build experiment is recorded below.
-
 The development viewer adds direct access to an edge's exact gene list. Select a link or look up two pathways in the side panel. The graph stays in its current view. The existing pathway and module tables still provide neighboring and internal link evidence. Optional on-map gene labels are created only for visible interaction states after the recipient enables them.
 
 ## Matched study maps

@@ -1,3 +1,0 @@
-dataset	displayed	components	largest_component	component_edges	louvain_communities	louvain_sizes	modularity	igraph
-reheat_uncapped	365	11	256	1632	11	52,45,30,27,25,21,19,14,11,6,6	0.7846647737166	2.3.4
-reheat_capped	74	9	18	77	3	6,6,6	0.369096541844294	2.3.4
