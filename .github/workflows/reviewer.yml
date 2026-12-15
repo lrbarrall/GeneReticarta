@@ -5,6 +5,14 @@ on:
     tags: ['v*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      macos_runner:
+        description: 'macOS build runner (select macos-26 for Apple Silicon verification)'
+        type: choice
+        default: macos-26-intel
+        options:
+          - macos-26-intel
+          - macos-26
 permissions:
   contents: read
 jobs:
@@ -15,8 +23,8 @@ jobs:
         include:
           - os: ubuntu-24.04
             architecture: x86_64
-          - os: macos-26
-            architecture: arm64
+          - os: ${{ inputs.macos_runner || 'macos-26-intel' }}
+            architecture: ${{ inputs.macos_runner == 'macos-26' && 'arm64' || 'x86_64' }}
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
     env:
