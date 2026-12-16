@@ -1,4 +1,13 @@
-<img width="6000" height="2005" alt="GeneReticarta_Logo" src="https://github.com/user-attachments/assets/fa55d101-a33e-4d78-969c-2148b7d27a8e" />
+<img width="6000" height="2005" alt="GeneReticarta_Logo" src="https://github.com/user-attachments/assets/3d5aa25a-e8d6-4be2-aaf6-f2ca0eb99315" />
+
+
+
+
+
+
+
+
+
 
 
 GeneReticarta builds interactive gene set enrichment maps. Build and share a pathway-overlap network as a single interactive HTML file. The ORA workflow starts from a selected gene list and an eligible background. The signed GSEA workflow starts from an existing results table and preserves the source probabilities, signed scores and leading-edge genes. The generated map opens in a browser offline and supports pathway and module focus, exact shared-gene labels, and current-view PDF export.
@@ -14,7 +23,9 @@ The GSEA overview keeps pathway labels beside their markers and positions module
 | [Shared-gene panel benchmark](evaluation/recipient_benchmark/PANEL_COMPARISON.md) | Matched browser comparison with Cytoscape and before-and-after build profiling. |
 | [Validation checks and threshold analysis](evaluation/README.md) · [Related tools](evaluation/related_tools.md) | Clean-install versions, unequal-P ORA cross-check and Jaccard sensitivity on frozen inputs. |
 
+
 ## Quick start
+
 
 Install GeneReticarta from this repository. Use Python 3.12 and R. From the repository root, run the following with a new output directory. The installer restores the exact R package versions in the release lock file. macOS arm64 and Ubuntu x86-64 are supported build platforms. For Windows, see [WSL build instructions and offline viewing](docs/WINDOWS.md).
 
@@ -32,7 +43,9 @@ gene-reticarta build --query examples/make_your_own_map/query.txt \
 
 SciPy is used only for the independent regression cross-check. The ORA builder uses R and its analysis packages. The signed GSEA builder uses Python once the input TSV is ready. The ReHeaT RDS converter needs base R. Each build writes an `index.html` you can open directly or upload to a static host. [Input formats and commands](docs/MAKE_YOUR_OWN_MAP.md) · [Viewer guide](docs/VIEWER_GUIDE.md)
 
+
 ## Python and R
+
 
 The Python distribution and import are named `gene_reticarta`.
 
@@ -66,13 +79,17 @@ GeneReticarta::gene_reticarta(
 Existing Python imports from `build_interactive_enrichment_map` and the
 `build-interactive-enrichment-map` command are supported by the new distribution.
 
+
 ## Software and attribution
+
 
 Lorna Barrall and Consuelo Walss-Bass maintain this standalone software repository. GeneReticarta **0.4.3** introduces the new package and command names. The engine includes the shared-gene panel, on-demand labels and exact indexed overlap calculation. The signed viewer code, examples and validation checks are versioned by this repository. The original schizophrenia atlas remains available as a separate research-results gallery. [Source atlas](https://lrbarrall.github.io/Schizophrenia-Interactive-Enrichment-Map/gallery.html) · [MIT license](LICENSE) · [Citation metadata](CITATION.cff) · [Unified v0.4.1 Zenodo archive](https://doi.org/10.5281/zenodo.25065676) · [Data and dependency notices](NOTICE.md)
 
 The v0.4.3 GitHub release contains the Python wheel and a reproducibility archive with source, the R package, offline maps, and verification records. The v0.4.1 Zenodo archive preserves the earlier engine, signed GSEA viewer, offline examples and reference verification materials. The signed builder is in [scripts/gsea](scripts/gsea) and the R lock is in [scripts](scripts/r-dependencies.lock.tsv). The earlier [v0.4.0 code-only deposit](https://doi.org/10.5281/zenodo.25054114) stays available for citations to that version.
 
+
 ## Current browser verification
+
 
 The [Current browser viewers workflow](https://github.com/lrbarrall/GeneReticarta/actions/workflows/verify-current-viewers.yml) opens the current GitHub Pages artifacts from local files. It checks the BrainSeq caudate, ReHeaT and integrated PC1468 maps, including their manifests, evidence tabs, pathway and module focus, shared genes and the PC1468 STRING downloads. The matrix uses Chrome, Edge and Playwright Firefox on Windows Server 2025, Chromium and WebKit on macOS, and Chromium and Playwright Firefox on Ubuntu. Chromium-based jobs also exercise PDF export. The historical Windows workflow continues to verify the archived v0.4.1 files.
 
