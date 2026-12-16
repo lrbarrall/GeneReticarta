@@ -44,7 +44,7 @@ Download current view as PDF captures the current network view, including module
 
 ORA displays selected-gene overlap; GSEA displays native signed NES and leading-edge overlap. NES is not pathway fold change or activation. Connections do not establish independent genetic effects. Display filtering does not change the underlying enrichment P values, correction family or source gene statistics. Library, cohort and selection differences prevent a power ranking from corrected-pathway counts.
 
-See the [shared-gene panel benchmark](../evaluation/recipient_benchmark/PANEL_COMPARISON.md) for the matched comparison with Cytoscape. See the [reviewer checks](../evaluation/README.md) for the exercised browser states, remaining dense-label limitations and the distinction between the archived public engine and the atlas viewer.
+See the [recipient benchmark](../evaluation/recipient_benchmark/README.md) for the matched comparison with Cytoscape. See the [reviewer checks](../evaluation/README.md) for the exercised browser states, remaining dense-label limitations and the distinction between the archived public engine and the atlas viewer.
 
 ## Build and cite
 

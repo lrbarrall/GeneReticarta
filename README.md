@@ -20,7 +20,7 @@ The GSEA overview keeps pathway labels beside their markers and positions module
 | [BrainSeq caudate corrected GSEA](https://lrbarrall.github.io/GeneReticarta/caudate/) | GO and Reactome subset of the original 6,015-test family. The corrected network has 31 pathways and 80 links, with 14 separate rows. The exploratory network has 78 pathways and 200 links. |
 | [ReHeaT exploratory GSEA](https://lrbarrall.github.io/GeneReticarta/reheat/) | GO subset of the original 5,998-test family. The exploratory network shows 96 pathways and 201 links. |
 | [Mouse cardiac proteomics ORA](https://lrbarrall.github.io/GeneReticarta/proteomics/#context) | One map combines Reactome, WikiPathways, GO BP and CC, and STRING clusters, with a separate association tab in the viewer. [FDR-supported view](https://lrbarrall.github.io/GeneReticarta/proteomics/) · [Rebuild instructions](examples/proteomics_ora/README.md) |
-| [Shared-gene panel benchmark](evaluation/recipient_benchmark/PANEL_COMPARISON.md) | Matched browser comparison with Cytoscape and before-and-after build profiling. |
+| [Recipient benchmark](evaluation/recipient_benchmark/README.md) | Matched comparison with Cytoscape, frozen protocol and scale checks. |
 | [Validation checks and threshold analysis](evaluation/README.md) · [Related tools](evaluation/related_tools.md) | Clean-install versions, unequal-P ORA cross-check and Jaccard sensitivity on frozen inputs. |
 
 

@@ -1,6 +1,6 @@
 # Installation and analysis verification
 
-See the [matched shared-gene panel comparison](recipient_benchmark/PANEL_COMPARISON.md) for accuracy, browser response times and the development build profile.
+See the [recipient benchmark](recipient_benchmark/README.md) for the matched comparison, frozen protocol and scale checks.
 
 The current release pins the R packages that passed clean installs on Ubuntu x86-64 and macOS arm64. The package versions are in the release lock. The earlier release's exact resolved environments are retained as a historical record. For Windows, see the [WSL build instructions and native browser checks](../docs/WINDOWS.md). [Pinned R packages](../scripts/r-dependencies.lock.tsv) · [Earlier CI environments](v0.1.1-ci-environments.json)
 
