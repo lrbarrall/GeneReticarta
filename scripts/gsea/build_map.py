@@ -291,7 +291,7 @@ def main():
     bundle["template"] = patch_template(bundle["template"], palette)
     encoded = json.dumps(bundle, separators=(",", ":"), ensure_ascii=True).replace("<", "\\u003c")
     page = page[:match.start(2)] + encoded + page[match.end(2):]
-    page = install_other_tab(brand_page(page))
+    page = install_other_tab(brand_page(page), other)
     footer = (
         '<p style="margin:0;padding:0 20px 12px;background:#fff;font:14px Arial,sans-serif">'
         + escape(supported)

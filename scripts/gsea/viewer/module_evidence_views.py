@@ -1,10 +1,32 @@
 """Install the atlas evidence table and its TSV download."""
+from html import escape
 from pathlib import Path
+from urllib.parse import urlsplit
 
 
-def install_other_tab(page):
+def source_link_template(rows):
+    links = []
+    for row in rows:
+        url = row.get('source_url') or ''
+        try:
+            parsed = urlsplit(url)
+            valid = (url.startswith(('https://', 'http://')) and parsed.hostname
+                     and parsed.username is None and '\\' not in url
+                     and not any(ord(char) < 32 for char in url))
+        except ValueError:
+            valid = False
+        if valid:
+            links.append(f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener"></a>')
+        else:
+            links.append('<span></span>')
+    return '<template id="other-pathway-links">' + ''.join(links) + '</template>'
+
+
+def install_other_tab(page, rows):
     if 'id="view-other"' not in page:page=page.replace('<button id="view-context" aria-pressed="false">Exploratory context</button>','<button id="view-context" aria-pressed="false">Exploratory context</button><button id="view-other" aria-pressed="false" title="Corrected pathways outside displayed modules; absence of links does not establish statistical independence.">Other significant pathways</button>',1)
     if 'id="other-pathways"' not in page:page=page.replace('</iframe>','</iframe><section id="other-pathways" hidden style="padding:20px;overflow-x:auto"></section>',1)
+    if 'id="other-pathway-links"' not in page:
+        page = page.replace('</iframe>', '</iframe>' + source_link_template(rows), 1)
     start=page.index('    function setView(key)');end=page.index('    window.addEventListener(\'message\'',start)
     source=Path(__file__).with_suffix('.js').read_text()
     page=page[:start]+source+'\n'+page[end:]
