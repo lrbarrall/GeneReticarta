@@ -9,7 +9,7 @@ import subprocess
 from tempfile import TemporaryDirectory
 
 from build_interactive_enrichment_map import __version__, membership
-from build_interactive_enrichment_map.evidence import edges_for, write
+from build_interactive_enrichment_map.evidence import build_evidence_viewer, edges_for, write
 from gsea.viewer.demo_viewer import customize_demo
 
 
@@ -88,24 +88,39 @@ def analyze(view, config, output):
     return {**settings, 'terms_assessed':len(nodes), 'links':len(edges)}
 
 
-def publish(source, output):
+def publish(source, output, *, max_pathways=None):
     manifest = json.loads((source/'provenance.json').read_text())
     version = manifest.get('engine_version', manifest.get('version'))
     if version != __version__:
         raise ValueError('Use the engine version that built the input demo.')
-    page = (source/'index.html').read_text()
+    artifacts = source
+    if max_pathways is not None:
+        if 'display_config' in manifest:
+            raise ValueError('The pathway limit requires an ORA analysis directory.')
+        with TemporaryDirectory(prefix='demo-pathway-limit-') as folder:
+            artifacts = Path(folder)
+            metadata = {key: manifest.get(key, '') for key in ('study', 'reference')}
+            build_evidence_viewer(source/'tables', artifacts, metadata, manifest['config'],
+                                  max_pathways=max_pathways)
+            return package_demo(artifacts, output, manifest, max_pathways=max_pathways)
+    return package_demo(artifacts, output, manifest)
+
+
+def package_demo(artifacts, output, manifest, *, max_pathways=None):
+    version = manifest.get('engine_version', manifest.get('version'))
+    page = (artifacts/'index.html').read_text()
     slot = SLOT.search(page)
     if not slot or 'id="demo-focus"' in page:
         raise ValueError('Supply a viewer before demo processing.')
     bundle = json.loads(slot[2])
-    metadata = json.loads((source/'map_data.json').read_text())
+    metadata = json.loads((artifacts/'map_data.json').read_text())
     output.mkdir()
     summaries = {}
     for key, view in bundle['views'].items():
         config = (manifest.get('corrected_display_config') if key == 'fdr' else None)
         config = config or manifest.get('display_config') or manifest['config']
         summaries[key] = analyze(view, config, output/'analyses'/key)
-        if 'display_config' not in manifest and key == 'context':
+        if max_pathways is None and 'display_config' not in manifest and key == 'context':
             view['meta']['filters'] = ('Nominal evidence for context. Hollow markers indicate pathways '
                                       'without corrected support. Additional analyses summarize stability '
                                       'on the displayed graph.')
@@ -123,13 +138,16 @@ def publish(source, output):
     metadata.update(bundle['views'][bundle['default_view']], views=bundle['views'])
     (output/'map_data.json').write_text(json.dumps(metadata,indent=2)+'\n')
     for name in ('map.svg','context.svg'):
-        shutil.copyfile(source/name,output/name)
+        shutil.copyfile(artifacts/name,output/name)
     if 'display_config' not in manifest:
         manifest['inputs_note'] = 'Digests refer to canonical inputs after engine normalization.'
     manifest['engine_version'] = version
     manifest['build_channel'] = 'release'
     manifest['release_tag'] = 'v'+version
     manifest['demo_processing'] = {'script':'scripts/publish_demo.py', 'membership':summaries}
+    if max_pathways is not None:
+        manifest['demo_processing']['max_pathways'] = max_pathways
+        manifest['demo_processing']['pathway_rank'] = ['q_global', 'pvalue', 'uid']
     manifest['outputs'] = {p.relative_to(output).as_posix():digest(p) for p in sorted(output.rglob('*')) if p.is_file()}
     (output/'provenance.json').write_text(json.dumps(manifest,indent=2)+'\n')
 
@@ -138,5 +156,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source', type=Path, help='Freshly built map directory')
     parser.add_argument('output', type=Path, help='New directory for the public demo')
+    parser.add_argument('--max-pathways', type=int,
+                        help='Limit both ORA views to a shared pool ranked by adjusted P, nominal P and ID')
     args = parser.parse_args()
-    publish(args.source, args.output)
+    if args.max_pathways is not None and args.max_pathways < 1:
+        parser.error('--max-pathways must be positive')
+    publish(args.source, args.output, max_pathways=args.max_pathways)

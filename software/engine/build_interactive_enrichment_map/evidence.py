@@ -114,7 +114,7 @@ def prepare(rows, edges, cfg, *, primary, community):
     return rows,modules
 
 
-def build_evidence_viewer(tables, out, metadata, cfg):
+def build_evidence_viewer(tables, out, metadata, cfg, *, max_pathways=None):
     from . import __version__
     from .viewer import _build_single_viewer
     from .static import write_static_svg
@@ -122,7 +122,7 @@ def build_evidence_viewer(tables, out, metadata, cfg):
     all_rows=read(tables/'all_terms.tsv');byuid={r['uid']:r for r in all_rows}
     context=read(tables/'map_nodes.tsv')
     primary=[r for r in all_rows if corrected(r,cfg['fdr_cutoff'])]
-    context_edges=read(tables/'map_edges.tsv');primary_edges=edges_for(primary,cfg)
+    context_edges=read(tables/'map_edges.tsv')
     community={r['uid']:r for r in read(tables/'community/consensus_terms.tsv')}
     if community:
         # Keep unstable candidates available for inspection, rather than let a
@@ -135,6 +135,18 @@ def build_evidence_viewer(tables, out, metadata, cfg):
             r.update(x=position.get('x',3*math.cos(angle)),y=position.get('y',3*math.sin(angle)))
             context.append(r)
         context_edges=edges_for(context,cfg)
+    if max_pathways is not None:
+        def rank(row):
+            adjusted = row.get('q_global')
+            return (float(adjusted) if adjusted not in (None, '', 'NA', 'NaN') else math.inf,
+                    float(row['pvalue']), row['uid'])
+
+        retained = {row['uid'] for row in sorted(all_rows, key=rank)[:max_pathways]}
+        primary = [row for row in primary if row['uid'] in retained]
+        context = [row for row in context if row['uid'] in retained]
+        community = {uid: row for uid, row in community.items() if uid in retained}
+        context_edges = edges_for(context, cfg)
+    primary_edges = edges_for(primary, cfg)
     from .membership import membership_evidence, export_membership
     membership_rows=list({r['uid']:r for r in context+primary}.values())
     membership, membership_settings, coassignment=membership_evidence(tables,membership_rows,context_edges,cfg)
@@ -173,6 +185,11 @@ def build_evidence_viewer(tables, out, metadata, cfg):
                 edge['coassignment']=coassignment.get(a,{}).get(b) if membership[a]['assessed'] and membership[b]['assessed'] else None
             title='FDR-supported results' if key=='fdr' else 'Exploratory context'
             explanation=(f"All terms with adjusted P < {cfg['fdr_cutoff']} and a stated correction scope. Isolated terms are retained; no source budgets, redundancy or module filters are applied to this view." if key=='fdr' else f"Nominal P < {cfg['nominal_p_cutoff']}; ≥{cfg['min_hits']} hits. With repeated clustering, every pre-module representative remains inspectable, including uncertain boundary terms. Hollow markers indicate terms without corrected support. Stable cores summarize repeated Louvain co-assignment; other terms are uncertain or not assessed.")
+            if max_pathways is not None:
+                explanation = (f"Limited to the top {max_pathways} terms across all collections, "
+                               "ranked by pooled adjusted P, nominal P, and pathway ID. "
+                               + ("This view shows terms passing the corrected threshold." if key == 'fdr'
+                                  else "This view shows terms meeting the exploratory display criteria."))
             if not payload['nodes']:explanation+=' No terms pass this view; thresholds are unchanged.'
             payload['meta'].update(view=key,view_label=title,filters=explanation,
                 evidence_min=-math.log10(cfg['fdr_cutoff']),evidence_encoding='-log10 adjusted P; native correction scope retained',

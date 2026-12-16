@@ -1,6 +1,6 @@
 # Make your own interactive enrichment map
 
-Choose the workflow for the data you have. [Build an ORA map](#1-obtain-the-build-software) from a selected gene list and pathway annotations, or [build a signed GSEA map](#worked-example-published-heart-failure-gsea) from an existing results table. Both workflows generate an interactive `index.html` you can open offline or publish as a link.
+Choose the workflow for the data you have. [Build an ORA map](#1-obtain-the-build-software) from a selected gene list and pathway annotations, or [build a signed GSEA map](#worked-example-published-heart-failure-gsea) from an existing results table. Both workflows generate an interactive `index.html` you can open offline or publish as a link. For the pathway focus layout used in the public ORA example, complete the [example viewer step](#4-build-the-public-example-viewer-for-ora).
 
 ## 1. Obtain the build software
 
@@ -62,9 +62,21 @@ The terminal and `tables/summary.json` report `total_corrected_terms` across all
 
 Keep `inputs/`, `tables/`, `provenance.json`, `analysis.log`, `community.log` and `timings.json` with the viewer. `map_data.json` stores the network; `map.svg` and `context.svg` provide static views. The HTML offers interactive focus, hover and current-view PDF export without an R server.
 
-## The engine and the current atlas
+## 4. Build the public example viewer for ORA
 
-The steps above produce a complete interactive map using the public engine. Version 0.4.2 bundles the public ORA engine and the signed GSEA viewer source in one release; the dated atlas snapshot adds subsequent study-specific rendering refinements. These include module-only displays capped at 100 terms, a separate corrected-outsider table, elliptical focus and newer label/hover handling. Installing the engine alone does not add every atlas refinement. See the [viewer guide](VIEWER_GUIDE.md) and [validation checks](../evaluation/README.md) for the distinction.
+Run this step from the GitHub checkout with the same GeneReticarta version and R library used for the ORA build. It uses the viewer code from the [PC1468 proteomics example](../examples/proteomics_ora/README.md). The example publisher requires Jaccard links and a new output directory.
+
+```sh
+R_LIBS_USER="$PWD/.Rlib" python scripts/publish_demo.py my_map my_map_example
+```
+
+If you used a different R library, point `R_LIBS_USER` to that library. Open `my_map_example/index.html` and select a pathway with connections. With pathway spreading enabled, the selected pathway sits in the center, its direct neighbors sit on a responsive ellipse, and unrelated pathways are hidden. Use **Fit** to fit the selection to the panel. The export controls can save the current layout as a PDF.
+
+The publisher reruns clustering on each displayed graph and writes the results to `my_map_example/analyses/`. Keep `my_map/` for the complete enrichment tables and inputs. The signed GSEA workflow below includes elliptical pathway focus in its builder.
+
+## Worked example: mouse Reactome, KEGG and GO ORA
+
+Follow the [GSE14308 walkthrough](../examples/gse14308_ora/README.md) to download mouse annotations, prepare one combined pathway table, run pooled ORA, and generate the responsive elliptical pathway view.
 
 ## Worked example: published heart failure GSEA
 
@@ -152,7 +164,7 @@ Expect 31 corrected pathways, 80 links and four connected groups. The separate t
 
 ## Share your map
 
-Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. To make all build-manifest checksums independently verifiable, publish `provenance.json`, `map_data.json`, `map.svg` and `context.svg` alongside the viewer. The public demos publish the viewer, map data, SVGs and the saved clustering tables listed in their manifests. Run `python scripts/publish_demo.py OUTPUT DEMO_OUTPUT` to add the fixed-graph analysis to a v0.4.2 map built with Jaccard links. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
+Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. To make all build-manifest checksums independently verifiable, publish `provenance.json`, `map_data.json`, `map.svg` and `context.svg` alongside the viewer. The public demos publish the viewer, map data, SVGs and the saved clustering tables listed in their manifests. For ORA, the [example viewer step](#4-build-the-public-example-viewer-for-ora) packages the public example layout and its fixed-graph analysis. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
 
 ## Cite the tool
 
