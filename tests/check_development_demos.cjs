@@ -189,14 +189,13 @@ async function verifyView(page, mode, graph, dimensions, name){
         });
         assert.equal(await stringFrame.evaluate(frame=>
           frame.contentDocument.querySelectorAll('svg circle.active').length),1);
-        const proteins=stringFrame.contentFrame();
         for (const [id, filename, count] of [
           ['nodes-download', 'string-nodes.tsv', 407],
           ['edges-download', 'string-edges.tsv', 398],
         ]) {
           const [file] = await Promise.all([
             page.waitForEvent('download'),
-            proteins.locator('#'+id).click(),
+            page.locator('#string-associations #'+id).click(),
           ]);
           assert.equal(file.suggestedFilename(), filename);
           const contents = await fs.readFile(await file.path(), 'utf8');

@@ -1,8 +1,31 @@
 """Write a standalone SVG-based browser view of the STRING query network."""
 import argparse
+from base64 import b64encode
+import csv
+from io import StringIO
 import json
 from pathlib import Path
 from prepare_comparisons import rows
+
+
+def download_links(data):
+    def link(identifier, filename, label, header, values):
+        table = StringIO()
+        writer = csv.writer(table, delimiter="\t", lineterminator="\n")
+        writer.writerow(header)
+        writer.writerows(values)
+        encoded = b64encode(table.getvalue().encode("utf-8")).decode("ascii")
+        return (f'<a id="{identifier}" download="{filename}" '
+                f'href="data:text/tab-separated-values;charset=utf-8;base64,{encoded}">{label}</a>')
+
+    proteins = link("nodes-download", "string-nodes.tsv", "Protein identifiers",
+                    ("string_id", "query_accessions"),
+                    ((uid, node["query_accessions"]) for uid, node in data["nodes"].items()))
+    columns = ("protein_a", "protein_b", "combined_score")
+    scores = link("edges-download", "string-edges.tsv", "Association scores", columns,
+                  ([edge[column] for column in columns] for edge in data["edges"]))
+    return f'<p id="string-downloads">{proteins} · {scores}</p>'
+
 
 
 def render(raw, output):
@@ -17,7 +40,8 @@ def render(raw, output):
     coordinates = {uid:(round(30+(x-min_x)*scale,2),round(30+(y-min_y)*scale,2))
                    for uid,(x,y) in layout.items()}
     assert set().union(*(set((r['protein_a'],r['protein_b'])) for r in edges)) == set(coordinates)
-    data = json.dumps(dict(nodes=nodes, edges=edges, coordinates=coordinates),separators=(',',':')).replace('<','\\u003c')
+    payload = dict(nodes=nodes, edges=edges, coordinates=coordinates)
+    data = json.dumps(payload,separators=(',',':')).replace('<','\\u003c')
     page = """<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PC1468 STRING protein associations</title>
@@ -30,7 +54,7 @@ a{color:#006481}h1{margin:.4em 0}input,button{font:inherit}input{padding:.35rem}
 </style>
 <h1>STRING protein associations</h1>
 <p>Mouse STRING v12.5 functional associations with a combined score of at least 0.70 between mapped PC1468 nominal hits. The graph shows __LINKED__ connected proteins and __EDGES__ links. The protein table also includes __ISOLATES__ isolates. These scores describe STRING associations, not interaction measurements from PC1468.</p>
-<p><a id="nodes-download" download="string-nodes.tsv">Protein identifiers</a> · <a id="edges-download" download="string-edges.tsv">Association scores</a></p>
+__DOWNLOADS__
 <label>Find a protein <input id="search" list="proteins" type="search" placeholder="UniProt accession or STRING ID"></label>
 <datalist id="proteins"></datalist> <button id="reset" type="button">Reset</button>
 <p id="status" role="status">Select a node or search to highlight its associations.</p>
@@ -40,14 +64,6 @@ a{color:#006481}h1{margin:.4em 0}input,button{font:inherit}input{padding:.35rem}
 <script>
 const data=JSON.parse(document.getElementById('data').textContent);
 const svg=document.querySelector('svg'), status=document.getElementById('status');
-function tableDownload(id,headers,rows){
-  const tsv=[headers,...rows].map(row=>row.join(String.fromCharCode(9))).join(String.fromCharCode(10));
-  document.getElementById(id).href=URL.createObjectURL(new Blob([tsv],{type:'text/tab-separated-values'}));
-}
-tableDownload('nodes-download',['string_id','query_accessions'],
-              Object.entries(data.nodes).map(([id,n])=>[id,n.query_accessions]));
-tableDownload('edges-download',['protein_a','protein_b','combined_score'],
-              data.edges.map(e=>[e.protein_a,e.protein_b,e.combined_score]));
 const lookup=new Map(), markers=new Map(), connections=[], neighbors=new Map();
 function element(tag,attributes,parent){
   const n=document.createElementNS('http://www.w3.org/2000/svg',tag);
@@ -98,7 +114,7 @@ search.addEventListener('change',()=>{
 document.getElementById('reset').addEventListener('click',()=>{search.value='';select(null);});
 </script></html>"""
     for key,value in {'LINKED':report['proteins_with_links'],'EDGES':report['association_links'],
-                      'ISOLATES':report['isolates'],'DATA':data}.items():
+                      'ISOLATES':report['isolates'],'DATA':data,'DOWNLOADS':download_links(payload)}.items():
         page=page.replace('__'+key+'__',str(value))
     output.write_text(page)
 

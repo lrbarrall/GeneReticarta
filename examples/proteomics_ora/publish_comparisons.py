@@ -3,9 +3,11 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
+import re
 import shutil
 
 from prepare_comparisons import digest, rows
+from render_string import download_links
 
 
 def crosscheck_go(raw):
@@ -38,10 +40,17 @@ def add_associations(html, network, report):
                    '<p><a href="comparison.html">Methods, mapping counts and data licenses</a> · '
                    '<a href="comparison-provenance.json">Provenance</a></p></details>')
     html = html.replace('</nav><iframe','</nav>'+description+'<iframe',1)
-    panel = ('<section id="string-associations" hidden><iframe id="string-frame" '
+    payload = re.search(r'<script id="data" type="application/json">(.*?)</script>', network, re.S)
+    if payload is None or network.count('<p id="string-downloads">') != 1:
+        raise ValueError('Expected a standalone STRING network with its embedded downloads.')
+    downloads = download_links(json.loads(payload[1]))
+    network = re.sub(r'<p id="string-downloads">.*?</p>', '', network, count=1)
+    # Keep download activation in the top-level document, outside the sandboxed frame.
+    panel = ('<section id="string-associations" hidden>'+downloads+'<iframe id="string-frame" '
              'title="STRING protein associations" sandbox="allow-scripts allow-downloads allow-same-origin"></iframe></section>')
     html = html.replace('</iframe></main>','</iframe>'+panel+'</main>',1)
     css = ('<style>#map-frame[hidden],#string-associations[hidden]{display:none}'
+           '#string-downloads{margin:1rem 20px}'
            '#string-frame{min-height:970px;width:100%;border:0}</style>')
     html = html.replace('</head>',css+'</head>',1)
     data = json.dumps(network).replace('<','\\u003c')
