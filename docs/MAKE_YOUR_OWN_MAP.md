@@ -6,7 +6,7 @@ Choose the workflow for the data you have. [Build an ORA map](#1-obtain-the-buil
 
 **GeneReticarta** provides the `gene_reticarta` Python package and the `gene-reticarta` command. An [installable wheel](../software/gene_reticarta-0.4.3-py3-none-any.whl), [engine source](../software/engine/) and [R interface](../software/GeneReticarta/) are available without an account.
 
-Use Python 3.12, the version exercised on both hosted runners, and install R, with `Rscript` on your PATH. The hosted installs used R 4.6.2. Download/extract this public repository, open a terminal in its root folder, and run:
+Use Python 3.12, the version exercised on both hosted runners, and install R, with `Rscript` on your PATH. The release verification uses R 4.6.1. Download/extract this public repository, open a terminal in its root folder, and run:
 
 ```sh
 python -m venv .venv

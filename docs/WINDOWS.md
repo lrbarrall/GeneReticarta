@@ -21,6 +21,7 @@ The GeneReticarta builder runs on Ubuntu and macOS. Windows users can use the Ub
    ```bash
    git clone https://github.com/lrbarrall/GeneReticarta.git
    cd GeneReticarta
+   git checkout v0.4.3
    python3.12 -m venv .venv
    source .venv/bin/activate
    python -m pip install software/gene_reticarta-0.4.3-py3-none-any.whl scipy==1.13.1
