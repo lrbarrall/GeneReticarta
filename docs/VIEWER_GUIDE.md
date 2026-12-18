@@ -1,12 +1,12 @@
 # Viewer guide
 
-Open the [corrected caudate example](caudate/index.html) or the [exploratory ReHeaT example](reheat/index.html). The **Pathway selection and counts** section reports exclusions before and after the display cap.
+Open the [corrected caudate example](https://lrbarrall.github.io/GeneReticarta/caudate/) or the [exploratory ReHeaT example](https://lrbarrall.github.io/GeneReticarta/reheat/#context). The **Pathway selection and counts** section reports exclusions before and after the display cap.
 
 ## Choose an evidence view
 
-**FDR-supported results** shows corrected pathways in connected modules of at least three terms. **Exploratory context** shows nominally selected terms that belong to qualifying modules; each retained term has at least two connections within its module. Neither network displays more than 100 pathways. Empty networks are valid outputs.
+**FDR-supported results** shows pathways passing the adjusted significance threshold. **Exploratory context** shows terms selected using nominal evidence and the build's display rules. For example, the standard ORA corrected view includes isolated significant terms, while the public Caudate and ReHeaT GSEA networks display connected modules and apply a 100-pathway cap. The integrated PC1468 ORA exploratory view displays 133 pathways. Empty corrected views can occur when no terms pass FDR.
 
-**Other significant pathways** lists corrected terms outside the displayed modules. These can be isolated terms or small groups below the module minimum. This is a display category, not evidence of statistical independence. Full corrected pathways beyond the network cap are not automatically included in this table if they belong to larger modules in the full analysis.
+In signed GSEA viewers, **Other significant pathways** lists corrected terms outside the displayed modules, including isolated terms and small groups. The table can omit terms excluded by the network cap when they belong to larger modules in the full analysis.
 
 Use the third view's search box to find a pathway or gene. Expand a Genes cell to see the complete list. Download table (TSV) exports all its rows with nominal P, adjusted P/q, hits, genes, native NES when available, and the exclusion reason. No exploratory-only terms appear in this view.
 
@@ -38,7 +38,7 @@ Use **Gene labels** or **G** to show complete shared-gene lists on the links in 
 
 ## Export and offline use
 
-Download current view as PDF captures the current network view, including module, pathway and gene-focused interactions. The third evidence view exports a TSV table. Download the repository ZIP and open an individual extracted map HTML to browse offline. No login or internet connection is required for the self-contained files; external pathway-record links require internet access.
+Download current view as PDF captures the current network view, including module, pathway and gene-focused interactions. The third evidence view exports a TSV table. Download the [v0.4.3 reproducibility ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip), extract it, and open `index.html` inside the `caudate`, `reheat`, or `proteomics` folder under `genereticarta-0.4.3/docs/`. The gallery links above open the maintained versions. No login or internet connection is required for the self-contained files; external pathway-record links require internet access.
 
 ## Interpret the evidence
 

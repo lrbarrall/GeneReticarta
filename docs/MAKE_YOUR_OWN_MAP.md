@@ -52,7 +52,7 @@ gene-reticarta build \
   --out my_map
 ```
 
-The backslashes continue a command in macOS and Linux shells. Windows builds are unsupported in this release. `my_map` must not already exist. Double-click `my_map/index.html` to view the map offline.
+The backslashes continue a command in macOS and Linux shells. On Windows, use the [WSL build instructions](WINDOWS.md). `my_map` must not already exist. Double-click `my_map/index.html` to view the map offline.
 
 The supplied settings test pathways with 10–500 background genes, use pathway BH FDR < 0.05, and select exploratory terms at nominal P < 0.01 with at least three query hits. Edges require at least two shared query genes and hit-set Jaccard ≥ 0.15. Minimum module size is three; within-source redundancy Jaccard is 0.5; source caps are disabled. Repeated clustering uses 500 runs, seed 149 and consensus cutoff 0.8. These are study choices, not universal biological thresholds. ORA uses a one-sided hypergeometric test and pooled BH over all size-eligible pathways, including zero-hit terms.
 
@@ -164,7 +164,7 @@ Expect 31 corrected pathways, 80 links and four connected groups. The separate t
 
 ## Share your map
 
-Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. To make all build-manifest checksums independently verifiable, publish `provenance.json`, `map_data.json`, `map.svg` and `context.svg` alongside the viewer. The public demos publish the viewer, map data, SVGs and the saved clustering tables listed in their manifests. For ORA, the [example viewer step](#4-build-the-public-example-viewer-for-ora) packages the public example layout and its fixed-graph analysis. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
+Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. For a verifiable handoff, include `provenance.json` and every file in its `outputs` list, preserving their relative paths. For example, the public demo bundles also include saved clustering tables. The public demos publish the viewer, map data, SVGs and the saved clustering tables listed in their manifests. For ORA, the [example viewer step](#4-build-the-public-example-viewer-for-ora) packages the public example layout and its fixed-graph analysis. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
 
 ## Cite the tool
 
