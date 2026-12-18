@@ -285,10 +285,5 @@
       "taxon": 10090,
       "record": "https://string-db.org/cgi/access.pl"
     }
-  },
-  "string_panel_provenance": {
-    "source": "Archived PC1468 integrated viewer at publication revision 9032559; STRING v12.5 network reused unchanged.",
-    "html_sha256": "0b7759904e1e994b2f28a735c1f0188505643c3e1d8be9a21607d1318542a791"
-  },
-  "clusterprofiler_crosscheck_scope": "Original independent GO-only comparison. The complete v0.4.3 term table matches the original ORA table."
+  }
 }
