@@ -43,4 +43,16 @@ Choose a new output directory for each run. The script restores the archived CRA
 
 Open `index.html` inside an ORA output folder or inside `caudate-published/` or `reheat-published/`. The script checks the archived wheel provenance and the R interface version, verifies the ORA counts and links, compares the PC1468 term table with the archived table, and verifies the frozen Caudate and ReHeaT viewer HTML before writing `reproduction-summary.tsv`. The separate STRING association panel is included in the frozen integrated viewer in Additional file 5.
 
+### Open pooled Caudate ORA with elliptical pathway focus
+
+After the full run, use the archived gallery publisher with the same Python environment and R library:
+
+```sh
+output="$PWD/reproduction-output"
+R_LIBS_USER="$output/Rlib" python "$release/scripts/publish_demo.py" \
+  "$output/caudate-pooled" "$output/caudate-pooled-viewer"
+```
+
+Open `caudate-pooled-viewer/index.html` and select a connected pathway. The FDR-supported ORA view contains 13 GO Biological Process pathways and 10 links.
+
 [GeneReticarta v0.4.3 source and release](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3) · [Zenodo archive](https://doi.org/10.5281/zenodo.25169438)
