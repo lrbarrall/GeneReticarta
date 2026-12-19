@@ -10,6 +10,8 @@ GeneReticarta builds interactive gene set enrichment maps. Build and share a pat
 - **Explore offline.** Extract the [v0.4.3 offline examples ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) and open `index.html` in one of the example folders under `genereticarta-0.4.3/docs/`.
 - **Build a map.** Use [ORA for selected genes and a background](docs/MAKE_YOUR_OWN_MAP.md#1-obtain-the-build-software), or [signed GSEA for a precomputed results table](docs/MAKE_YOUR_OWN_MAP.md#worked-example-published-heart-failure-gsea).
 
+- **Reproduce from R.** Run the [v0.4.3 manuscript reproduction](examples/r_reproduction_v043/README.md) with the archived release and manuscript supplement.
+
 | Example | What it demonstrates |
 | --- | --- |
 | [BrainSeq caudate corrected GSEA](https://lrbarrall.github.io/GeneReticarta/caudate/) | GO and Reactome subset of the original 6,015-test family. The corrected network has 31 pathways and 80 links, with 14 separate rows. The exploratory network has 78 pathways and 200 links. |

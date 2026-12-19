@@ -166,6 +166,10 @@ Expect 31 corrected pathways, 80 links and four connected groups. The separate t
 
 Share the generated HTML, or host `index.html` with GitHub Pages for a public interactive link. For a verifiable handoff, include `provenance.json` and every file in its `outputs` list, preserving their relative paths. For example, the public demo bundles also include saved clustering tables. The public demos publish the viewer, map data, SVGs and the saved clustering tables listed in their manifests. For ORA, the [example viewer step](#4-build-the-public-example-viewer-for-ora) packages the public example layout and its fixed-graph analysis. Opening HTML in GitHub's file browser displays source; Pages serves the viewer. Retain the input versions, configuration, software versions, full test table and checksums for reproducibility. Attribute the studies and annotation providers used. Shared-gene links represent membership overlap; they do not establish physical interactions, direction or independent genetic effects.
 
+## Reproduce the manuscript examples from R
+
+Use the [v0.4.3 R reproduction](../examples/r_reproduction_v043/README.md) with the frozen release and manuscript supplement.
+
 ## Cite the tool
 
 If you use this software, cite Barrall and Walss-Bass (2026), **GeneReticarta**, version **0.4.3**, [GitHub repository](https://github.com/lrbarrall/GeneReticarta). See [citation metadata](../CITATION.cff). Record the version, configuration and repository commit used; also cite your study data, annotation providers and analysis packages.

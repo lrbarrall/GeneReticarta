@@ -1,0 +1,31 @@
+# Reproduce GeneReticarta v0.4.3 from R
+
+This workflow rebuilds the manuscript analyses using the archived v0.4.3 release at commit `51577b950200833fb0c4666ed4b3bb9a29d2fa84`. It uses the GeneReticarta R interface for the manuscript ORA builds. That interface invokes the release's Python CLI, and the GSEA viewer builder uses Python.
+
+## Set up
+
+Use R 4.6.1 and Python 3.12 on macOS or Ubuntu. Windows users can run the commands under Ubuntu in WSL. Extract **Additional file 4.zip** and **Additional file 3.zip** into separate folders. In the commands below, `release` is the extracted `genereticarta-0.4.3` directory, and `supplement` is the directory containing `brainseq-ora/` and `data/`. Run from this workflow's directory. The Zenodo software archive is the release supplied as Additional file 4. Additional file 3 is the companion manuscript supplement, which supplies the BrainSeq ORA inputs and frozen ReHeaT table.
+
+```sh
+release="/absolute/path/to/genereticarta-0.4.3"
+supplement="/absolute/path/to/extracted-additional-file-3"
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install "$release/software/gene_reticarta-0.4.3-py3-none-any.whl" scipy==1.13.1
+Rscript --vanilla reproduce.R "$release" "$supplement" reproduction-output
+```
+
+Choose a new output directory for each run. The script restores the archived CRAN lock into `reproduction-output/Rlib` and installs the archived R interface there. Restoring the lock requires network access to CRAN. By default, the BrainSeq membership reconstruction downloads the versioned Enrichr library and verifies the reconstructed TSV against the archived SHA-256. To use a previously downloaded copy of that library, pass its path as the fourth argument.
+
+## Outputs and expected counts
+
+| ORA run | Tests | BH FDR < 0.05 | Corrected links |
+| --- | ---: | ---: | ---: |
+| Caudate pooled | 3,228 | 13 | 10 |
+| Caudate higher expression | 3,228 | 12 | 19 |
+| Caudate lower expression | 3,228 | 0 | 0 |
+| Integrated PC1468 enrichment | 7,115 | 50 | 561 |
+
+Open `index.html` inside an ORA output folder or inside `caudate-published/` or `reheat-published/`. The script checks the ORA counts and links, compares the PC1468 term table with the archived table, verifies the frozen Caudate and ReHeaT viewer HTML, and writes `reproduction-summary.tsv` only after the checks pass. The GSEA builds import the archived enrichment statistics. The PC1468 build starts with the archived normalized inputs and reproduces the enrichment maps. The separate STRING association panel remains available in the frozen integrated viewer in Additional file 5.
+
+[GeneReticarta v0.4.3 source and release](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3) · [Zenodo archive](https://doi.org/10.5281/zenodo.25169438)
