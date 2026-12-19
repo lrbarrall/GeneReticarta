@@ -2,7 +2,22 @@
 
 This workflow rebuilds the manuscript analyses using the archived v0.4.3 release at commit `51577b950200833fb0c4666ed4b3bb9a29d2fa84`. It uses the GeneReticarta R interface for the manuscript ORA builds. That interface invokes the release's Python CLI, and the GSEA viewer builder uses Python.
 
-## Set up
+GeneReticarta v0.4.3 is the software release. R 4.6.1 is the interpreter used for the verified run.
+
+## Rebuild just the elliptical Caudate map
+
+Install R 4.6.1 and Python 3.12. Open this directory in RStudio and run:
+
+```r
+source("reproduce_caudate.R")
+reproduce_caudate(bundle_dir = ".", output_dir = "caudate-reproduction")
+```
+
+The script downloads the pinned GitHub source and restores its locked R dependencies. For the BMC package, extract Additional files 3 and 4 separately, open `R-reproduction-v0.4.3/` from Additional file 3 in RStudio, and pass the extracted `genereticarta-0.4.3` directory as `release_dir`. You can also pass `r_library` to reuse an existing locked library and `python` to specify the path to Python 3.12.
+
+Open `caudate-reproduction/caudate-viewer/index.html` and select a connected pathway to see its elliptical neighborhood. The archived signed GSEA viewer has 31 FDR-supported pathways and 80 links, 78 exploratory pathways and 200 links, and 14 other significant pathways in a separate table. The script checks that the HTML and network data match the v0.4.3 archive byte for byte before writing `verification.tsv`. It imports the archived GO and Reactome enrichment statistics and leading edges. The Caudate ORA runs below start from gene lists and report their own results.
+
+## Rebuild all manuscript examples
 
 Use R 4.6.1 and Python 3.12 on macOS or Ubuntu. Windows users can run the commands under Ubuntu in WSL. Extract **Additional file 4.zip** and **Additional file 3.zip** into separate folders. In the commands below, `release` is the extracted `genereticarta-0.4.3` directory, and `supplement` is the directory containing `brainseq-ora/` and `data/`. Run from this workflow's directory. The Zenodo software archive is the release supplied as Additional file 4. Additional file 3 is the companion manuscript supplement, which supplies the BrainSeq ORA inputs and frozen ReHeaT table.
 
@@ -26,6 +41,6 @@ Choose a new output directory for each run. The script restores the archived CRA
 | Caudate lower expression | 3,228 | 0 | 0 |
 | Integrated PC1468 enrichment | 7,115 | 50 | 561 |
 
-Open `index.html` inside an ORA output folder or inside `caudate-published/` or `reheat-published/`. The script checks the ORA counts and links, compares the PC1468 term table with the archived table, verifies the frozen Caudate and ReHeaT viewer HTML, and writes `reproduction-summary.tsv` only after the checks pass. The GSEA builds import the archived enrichment statistics. The PC1468 build starts with the archived normalized inputs and reproduces the enrichment maps. The separate STRING association panel remains available in the frozen integrated viewer in Additional file 5.
+Open `index.html` inside an ORA output folder or inside `caudate-published/` or `reheat-published/`. The script checks the archived wheel provenance and the R interface version, verifies the ORA counts and links, compares the PC1468 term table with the archived table, and verifies the frozen Caudate and ReHeaT viewer HTML before writing `reproduction-summary.tsv`. The separate STRING association panel is included in the frozen integrated viewer in Additional file 5.
 
 [GeneReticarta v0.4.3 source and release](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3) · [Zenodo archive](https://doi.org/10.5281/zenodo.25169438)

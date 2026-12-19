@@ -25,8 +25,18 @@ run <- function(command, arguments, stdout = "") {
   status <- system2(command, shQuote(arguments), stdout = stdout)
   if (status != 0L) stop(basename(command), " failed with exit status ", status)
 }
-version <- system2(cli, "--version", stdout = TRUE)
-if (!identical(trimws(version), "0.4.3")) stop("The archived GeneReticarta CLI must report 0.4.3.")
+check_wheel <- paste(
+  "from importlib.metadata import distribution; import json;",
+  "dist = distribution('gene-reticarta');",
+  "archive = json.loads(dist.read_text('direct_url.json') or '{}').get('archive_info', {});",
+  "print(dist.version, archive.get('hashes', {}).get('sha256', ''))"
+)
+installed_wheel <- system2(python, shQuote(c("-c", check_wheel)), stdout = TRUE)
+if (!identical(installed_wheel, "0.4.3 cb59690268040b2541cb4365bea8d99bff04abbb70b5dafb6a2300c378d01afb") ||
+    !identical(system2(cli, "--version", stdout = TRUE), "0.4.3") ||
+    dirname(cli) != dirname(python)) {
+  stop("Activate a Python environment installed from the archived GeneReticarta v0.4.3 wheel.")
+}
 setwd(release)
 
 run(rscript, c("--vanilla", "scripts/install_r_dependencies.R", rlib))
@@ -50,7 +60,7 @@ run_ora <- function(label, inputs, query, memberships, expected_tests, expected_
   result <- GeneReticarta::gene_reticarta(
     query = file.path(inputs, query), background = file.path(inputs, "background.txt"),
     gene_sets = memberships, config = file.path(inputs, "config.json"),
-    r_library = rlib, out = folder, study = label
+    r_library = rlib, executable = cli, out = folder, study = label
   )
   verification <- file.path(output, paste0(label, "-independent.json"))
   run(python, c(validator, result$directory,

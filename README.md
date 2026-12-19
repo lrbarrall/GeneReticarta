@@ -10,7 +10,7 @@ GeneReticarta builds interactive gene set enrichment maps. Build and share a pat
 - **Explore offline.** Extract the [v0.4.3 offline examples ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) and open `index.html` in one of the example folders under `genereticarta-0.4.3/docs/`.
 - **Build a map.** Use [ORA for selected genes and a background](docs/MAKE_YOUR_OWN_MAP.md#1-obtain-the-build-software), or [signed GSEA for a precomputed results table](docs/MAKE_YOUR_OWN_MAP.md#worked-example-published-heart-failure-gsea).
 
-- **Reproduce from R.** Run the [v0.4.3 manuscript reproduction](examples/r_reproduction_v043/README.md) with the archived release and manuscript supplement.
+- **Reproduce from R.** Rebuild the elliptical Caudate GSEA viewer in RStudio or run the full manuscript workflow using the [GeneReticarta v0.4.3 instructions](examples/r_reproduction_v043/README.md).
 
 | Example | What it demonstrates |
 | --- | --- |
