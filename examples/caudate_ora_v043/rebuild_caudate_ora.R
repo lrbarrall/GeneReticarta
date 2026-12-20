@@ -2,19 +2,11 @@
 # Start with published differential-expression results. Substitute your own
 # gene-level results and annotation files to use the same workflow on new data.
 
-run_caudate_ora <- function(bundle, output, r_library,
-                            executable = Sys.which("gene-reticarta"),
-                            python = Sys.which("python"),
-                            source_file = NULL, enrichr_gmt = NULL,
-                            multi_source = FALSE, additional_gmt_dir = NULL) {
+prepare_caudate_ora <- function(bundle, output, python = Sys.which("python"),
+                                source_file = NULL, enrichr_gmt = NULL,
+                                multi_source = FALSE, additional_gmt_dir = NULL) {
   bundle <- normalizePath(bundle, mustWork = TRUE)
-  r_library <- normalizePath(r_library, mustWork = TRUE)
-  stopifnot(nzchar(executable), nzchar(python))
-  if (!identical(system2(executable, "--version", stdout = TRUE), "0.4.3")) {
-    stop("Activate the environment with the archived GeneReticarta v0.4.3 wheel.")
-  }
-  loadNamespace("GeneReticarta", lib.loc = r_library)
-  stopifnot(as.character(packageVersion("GeneReticarta", lib.loc = r_library)) == "0.4.3")
+  stopifnot(nzchar(python))
   if (file.exists(output) || !dir.create(output, recursive = TRUE)) {
     stop("Choose a new output folder.")
   }
@@ -105,19 +97,39 @@ run_caudate_ora <- function(bundle, output, r_library,
     print(table(combined$source))
   }
 
+  invisible(list(query = query_file, background = background_file,
+                 gene_sets = sets_file, config = file.path(bundle, "data", "config.json"),
+                 output = output))
+}
+
+run_caudate_ora <- function(bundle, output, r_library,
+                            executable = Sys.which("gene-reticarta"),
+                            python = Sys.which("python"),
+                            source_file = NULL, enrichr_gmt = NULL,
+                            multi_source = FALSE, additional_gmt_dir = NULL) {
+  bundle <- normalizePath(bundle, mustWork = TRUE)
+  r_library <- normalizePath(r_library, mustWork = TRUE)
+  stopifnot(nzchar(executable), nzchar(python))
+  if (!identical(system2(executable, "--version", stdout = TRUE), "0.4.3")) {
+    stop("Activate the environment with the archived GeneReticarta v0.4.3 wheel.")
+  }
+  loadNamespace("GeneReticarta", lib.loc = r_library)
+  stopifnot(as.character(packageVersion("GeneReticarta", lib.loc = r_library)) == "0.4.3")
+  inputs <- prepare_caudate_ora(bundle, output, python, source_file, enrichr_gmt,
+                                multi_source, additional_gmt_dir)
   # 5. Run GeneReticarta using the three prepared inputs.
   # GeneReticarta tests enrichment, corrects across all size-eligible pathways,
   # and builds a pathway-overlap map from the shared query genes.
   result <- GeneReticarta::gene_reticarta(
-    query = query_file,
-    background = background_file,
-    gene_sets = sets_file,
-    config = file.path(bundle, "data", "config.json"),
+    query = inputs$query,
+    background = inputs$background,
+    gene_sets = inputs$gene_sets,
+    config = inputs$config,
     r_library = r_library,
     executable = executable,
     study = if (multi_source) "BrainSeq caudate | Reactome, KEGG and GO ORA"
             else "BrainSeq caudate | pooled GO Biological Process ORA",
-    out = file.path(output, "map")
+    out = file.path(inputs$output, "map")
   )
 
   # 6. Verify the study example.

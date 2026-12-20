@@ -28,7 +28,20 @@ python <- normalizePath(".venv-caudate-v043/bin/python")
 cli <- normalizePath(".venv-caudate-v043/bin/gene-reticarta")
 
 source(file.path(bundle, "rebuild_caudate_ora.R"))
-result <- run_caudate_ora(bundle, "caudate-ora-run", rlib, executable = cli, python = python)
+inputs <- prepare_caudate_ora(bundle, "caudate-ora-run", python)
+loadNamespace("GeneReticarta", lib.loc = rlib)
+stopifnot(packageVersion("GeneReticarta") == "0.4.3",
+          identical(system2(cli, "--version", stdout = TRUE), "0.4.3"))
+
+result <- GeneReticarta::gene_reticarta(
+  query = inputs$query,
+  background = inputs$background,
+  gene_sets = inputs$gene_sets,
+  config = inputs$config,
+  r_library = rlib,
+  executable = cli,
+  out = file.path(inputs$output, "map")
+)
 html <- publish_caudate_ora(result, release, rlib, python)
 browseURL(html)
 ```
@@ -40,12 +53,26 @@ Choose a fresh output directory for each run. Select a connected pathway in the 
 Use the same archived v0.4.3 setup above. From the root of the downloaded walkthrough checkout, run:
 
 ```r
-result <- run_caudate_ora(bundle, "caudate-combined-run", rlib,
-                          executable = cli, python = python, multi_source = TRUE)
+inputs <- prepare_caudate_ora(bundle, "caudate-combined-run", python,
+                              multi_source = TRUE)
+loadNamespace("GeneReticarta", lib.loc = rlib)
+stopifnot(packageVersion("GeneReticarta") == "0.4.3",
+          identical(system2(cli, "--version", stdout = TRUE), "0.4.3"))
+
+result <- GeneReticarta::gene_reticarta(
+  query = inputs$query,
+  background = inputs$background,
+  gene_sets = inputs$gene_sets,
+  config = inputs$config,
+  r_library = rlib,
+  executable = cli,
+  study = "BrainSeq caudate | Reactome, KEGG and GO ORA",
+  out = file.path(inputs$output, "map")
+)
 html <- publish_caudate_ora(result, ".", rlib, python, max_pathways = 100)
 browseURL(html)
 ```
 
-The ORA engine and R interface are v0.4.3. The publisher comes from this walkthrough checkout and applies its 100-pathway display option. The workflow retains frozen GO BP and downloads GO CC 2025, GO MF 2025, Reactome Pathways 2024, and KEGG 2021 Human from Enrichr. The four additional GMT files are saved under `prepared-inputs/`. Supply `additional_gmt_dir` to reuse those exact files in a later run.
+The preparation step writes `query.txt`, `background.txt`, and `combined-sets.tsv` from the public inputs. The explicit R command runs ORA using the archived v0.4.3 engine and R interface. The publisher comes from this walkthrough checkout and applies its 100-pathway display option. The workflow retains frozen GO BP and downloads GO CC 2025, GO MF 2025, Reactome Pathways 2024, and KEGG 2021 Human from Enrichr. The four additional GMT files are saved under `prepared-inputs/`. Supply `additional_gmt_dir` to reuse those exact files in a later run.
 
 The analysis applies pooled Benjamini–Hochberg correction across all eligible pathways. The viewer selects a shared pool of up to 100 across all five collections, ordered by adjusted P, then nominal P, then pathway ID. Each view applies its own evidence criteria within this pool. Select a connected pathway to open its elliptical neighborhood. The reference run tested 6,007 terms. The FDR-supported view contained 31 pathways and 39 links. The exploratory view contained 82 pathways and 97 links, including two KEGG pathways. Counts can change if the upstream library files change. Full results are in `map/tables/all_terms.tsv`.
