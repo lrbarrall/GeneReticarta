@@ -45,6 +45,8 @@ Open `index.html` inside an ORA output folder or inside `caudate-published/` or 
 
 ### Open pooled Caudate ORA with elliptical pathway focus
 
+For a standalone build from the public study table, follow the [Caudate ORA RStudio walkthrough](../caudate_ora_v043/README.md).
+
 After the full run, use the archived gallery publisher with the same Python environment and R library:
 
 ```sh
