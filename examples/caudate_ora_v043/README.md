@@ -34,3 +34,18 @@ browseURL(html)
 ```
 
 Choose a fresh output directory for each run. Select a connected pathway in the viewer to open its elliptical neighborhood. The expected FDR-supported view contains 13 pathways and 10 links after correction across 3,228 tests. For the separate signed Caudate GSEA example, see the [v0.4.3 manuscript reproduction](../r_reproduction_v043/README.md).
+
+## Build the combined Reactome, KEGG and GO viewer
+
+Use the same archived v0.4.3 setup above. From the root of the downloaded walkthrough checkout, run:
+
+```r
+result <- run_caudate_ora(bundle, "caudate-combined-run", rlib,
+                          executable = cli, python = python, multi_source = TRUE)
+html <- publish_caudate_ora(result, ".", rlib, python, max_pathways = 100)
+browseURL(html)
+```
+
+The ORA engine and R interface are v0.4.3. The publisher comes from this walkthrough checkout and applies its 100-pathway display option. The workflow retains frozen GO BP and downloads GO CC 2025, GO MF 2025, Reactome Pathways 2024, and KEGG 2021 Human from Enrichr. The four additional GMT files are saved under `prepared-inputs/`. Supply `additional_gmt_dir` to reuse those exact files in a later run.
+
+The analysis applies pooled Benjamini–Hochberg correction across all eligible pathways. The viewer selects a shared pool of up to 100 across all five collections, ordered by adjusted P, then nominal P, then pathway ID. Each view applies its own evidence criteria within this pool. Select a connected pathway to open its elliptical neighborhood. The reference run tested 6,007 terms. The FDR-supported view contained 31 pathways and 39 links. The exploratory view contained 82 pathways and 97 links, including two KEGG pathways. Counts can change if the upstream library files change. Full results are in `map/tables/all_terms.tsv`.

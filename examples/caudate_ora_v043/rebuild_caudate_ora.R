@@ -5,7 +5,8 @@
 run_caudate_ora <- function(bundle, output, r_library,
                             executable = Sys.which("gene-reticarta"),
                             python = Sys.which("python"),
-                            source_file = NULL, enrichr_gmt = NULL) {
+                            source_file = NULL, enrichr_gmt = NULL,
+                            multi_source = FALSE, additional_gmt_dir = NULL) {
   bundle <- normalizePath(bundle, mustWork = TRUE)
   r_library <- normalizePath(r_library, mustWork = TRUE)
   stopifnot(nzchar(executable), nzchar(python))
@@ -64,6 +65,46 @@ run_caudate_ora <- function(bundle, output, r_library,
   )))
   stopifnot(status == 0L)
 
+  if (multi_source) {
+    libraries <- c("GO CC" = "GO_Cellular_Component_2025",
+                   "GO MF" = "GO_Molecular_Function_2025",
+                   Reactome = "Reactome_Pathways_2024", KEGG = "KEGG_2021_Human")
+    extra_sets <- lapply(names(libraries), function(source) {
+      library <- libraries[[source]]
+      filename <- paste0(library, ".gmt")
+      if (is.null(additional_gmt_dir)) {
+        path <- file.path(inputs, filename)
+        download.file(paste0("https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=",
+                             library), path, mode = "wb")
+      } else {
+        path <- file.path(additional_gmt_dir, filename)
+      }
+      records <- readLines(path, encoding = "UTF-8", warn = FALSE)
+      fields <- strsplit(records[nzchar(records)], "\t", fixed = TRUE)
+      stopifnot(length(fields) > 0L, all(lengths(fields) > 2L))
+      labels <- vapply(fields, function(row) row[[1]], "")
+      members <- vapply(fields, function(row) {
+        symbols <- trimws(sub(",.*$", "", row[-c(1, 2)]))
+        paste(sort(intersect(symbols, background), method = "radix"), collapse = ";")
+      }, "")
+      ids <- sub("^.*\\(([^()]*)\\)$", "\\1", labels)
+      has_go_id <- grepl("^GO:[0-9]+$", ids)
+      is_reactome_id <- grepl("^R-HSA-[0-9]+$", ids)
+      urls <- ifelse(has_go_id, paste0("https://amigo.geneontology.org/amigo/term/", ids),
+                     ifelse(is_reactome_id, paste0("https://reactome.org/content/detail/", ids), ""))
+      data.frame(uid = paste(library, labels, sep = "::"), source = source,
+                 term_id = ids, term = sub(" \\(GO:[0-9]+\\)$", "", labels),
+                 source_url = urls, genes = members)[nzchar(members), ]
+    })
+    go_bp <- read.delim(sets_file, quote = "", check.names = FALSE)
+    combined <- do.call(rbind, c(list(go_bp), extra_sets))
+    stopifnot(!anyDuplicated(combined$uid),
+              setequal(unique(combined$source), c("GO BP", names(libraries))))
+    sets_file <- file.path(inputs, "combined-sets.tsv")
+    write.table(combined, sets_file, sep = "\t", row.names = FALSE, quote = FALSE)
+    print(table(combined$source))
+  }
+
   # 5. Run GeneReticarta using the three prepared inputs.
   # GeneReticarta tests enrichment, corrects across all size-eligible pathways,
   # and builds a pathway-overlap map from the shared query genes.
@@ -74,26 +115,34 @@ run_caudate_ora <- function(bundle, output, r_library,
     config = file.path(bundle, "data", "config.json"),
     r_library = r_library,
     executable = executable,
-    study = "BrainSeq caudate | pooled GO Biological Process ORA",
+    study = if (multi_source) "BrainSeq caudate | Reactome, KEGG and GO ORA"
+            else "BrainSeq caudate | pooled GO Biological Process ORA",
     out = file.path(output, "map")
   )
 
   # 6. Verify the study example.
   terms <- read.delim(file.path(result$directory, "tables", "all_terms.tsv"))
-  stopifnot(nrow(terms) == 3228L, sum(terms$q_global < 0.05) == 13L)
-  message("Verified 3,228 tests and 13 pathways with pooled BH FDR < 0.05.")
+  corrected <- sum(terms$q_global < 0.05)
+  if (!multi_source) stopifnot(nrow(terms) == 3228L, corrected == 13L)
+  message(nrow(terms), " tests and ", corrected, " pathways with pooled BH FDR < 0.05.")
   message("Open: ", result$html)
   invisible(result)
 }
 
-# Apply the gallery layout from the same archived release, then open the map.
+# Apply the gallery layout. A capped build uses this walkthrough checkout.
 publish_caudate_ora <- function(result, release_dir, r_library,
-                                python = Sys.which("python")) {
+                                python = Sys.which("python"), max_pathways = NULL) {
+  release_dir <- normalizePath(release_dir, mustWork = TRUE)
   publisher <- file.path(normalizePath(release_dir), "scripts", "publish_demo.py")
   gallery <- file.path(dirname(result$directory), "elliptical-viewer")
   stopifnot(file.exists(publisher), nzchar(python))
-  status <- system2(python, shQuote(c(publisher, result$directory, gallery)),
-                    env = paste0("R_LIBS_USER=", shQuote(normalizePath(r_library))))
+  args <- c(publisher, result$directory, gallery)
+  env <- paste0("R_LIBS_USER=", shQuote(normalizePath(r_library)))
+  if (!is.null(max_pathways)) {
+    args <- c(args, "--max-pathways", as.character(max_pathways))
+    env <- c(env, paste0("PYTHONPATH=", shQuote(file.path(release_dir, "software", "engine"))))
+  }
+  status <- system2(python, shQuote(args), env = env)
   stopifnot(status == 0L)
   html <- file.path(gallery, "index.html")
   stopifnot(file.exists(html))
