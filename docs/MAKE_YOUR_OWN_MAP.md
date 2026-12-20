@@ -6,17 +6,16 @@ Choose the workflow for the data you have. [Build an ORA map](#1-obtain-the-buil
 
 **GeneReticarta** provides the `gene_reticarta` Python package and the `gene-reticarta` command. An [installable wheel](../software/gene_reticarta-0.4.3-py3-none-any.whl), [engine source](../software/engine/) and [R interface](../software/GeneReticarta/) are available without an account.
 
-Use Python 3.12, the version exercised on both hosted runners, and install R, with `Rscript` on your PATH. The release verification uses R 4.6.1. Download/extract this public repository, open a terminal in its root folder, and run:
+Use Python 3.12 and R 4.6.1 to match the verified release. Download or clone this repository and open a terminal in its root. For RStudio, use the Terminal pane and set the R session’s working directory to that same root. [Windows and WSL setup](WINDOWS.md)
 
 ```sh
-python -m venv .venv
-# macOS/Linux:
-source .venv/bin/activate
-python -m pip install software/gene_reticarta-0.4.3-py3-none-any.whl
+python3.12 -m venv .venv
+.venv/bin/python -m pip install --no-deps software/gene_reticarta-0.4.3-py3-none-any.whl
 Rscript --vanilla scripts/install_r_dependencies.R .Rlib
+R CMD INSTALL -l .Rlib software/GeneReticarta
 ```
 
-The installer restores the exact CRAN versions in the [release lock file](../scripts/r-dependencies.lock.tsv), preferring matching binaries on macOS. Hosted installs passed on macOS 26 arm64 and Ubuntu 24.04 x86-64. The artificial example also retains the separate archived study dependency specification and installer. The historical pins may require source compilation. [Validation checks](../evaluation/README.md) · [Historical CI environments](../evaluation/v0.1.1-ci-environments.json)
+This installs the archived Python wheel and the matching R interface. The R installer restores the package versions in the [release lock](../scripts/r-dependencies.lock.tsv). It may compile packages on the first run. Terminal-only users can skip the last command. [Release downloads](https://github.com/lrbarrall/GeneReticarta/releases/tag/v0.4.3) · [Run the bundled first map](#r-or-rstudio)
 
 ## 2. Prepare four input files
 
@@ -39,20 +38,45 @@ Give every pathway a unique `uid`; separate its member genes with semicolons. `s
 
 ## 3. Build and inspect the example
 
-With the virtual environment active, run from the repository root:
+Start with the bundled synthetic inputs. Run either of the following from the repository root. Choose a new output directory for each run.
+
+### R or RStudio
+
+Paste this block into the R console after the setup above:
+
+```r
+rlib <- normalizePath(".Rlib", mustWork = TRUE)
+cli <- normalizePath(".venv/bin/gene-reticarta", mustWork = TRUE)
+loadNamespace("GeneReticarta", lib.loc = rlib)
+stopifnot(packageVersion("GeneReticarta") == "0.4.3",
+          identical(system2(cli, "--version", stdout = TRUE), "0.4.3"))
+
+result <- GeneReticarta::gene_reticarta(
+  query = "examples/make_your_own_map/query.txt",
+  background = "examples/make_your_own_map/background.txt",
+  gene_sets = "examples/make_your_own_map/sets.tsv",
+  config = "examples/make_your_own_map/config.json",
+  r_library = rlib,
+  executable = cli,
+  out = "example-output"
+)
+print(result$html)
+```
+
+Open `example-output/index.html` in your browser. Expect **12 pathway tests, 9 FDR-supported pathways, and 9 links**. For a biological dataset, see the [Caudate ORA walkthrough in RStudio](../examples/caudate_ora_v043/README.md).
+
+### Terminal
 
 ```sh
-gene-reticarta build \
+.venv/bin/gene-reticarta build \
   --query examples/make_your_own_map/query.txt \
   --background examples/make_your_own_map/background.txt \
   --sets examples/make_your_own_map/sets.tsv \
   --config examples/make_your_own_map/config.json \
-  --r-library .Rlib \
-  --study "My enrichment map" \
-  --out my_map
+  --r-library .Rlib --out example-output
 ```
 
-The backslashes continue a command in macOS and Linux shells. On Windows, use the [WSL build instructions](WINDOWS.md). `my_map` must not already exist. Double-click `my_map/index.html` to view the map offline.
+Open the same `example-output/index.html` in a browser. The next section adds the gallery’s elliptical layout.
 
 The supplied settings test pathways with 10–500 background genes, use pathway BH FDR < 0.05, and select exploratory terms at nominal P < 0.01 with at least three query hits. Edges require at least two shared query genes and hit-set Jaccard ≥ 0.15. Minimum module size is three; within-source redundancy Jaccard is 0.5; source caps are disabled. Repeated clustering uses 500 runs, seed 149 and consensus cutoff 0.8. These are study choices, not universal biological thresholds. ORA uses a one-sided hypergeometric test and pooled BH over all size-eligible pathways, including zero-hit terms.
 
@@ -67,12 +91,12 @@ Keep `inputs/`, `tables/`, `provenance.json`, `analysis.log`, `community.log` an
 Run this step from the GitHub checkout with the same GeneReticarta version and R library used for the ORA build. It uses the viewer code from the [PC1468 proteomics example](../examples/proteomics_ora/README.md). The example publisher requires Jaccard links and a new output directory.
 
 ```sh
-R_LIBS_USER="$PWD/.Rlib" python scripts/publish_demo.py my_map my_map_example
+R_LIBS_USER="$PWD/.Rlib" .venv/bin/python scripts/publish_demo.py example-output elliptical-example
 ```
 
-If you used a different R library, point `R_LIBS_USER` to that library. Open `my_map_example/index.html` and select a pathway with connections. With pathway spreading enabled, the selected pathway sits in the center, its direct neighbors sit on a responsive ellipse, and unrelated pathways are hidden. Use **Fit** to fit the selection to the panel. The export controls can save the current layout as a PDF.
+If you used a different R library, point `R_LIBS_USER` to that library. Open `elliptical-example/index.html` and select a pathway with connections. With pathway spreading enabled, the selected pathway sits in the center, its direct neighbors sit on a responsive ellipse, and unrelated pathways are hidden. Use **Fit** to fit the selection to the panel. The export controls can save the current layout as a PDF.
 
-The publisher reruns clustering on each displayed graph and writes the results to `my_map_example/analyses/`. Keep `my_map/` for the complete enrichment tables and inputs. The signed GSEA workflow below includes elliptical pathway focus in its builder.
+The publisher reruns clustering on each displayed graph and writes the results to `elliptical-example/analyses/`. Keep `example-output/` for the complete enrichment tables and inputs. The signed GSEA workflow below includes elliptical pathway focus in its builder.
 
 ## Worked example: mouse Reactome, KEGG and GO ORA
 
@@ -87,7 +111,7 @@ Follow the [GSE14308 walkthrough](../examples/gse14308_ora/README.md) to downloa
 Download or clone this repository and open a terminal at its root. Use Python 3.12 and install the public wheel. The converter for this RDS example needs R with `Rscript` on your PATH. Base R is sufficient for conversion. The signed map builder uses Python and the supplied atlas viewer files.
 
 ```sh
-python -m venv .venv
+python3.12 -m venv .venv
 # macOS/Linux
 source .venv/bin/activate
 python -m pip install software/gene_reticarta-0.4.3-py3-none-any.whl
@@ -168,7 +192,7 @@ Share the generated HTML, or host `index.html` with GitHub Pages for a public in
 
 ## Reproduce the manuscript examples from R
 
-Use the [v0.4.3 R reproduction](../examples/r_reproduction_v043/README.md) with the frozen release and manuscript supplement.
+Use the [v0.4.3 R reproduction](../examples/r_reproduction_v043/README.md) for the archived manuscript results. Use the [Caudate ORA walkthrough](../examples/caudate_ora_v043/README.md) for the five-collection build from public inputs.
 
 ## Cite the tool
 

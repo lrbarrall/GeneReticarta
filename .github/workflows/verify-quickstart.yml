@@ -1,0 +1,79 @@
+name: Quick start and documentation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'docs/**'
+      - 'examples/**'
+      - 'software/GeneReticarta/**'
+      - 'software/*0.4.3-py3-none-any.whl'
+      - 'scripts/*r-dependencies*'
+      - 'scripts/install_r_dependencies.R'
+      - 'tests/check_docs_links.py'
+      - '.github/workflows/verify-quickstart.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - 'docs/**'
+      - 'examples/**'
+      - 'software/GeneReticarta/**'
+      - 'software/*0.4.3-py3-none-any.whl'
+      - 'scripts/*r-dependencies*'
+      - 'scripts/install_r_dependencies.R'
+      - 'tests/check_docs_links.py'
+      - '.github/workflows/verify-quickstart.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quickstart:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      R_VERSION: '4.6.1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check documentation links
+        run: python tests/check_docs_links.py
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: ${{ env.R_VERSION }}
+          use-public-rspm: false
+      - name: Install system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libglpk-dev libxml2-dev gfortran
+      - name: Restore cached CRAN packages
+        uses: actions/cache@v4
+        with:
+          path: .Rlib
+          key: quickstart-r-${{ runner.os }}-${{ runner.arch }}-${{ env.R_VERSION }}-${{ hashFiles('scripts/r-dependencies.lock.tsv') }}
+      - name: Run the documented setup
+        run: |
+          python3.12 -m venv .venv
+          .venv/bin/python -m pip install --no-deps software/gene_reticarta-0.4.3-py3-none-any.whl
+          Rscript --vanilla scripts/install_r_dependencies.R .Rlib
+      - name: Build with the documented R command
+        run: |
+          R CMD INSTALL -l .Rlib software/GeneReticarta
+          awk '/^### R or RStudio$/{section=1;next} section && /^```r$/{code=1;next} code && /^```$/{exit} code{print}' docs/MAKE_YOUR_OWN_MAP.md > "$RUNNER_TEMP/quickstart.R"
+          test -s "$RUNNER_TEMP/quickstart.R"
+          Rscript --vanilla "$RUNNER_TEMP/quickstart.R"
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          output = Path("example-output")
+          graph = json.loads((output / "map_data.json").read_text())
+          corrected = graph["views"]["fdr"]
+          summary = json.loads((output / "tables/summary.json").read_text())
+          assert summary["tested_terms"] == 12
+          assert len(corrected["nodes"]) == len(corrected["edges"]) == 9
+          assert (output / "index.html").stat().st_size > 0
+          PY

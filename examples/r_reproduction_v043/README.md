@@ -19,7 +19,14 @@ Open `caudate-reproduction/caudate-viewer/index.html` and select a connected pat
 
 ## Rebuild all manuscript examples
 
-Use R 4.6.1 and Python 3.12 on macOS or Ubuntu. Windows users can run the commands under Ubuntu in WSL. Extract **Additional file 4.zip** and **Additional file 3.zip** into separate folders. In the commands below, `release` is the extracted `genereticarta-0.4.3` directory, and `supplement` is the directory containing `brainseq-ora/` and `data/`. Run from this workflow's directory. The Zenodo software archive is the release supplied as Additional file 4. Additional file 3 is the companion manuscript supplement, which supplies the BrainSeq ORA inputs and frozen ReHeaT table.
+Use R 4.6.1 and Python 3.12 on macOS or Ubuntu. On Windows, use [Ubuntu under WSL](../../docs/WINDOWS.md). Download and extract these two ZIPs into separate directories:
+
+| Download | Set the variable to… | SHA-256 |
+| --- | --- | --- |
+| [Manuscript inputs from Additional file 3](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-manuscript-inputs.zip) | `supplement` is the directory containing `brainseq-ora/` and `data/`. | [Checksum file](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-manuscript-inputs.zip.sha256) |
+| [Archived v0.4.3 software, Additional file 4](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) | `release` is the extracted `genereticarta-0.4.3/` directory containing `scripts/` and `software/`. | [Checksum file](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip.sha256) |
+
+The smaller GitHub inputs ZIP contains the same BrainSeq ORA inputs and frozen ReHeaT table used by the full manuscript workflow. You can also use the extracted published Additional file 3 directly. Run the following commands from this workflow’s directory.
 
 ```sh
 release="/absolute/path/to/genereticarta-0.4.3"

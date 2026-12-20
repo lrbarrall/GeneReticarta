@@ -6,6 +6,8 @@ Open the [corrected caudate example](https://lrbarrall.github.io/GeneReticarta/c
 
 **FDR-supported results** shows pathways passing the adjusted significance threshold. **Exploratory context** shows terms selected using nominal evidence and the build's display rules. For example, the standard ORA corrected view includes isolated significant terms, while the public Caudate and ReHeaT GSEA networks display connected modules and apply a 100-pathway cap. The integrated PC1468 ORA exploratory view displays 133 pathways. Empty corrected views can occur when no terms pass FDR.
 
+A display cap applies after enrichment testing and correction. In the combined [Caudate ORA RStudio example](../examples/caudate_ora_v043/README.md#build-the-combined-reactome-kegg-and-go-viewer), all 6,007 eligible pathways were tested. The two views show 86 unique pathways from a shared pool capped at 100, including 31 FDR-supported pathways and 82 exploratory pathways. Choose **Exploratory context** to find the two KEGG pathways. A pathway can appear in both views.
+
 In signed GSEA viewers, **Other significant pathways** lists corrected terms outside the displayed modules, including isolated terms and small groups. The table can omit terms excluded by the network cap when they belong to larger modules in the full analysis.
 
 Use the third view's search box to find a pathway or gene. Expand a Genes cell to see the complete list. Download table (TSV) exports all its rows with nominal P, adjusted P/q, hits, genes, native NES when available, and the exclusion reason. No exploratory-only terms appear in this view.

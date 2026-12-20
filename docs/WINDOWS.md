@@ -16,19 +16,23 @@ The GeneReticarta builder runs on Ubuntu and macOS. Windows users can use the Ub
    Rscript --version
    ```
 
-3. From your Ubuntu home directory, check out the release and build the examples with the release dependency pins.
+3. In Ubuntu, clone the repository and follow the [v0.4.3 setup](MAKE_YOUR_OWN_MAP.md#1-obtain-the-build-software) and [first terminal map](MAKE_YOUR_OWN_MAP.md#terminal).
 
    ```bash
    git clone https://github.com/lrbarrall/GeneReticarta.git
    cd GeneReticarta
-   git checkout v0.4.3
-   python3.12 -m venv .venv
-   source .venv/bin/activate
-   python -m pip install software/gene_reticarta-0.4.3-py3-none-any.whl scipy==1.13.1
-   Rscript --vanilla scripts/install_r_dependencies.R .Rlib
-   bash scripts/check_examples.sh example-output .Rlib
    ```
 
-4. Run `explorer.exe .` from the repository directory in Ubuntu. In File Explorer, copy `example-output/caudate/index.html` or `example-output/reheat/index.html` to a Windows folder and open it in the browser. Rename the files when copying both into the same folder.
+4. Run `explorer.exe .` from the repository root in Ubuntu. In File Explorer, open `example-output/index.html` in your Windows browser.
+
+### Run the release verification suite
+
+After setup, run the full suite if you need the regression checks and additional examples. Use a fresh output directory.
+
+```bash
+source .venv/bin/activate
+python -m pip install scipy==1.13.1
+bash scripts/check_examples.sh release-checks .Rlib
+```
 
 Use the [map-building vignette](MAKE_YOUR_OWN_MAP.md) for your own input. The [current viewer workflow](https://github.com/lrbarrall/GeneReticarta/actions/workflows/verify-current-viewers.yml) checks the published maps in Chrome, Edge and Playwright Firefox on Windows Server 2025. The [historical v0.4.1 workflow](https://github.com/lrbarrall/interactive-gene-set-enrichment-maps/actions/workflows/verify-windows-viewers.yml) records the earlier checks. The WSL steps follow the Ubuntu procedure and have no separate WSL verification result.

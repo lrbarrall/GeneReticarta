@@ -6,84 +6,29 @@ GeneReticarta builds interactive gene set enrichment maps. Build and share a pat
 
 ## Start here
 
-- **Explore online.** Open the [example gallery](https://lrbarrall.github.io/GeneReticarta/) and follow the [viewer guide](docs/VIEWER_GUIDE.md). Viewing a map needs only a browser.
-- **Explore offline.** Extract the [v0.4.3 offline examples ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) and open `index.html` in one of the example folders under `genereticarta-0.4.3/docs/`.
-- **Build a map.** Use [ORA for selected genes and a background](docs/MAKE_YOUR_OWN_MAP.md#1-obtain-the-build-software), or [signed GSEA for a precomputed results table](docs/MAKE_YOUR_OWN_MAP.md#worked-example-published-heart-failure-gsea).
-
-- **Reproduce from R.** Rebuild the elliptical Caudate GSEA viewer in RStudio or run the full manuscript workflow using the [GeneReticarta v0.4.3 instructions](examples/r_reproduction_v043/README.md).
-
-| Example | What it demonstrates |
+| I want to… | Start with |
 | --- | --- |
-| [BrainSeq caudate corrected GSEA](https://lrbarrall.github.io/GeneReticarta/caudate/) | GO and Reactome subset of the original 6,015-test family. The corrected network has 31 pathways and 80 links, with 14 separate rows. The exploratory network has 78 pathways and 200 links. |
-| [ReHeaT exploratory GSEA](https://lrbarrall.github.io/GeneReticarta/reheat/) | GO subset of the original 5,998-test family. The exploratory network shows 96 pathways and 201 links. |
-| [Mouse cardiac proteomics ORA](https://lrbarrall.github.io/GeneReticarta/proteomics/#context) | One map combines Reactome, WikiPathways, GO BP and CC, and STRING clusters, with a separate association tab in the viewer. [FDR-supported view](https://lrbarrall.github.io/GeneReticarta/proteomics/) · [Rebuild instructions](examples/proteomics_ora/README.md) |
-| [Mouse Th1 top-100 ORA walkthrough](examples/gse14308_ora/README.md) | Rebuild a combined Reactome, KEGG, and GO map with elliptical pathway focus. |
-| [Recipient benchmark](evaluation/recipient_benchmark/README.md) | Matched comparison with Cytoscape, frozen protocol and scale checks. |
-| [Validation checks and threshold analysis](evaluation/README.md) · [Related tools](evaluation/related_tools.md) | Clean-install versions, unequal-P ORA cross-check and Jaccard sensitivity on frozen inputs. |
+| Open an interactive map | [Example gallery](https://lrbarrall.github.io/GeneReticarta/) · [Viewer controls](docs/VIEWER_GUIDE.md) |
+| Build a map from my data | [First ORA map in R or the terminal](docs/MAKE_YOUR_OWN_MAP.md#3-build-and-inspect-the-example) · [Import a signed GSEA results table](docs/MAKE_YOUR_OWN_MAP.md#worked-example-published-heart-failure-gsea) |
+| Reproduce an example | [Caudate ORA in RStudio with Reactome, KEGG and GO](examples/caudate_ora_v043/README.md#build-the-combined-reactome-kegg-and-go-viewer) · [Archived Caudate GSEA and full manuscript workflow](examples/r_reproduction_v043/README.md) |
 
+### Examples
 
-## Quick start for ORA
+| Example | Open or rebuild |
+| --- | --- |
+| Human BrainSeq caudate ORA | [RStudio walkthrough](examples/caudate_ora_v043/README.md#build-the-combined-reactome-kegg-and-go-viewer) |
+| Human BrainSeq caudate signed GSEA | [Open map](https://lrbarrall.github.io/GeneReticarta/caudate/) · [Rebuild the archived viewer](examples/r_reproduction_v043/README.md#rebuild-just-the-elliptical-caudate-map) |
+| Human ReHeaT heart failure signed GSEA | [Open exploratory map](https://lrbarrall.github.io/GeneReticarta/reheat/#context) · [Rebuild](docs/MAKE_YOUR_OWN_MAP.md#worked-example-published-heart-failure-gsea) |
+| Mouse cardiac proteomics ORA | [Open map with STRING associations](https://lrbarrall.github.io/GeneReticarta/proteomics/#context) · [Rebuild](examples/proteomics_ora/README.md) |
+| Mouse Th1 ORA | [Rebuild the capped Reactome, KEGG and GO viewer](examples/gse14308_ora/README.md) |
 
+View the examples without installing software. For offline viewing, extract the [v0.4.3 reproducibility ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) and open an example under `genereticarta-0.4.3/docs/`.
 
-Clone or download this repository and open a terminal in its root directory. Use Python 3.12 and R 4.6.1 to match the release verification. From the repository root, run the following with a new output directory. The installer restores the exact R package versions in the release lock file. macOS arm64 and Ubuntu x86-64 are supported build platforms. For Windows, see [WSL build instructions and offline viewing](docs/WINDOWS.md).
+## Build your first map
 
-```sh
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install ./software/engine
-gene-reticarta --version
-Rscript --vanilla scripts/install_r_dependencies.R .Rlib
-gene-reticarta build --query examples/make_your_own_map/query.txt \
-  --background examples/make_your_own_map/background.txt \
-  --sets examples/make_your_own_map/sets.tsv --config examples/make_your_own_map/config.json \
-  --r-library .Rlib --out example-output
-```
+Follow the [v0.4.3 setup](docs/MAKE_YOUR_OWN_MAP.md#1-obtain-the-build-software), then run the [explicit GeneReticarta R command](docs/MAKE_YOUR_OWN_MAP.md#r-or-rstudio) on the bundled inputs. The first run writes `example-output/index.html` and tests 12 pathways, with 9 FDR-supported pathways and 9 links. [Terminal version](docs/MAKE_YOUR_OWN_MAP.md#terminal) · [Windows and WSL](docs/WINDOWS.md)
 
-SciPy is used only for the independent regression cross-check. The ORA builder uses R and its analysis packages. The signed GSEA builder uses Python once the input TSV is ready. The ReHeaT RDS converter needs base R. Each build writes an `index.html` you can open directly or upload to a static host. For the elliptical pathway focus used in the published ORA example, follow the [example viewer step](docs/MAKE_YOUR_OWN_MAP.md#4-build-the-public-example-viewer-for-ora). [Input formats and commands](docs/MAKE_YOUR_OWN_MAP.md) · [Viewer guide](docs/VIEWER_GUIDE.md)
-
-
-## Python and R
-
-
-The Python distribution and import are named `gene_reticarta`.
-
-```python
-import json
-from pathlib import Path
-
-from gene_reticarta import gene_reticarta
-
-config = json.loads(Path("examples/make_your_own_map/config.json").read_text())
-config.pop("apply_source_caps")  # The API uses source_caps=None to disable source budgets.
-
-result = gene_reticarta(
-    query="examples/make_your_own_map/query.txt",
-    background="examples/make_your_own_map/background.txt",
-    gene_sets="examples/make_your_own_map/sets.tsv",
-    config=config,
-    r_library=".Rlib",
-    out="python-map",
-)
-print(result.html)
-```
-
-Install the R package with `R CMD INSTALL software/GeneReticarta` after installing
-the Python package and restoring the R dependencies with the command above.
-
-```r
-GeneReticarta::gene_reticarta(
-  query = "examples/make_your_own_map/query.txt",
-  background = "examples/make_your_own_map/background.txt",
-  gene_sets = "examples/make_your_own_map/sets.tsv",
-  config = "examples/make_your_own_map/config.json",
-  r_library = ".Rlib",
-  out = "r-map"
-)
-```
-
-Existing Python imports from `build_interactive_enrichment_map` and the
-`build-interactive-enrichment-map` command are supported by the new distribution.
-
+For development, [install the engine from a source checkout](software/engine/README.md). The [validation guide](evaluation/README.md) covers benchmark methods, browser checks and historical releases.
 
 ## Software and attribution
 
