@@ -1,0 +1,5 @@
+stable_core	term_count	representative_uid	label	min_pairwise_coassignment
+1	4	GO_Biological_Process_2025::Nervous System Development (GO:0007399)	GO BP: Nervous System Development	1
+2	7	GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP: Potassium Ion Transmembrane Transport	1
+3	6	GO_Cellular_Component_2025::Axon (GO:0030424)	GO CC: Axon	1
+4	3	GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	GO CC: Cortical Cytoskeleton	1

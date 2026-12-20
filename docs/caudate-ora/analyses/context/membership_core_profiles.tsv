@@ -1,0 +1,821 @@
+uid	core	label	terms	compared_terms	mean	minimum	maximum	neighbor_terms	shared_genes
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	1	GO BP: Nervous System Development	5	4	1.0	1.0	1.0	4	ADAM22;ADAM23;ADORA2A;ALDH3A2;CNTN4;DBNL;DCLK1;DNER;DNM3;DRD2;FARP1;FN1;FZR1;GSN;JARID2;KLK6;MAPT;MARCKSL1;MOG;MSI2;NCAN;NCKAP1;NLGN3;NPAS1;NPTX1;NRCAM;NRG1;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PLXNB1;PLXNC1;POU3F3;POU6F2;PRKN;PTEN;SCIN;SDK2;SH3GL1;SH3GL3;SHANK3;SHC3;SHH;SLITRK6;SOX10;SOX11;SPTBN1;UGT8;ZEB2;ZIC3
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	ATP1A3;HCN1;HCN3;HPN;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNE3;KCNE5;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;KCNT2;SLC12A1;SLC12A2;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.434	0.434	0.434	6	CACNB2;GNG5;GRIN2A;GRIN2C;HCN1;HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;SLC6A1;SNAP25
+Reactome_Pathways_2024::Neuronal System	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.566	0.566	0.566	2	ACTN2;ADCY5;ADCY9;AP2A1;CACNG3;CACNG8;CAMK4;DLG1;DLG2;EPB41L1;GABRA4;GABRG2;GIT1;GLRA1;GLRA2;GNAI1;GNAI2;GNAL;GNG5;GRIA1;GRIA3;GRIK2;GRIN2A;GRIN2C;KCNJ12;KCNJ6;KRAS;LRRC7;MAPK3;MAPT;NCALD;NEFL;NRG1;NSF;PRKAA2;PRKAG2;PRKCG;RAC1;RASGRF1;RPS6KA1;TUBA1A;TUBB4A
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNE3;KCNE5;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS3;KCNT2
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	3	GO CC: Axon	11	10	1.0	1.0	1.0	3	BSN;C4A;CDK5R1;CNTN2;CNTN4;CNTN5;COBL;COMT;CTNNA2;DIP2B;DRD2;DYRK1A;EPHB2;HCN1;HCN3;KIF1A;KIF1B;KIF1C;LLGL1;LZTS1;MAP1B;MAP6;MAPK8;MAPT;MTMR2;NEFH;NEXN;NRCAM;PRKAA2;PTPRU;RTN4RL2;SACS;SEMA3A;SEMA6A;SEPTIN4;SHTN1;SLC8A2;SSNA1;UHMK1
+GO_Cellular_Component_2025::Axon (GO:0030424)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	1	DBNL;DRD2;FARP1;NRCAM;PARD6B;PLXNB1;PTEN;SHANK3;SLITRK6
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	3	GO CC: Axon	11	10	1.0	1.0	1.0	4	APBB1;ATP9A;BCL11B;BMP7;BRSK1;BTBD3;CNTN4;CTNNA2;DBNL;DOCK10;DRD2;EPHB2;FARP1;FGFR2;GAS7;ISL1;LLGL1;MAP1B;MAP4K4;MAP6;MAPK8IP2;MYO16;NCKAP1;NEFH;NRCAM;PARD3;PARD6B;PLXNB1;PTEN;SHANK1;SHANK3;SHTN1;SLITRK4;SLITRK6;SSNA1;TRIM46;TUNAR;UBB;ZNF365
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	2	BTBD3;CTNNA2;DOCK10;EPHB2;FARP1;LLGL1;MAP6;MAPK8IP2;PTEN;SHANK1;SHANK3;ZNF365
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	3	GO CC: Axon	11	10	1.0	1.0	1.0	5	APBB1;BCL11B;BRSK1;CDK5R1;CNTN4;CTNNA2;DRD2;EPHB2;FGFR2;GPM6B;ISL1;LLGL1;MAP1B;MAPT;MARK2;NEFH;NRCAM;OLIG1;OLIG2;PARD3;PARD6B;PLP1;RTN4RL2;SEMA5A;SHTN1;SLITRK4;SLITRK6;SSNA1;TRIM46
+GO_Biological_Process_2025::Axon Development (GO:0061564)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	3	GO CC: Axon	11	10	1.0	1.0	1.0	8	APBB1;BCL11B;BRSK1;CDK5R1;CNTN2;CNTN4;CNTN5;CTNNA2;DCLK1;DRD2;EPHB2;FGFR2;ISL1;LGR6;LLGL1;LZTS1;MAP1B;NEFH;NEXN;NLGN3;NRCAM;PARD3;PARD6B;PTEN;PTPRU;SEMA3A;SEMA3B;SEMA3G;SEMA4C;SEMA4D;SEMA4G;SEMA5A;SEMA5B;SEMA6A;SHH;SHTN1;SLIT2;SLIT3;SLITRK4;SLITRK6;SSNA1;TRIM46
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	3	GO CC: Axon	11	10	1.0	1.0	1.0	2	ATP9A;BMP7;CDK5R1;CNTN4;DBNL;DOCK10;EPHB2;GAS7;GPM6B;LLGL1;MAP1B;MAP4K4;MAPT;MARK2;MYO16;NCKAP1;NEFH;OLIG1;OLIG2;PLP1;PLXNB1;PTEN;SHANK1;SHANK3;SHTN1;TUNAR;UBB;ZNF365
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	4	GO BP: Vesicle Transport Along Microtubule	4	3	1.0	1.0	1.0	2	CDR2L;DYNC1I1;FBXW11;KIF1A;KIF1B;NDE1;PAFAH1B1;RAB1A
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	1	GO BP: Nervous System Development	5	5	0.434	0.434	0.434	1	DRD2;GABRA4;GABRG2;GRID2;NLGN3;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PTEN
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.566	0.566	0.566	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	6	LLGL1;MPP2;MPP3;NETO1;SHANK1;SHANK3;SHISA6;SHISA7
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	3	GO CC: Axon	11	10	1.0	1.0	1.0	1	BSN;C4A;CDK5R1;COBL;COMT;DIP2B;DRD2;DYRK1A;EPHB2;HCN1;HCN3;KIF1A;KIF1B;KIF1C;LLGL1;MAP1B;MAP6;MAPK8;MAPT;MTMR2;PRKAA2;SACS;SEPTIN4;SLC8A2;UHMK1
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN1;HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3
+Reactome_Pathways_2024::Potassium Channels	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	1	GO BP: Nervous System Development	5	4	1.0	1.0	1.0	3	DBNL;DNER;DNM3;DRD2;FARP1;FZR1;MAPT;NLGN3;NRCAM;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PLXNB1;PLXNC1;PTEN;SDK2;SHANK3;SLITRK6
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	2	1.0	1.0	1.0	2	DSG2;HPN;LDLRAD4;MARK1;NOG;PTEN;SFRP1;SMAD7;SPRED1;SPRED3;SPRY1;SPRY2
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	2	1.0	1.0	1.0	1	DSG2;SPRED1;SPRED3;SPRY1;SPRY2
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN1;HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNE3;KCNE5;KCNF1;KCNH1;KCNH2;KCNH5;KCNJ6;KCNMA1;KCNN1;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	1	HCN1;HCN3;KCND3;KCNE3;KCNE5;KCNH2
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	7	GO MF: Ion Channel Regulator Activity	4	3	1.0	1.0	1.0	3	DLG1;FXYD1;KCNE3;KCNE5;NEDD4L;PKP2;SCN1B;SCN3B;SCN4B;SNTA1
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	1	HCN1;HCN3;KCND3;KCNE3;KCNE5;KCNH2
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	7	GO MF: Ion Channel Regulator Activity	4	3	1.0	1.0	1.0	2	KCNE3;KCNE5;KCNH2;PKP2;SCN1B;SCN3B;SCN4B
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::GTPase Regulator Activity (GO:0030695)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	3	GO CC: Axon	11	10	1.0	1.0	1.0	4	SEMA3A;SEMA3B;SEMA3G;SEMA4C;SEMA4D;SEMA4G;SEMA5A;SEMA5B;SEMA6A;SHH
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neural Crest Cell Migration (GO:0001755)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	8	GO BP: Regulation of Regulated Secretory Pathway	3	2	1.0	1.0	1.0	2	PREPL;RIMS2;RIMS3;RIMS4;SYT10;SYT13;SYT2;SYT3;SYT4;SYT6;SYT9
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	3	GO CC: Axon	11	10	1.0	1.0	1.0	3	APBB1;BCL11B;BRSK1;BTBD3;CNTN4;CTNNA2;DRD2;FARP1;FGFR2;ISL1;LLGL1;MAP1B;MAP6;MAPK8IP2;NEFH;NRCAM;PARD3;PARD6B;SHTN1;SLITRK4;SLITRK6;SSNA1;TRIM46
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	1	BTBD3;CTNNA2;FARP1;LLGL1;MAP6;MAPK8IP2
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Morphogenesis Involved in Neuron Differentiation (GO:0048667)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	3	GO CC: Axon	11	11	0.0	0.0	0.0	2	BTBD3;CTNNA2;DOCK10;EPHB2;FARP1;LLGL1;MAP6;MAPK8IP2;PTEN;SHANK1;SHANK3;ZNF365
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	3	DOCK10;EPHB2;LLGL1;PTEN;SHANK1;SHANK3;ZNF365
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendrite Morphogenesis (GO:0048813)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Cholesterol Binding (GO:0015485)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neuron Differentiation (GO:0045664)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Sphingolipid signaling pathway	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	4	DLG1;LLGL1;LRRC7;MPP2;MPP3;PARD3;PARD6B;PATJ;PRKCZ;SCRIB
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	1	GO BP: Nervous System Development	5	4	1.0	1.0	1.0	1	ADAM22;ADAM23;ADORA2A;ALDH3A2;CNTN4;DCLK1;DNER;GSN;JARID2;KLK6;MARCKSL1;MOG;MSI2;NCAN;NCKAP1;NPAS1;NPTX1;NRCAM;NRG1;POU3F3;POU6F2;PRKN;PTEN;SCIN;SH3GL1;SH3GL3;SHC3;SHH;SOX10;SOX11;SPTBN1;UGT8;ZEB2;ZIC3
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Development (GO:0007417)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	2	1.0	1.0	1.0	1	CSNK1E;DAAM2;DACT1;RSPO3;SFRP1
+GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	1	KCNE3;KCNE5;KCNH2
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	7	GO MF: Ion Channel Regulator Activity	4	3	1.0	1.0	1.0	3	DLG1;KCNE3;KCNE5;KCNH2;NEDD4L;PKP2;SCN3B;SNTA1
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Cell Action Potential (GO:0086005)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	1	GO BP: Nervous System Development	5	4	1.0	1.0	1.0	3	DBNL;DNER;DNM3;DRD2;FARP1;FN1;FZR1;MAPT;NLGN3;NRCAM;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PLXNB1;PLXNC1;PTEN;SDK2;SHANK3;SLITRK6
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	3	GO CC: Axon	11	11	0.0	0.0	0.0	1	DBNL;DRD2;FARP1;NRCAM;PARD6B;PLXNB1;PTEN;SHANK3;SLITRK6
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Cell Junction Assembly (GO:0034329)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	1	DLG1;LLGL1;LRRC7;MPP2;MPP3;PARD3;PARD6B;PATJ;PRKCZ;SCRIB
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cell-Cell Junction (GO:0005911)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatase Binding (GO:0019902)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	5	ATP1A3;HCN1;HCN3;HPN;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNK13;KCNK2;KCNK3;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;KCNT2;SLC12A1;SLC12A2;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Monoatomic Cation Transmembrane Transport (GO:0098655)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Adhesion (GO:0007162)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	3	LLGL1;NETO1;PTEN;SHANK1;SHANK3
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Excitatory Postsynaptic Potential (GO:2000463)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	4	GO BP: Vesicle Transport Along Microtubule	4	3	1.0	1.0	1.0	2	CDR2L;DYNC1I1;FBXW11;KIF1B;NDE1;PAFAH1B1;RAB1A
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Organelle Transport Along Microtubule (GO:0072384)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	3	GO CC: Axon	11	10	1.0	1.0	1.0	4	DCLK1;MAP1B;NLGN3;SEMA3A;SEMA5A;SEMA5B;SLIT2;SLIT3;SSNA1
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Extension (GO:0048675)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	5	KCNB2;KCNC1;KCNC3;KCNE3;KCNE5;KCNH1;KCNH2;KCNH5;KCNS3
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	1	KCNE3;KCNE5;KCNH2
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Delayed Rectifier Potassium Channel Activity (GO:0005251)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Ventricular Cardiac Muscle Tissue Morphogenesis (GO:0055010)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	3	GO CC: Axon	11	10	1.0	1.0	1.0	4	SEMA3A;SEMA3B;SEMA3G;SEMA4C;SEMA4D;SEMA4G;SEMA5A;SEMA5B;SEMA6A
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Chemorepellent Activity (GO:0045499)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Transport (GO:0051051)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	8	GO BP: Regulation of Regulated Secretory Pathway	3	2	1.0	1.0	1.0	1	SYT10;SYT13;SYT2;SYT3;SYT4;SYT6;SYT9
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Exocytic Vesicle (GO:0070382)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Transcriptional Regulation of Brown and Beige Adipocyte Differentiation	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphatidylinositol Metabolic Process (GO:0046488)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	1	DLG1;LLGL1;PARD3;PARD6B;PATJ;PRKCZ;SCRIB
+KEGG_2021_Human::Hippo signaling pathway	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+KEGG_2021_Human::Hippo signaling pathway	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	2	DLG1;LLGL1;MPP2;MPP3;SHANK1
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Protein Localization to Synapse (GO:0035418)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	2	1.0	1.0	1.0	1	DSG2;HPN;LDLRAD4;MARK1;NOG;PTEN;SFRP1;SMAD7;SPRED1;SPRED3;SPRY1;SPRY2
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Cell Differentiation (GO:0045596)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	1	LLGL1;SHISA6;SHISA7
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::AMPA Glutamate Receptor Complex (GO:0032281)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	2	1.0	1.0	1.0	2	ACTN2;DLG1;DLG2;GRIA1;GRIA3;GRIN2A;GRIN2C;LRRC7;NEFL
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	8	GO BP: Regulation of Regulated Secretory Pathway	3	2	1.0	1.0	1.0	1	PREPL;RIMS2;RIMS3;RIMS4;SYT13;SYT2
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Neurotransmitter Secretion (GO:0046928)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Post NMDA Receptor Activation Events	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	2	1.0	1.0	1.0	2	ACTN2;CAMK4;DLG1;DLG2;GIT1;GRIA1;GRIN2A;GRIN2C;KRAS;LRRC7;MAPK3;MAPT;NEFL;NRG1;PRKAA2;PRKAG2;RAC1;RASGRF1;RPS6KA1;TUBA1A;TUBB4A
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Phosphatidylinositol Binding (GO:0035091)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	3	GO CC: Axon	11	10	1.0	1.0	1.0	4	LGR6;SEMA3A;SEMA3B;SEMA3G;SEMA4C;SEMA4D;SEMA4G;SLIT2;SLIT3
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Chemotaxis (GO:0050919)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Protein Transport (GO:0051224)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::LGI-ADAM Interactions	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Vesicle-Mediated Transport (GO:0060627)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phosphorylation (GO:0016310)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neurotransmitter Receptors and Postsynaptic Signal Transmission	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	2	1.0	1.0	1.0	2	ACTN2;CAMK4;DLG1;DLG2;GIT1;GRIA1;GRIA3;GRIN2A;GRIN2C;KRAS;LRRC7;MAPK3;MAPT;NEFL;NRG1;PRKAA2;PRKAG2;RAC1;RASGRF1;RPS6KA1;TUBA1A;TUBB4A
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Guanyl-Nucleotide Exchange Factor Activity (GO:0005085)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Small GTPase Mediated Signal Transduction (GO:0051057)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Central Nervous System Myelination (GO:0022010)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Tube Diameter (GO:0035296)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Axon Extension (GO:0030516)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	2	1.0	1.0	1.0	2	ATP6AP2;CAPRIN2;CCAR2;CSNK1E;CSNK1G1;DAAM2;DACT1;DKK2;FGFR2;GPC5;GPRC5B;ILK;LGR6;RSPO3;SEMA5A;SFRP1;TBL1X;TBL1XR1;UBE2B;WLS;WNK2;ZBED3;ZEB2
+GO_Biological_Process_2025::Positive Regulation of Canonical Wnt Signaling Pathway (GO:0090263)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	7	GO MF: Ion Channel Regulator Activity	4	3	1.0	1.0	1.0	2	DLG1;FXYD1;NEDD4L;SCN1B;SCN4B;SNTA1
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Sodium Ion Transmembrane Transport (GO:1902305)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::3',5'-cyclic-AMP Phosphodiesterase Activity (GO:0004115)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	4	GO BP: Vesicle Transport Along Microtubule	4	3	1.0	1.0	1.0	1	FBXW11;NDE1;PAFAH1B1
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Establishment of Spindle Orientation (GO:0051294)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dorsal/Ventral Pattern Formation (GO:0009953)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	4	GO BP: Vesicle Transport Along Microtubule	4	3	1.0	1.0	1.0	3	CDR2L;DYNC1I1;FBXW11;KIF1A;NDE1;PAFAH1B1;RAB1A
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Cytoskeletal Trafficking (GO:0099518)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	1	GO BP: Nervous System Development	5	4	1.0	1.0	1.0	3	CNTN4;DBNL;DNER;DNM3;DRD2;FARP1;FZR1;MAPT;NLGN3;NRCAM;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PLXNB1;PLXNC1;PTEN;SDK2;SHANK3;SLITRK6
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Organization (GO:0050808)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	3	GO CC: Axon	11	11	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	9	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	2	1.0	1.0	1.0	1	ATP6AP2;CAPRIN2;CCAR2;CSNK1E;CSNK1G1;DAAM2;DACT1;DKK2;FGFR2;GPC5;GPRC5B;ILK;LGR6;RSPO3;SEMA5A;SFRP1;TBL1X;TBL1XR1;UBE2B;WLS;WNK2;ZBED3;ZEB2
+GO_Biological_Process_2025::Regulation of Canonical Wnt Signaling Pathway (GO:0060828)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	1	GO BP: Nervous System Development	5	5	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	3	GO CC: Axon	11	11	0.0	0.0	0.0	1	DOCK10;EPHB2;LLGL1;PTEN;SHANK1;SHANK3;ZNF365
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	4	GO BP: Vesicle Transport Along Microtubule	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	5	GO MF: Ionotropic Glutamate Receptor Binding	9	8	1.0	1.0	1.0	3	DOCK10;EPHB2;LLGL1;PTEN;SHANK1;SHANK3;ZNF365
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	6	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	7	GO MF: Ion Channel Regulator Activity	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	8	GO BP: Regulation of Regulated Secretory Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	9	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Dendritic Spine Organization (GO:0097061)	10	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	3	3	0.0	0.0	0.0	0	

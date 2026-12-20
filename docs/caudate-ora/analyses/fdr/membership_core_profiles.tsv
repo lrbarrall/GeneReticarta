@@ -1,0 +1,125 @@
+uid	core	label	terms	compared_terms	mean	minimum	maximum	neighbor_terms	shared_genes
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	1	GO BP: Nervous System Development	4	3	1.0	1.0	1.0	1	DBNL;DNER;DNM3;DRD2;FARP1;FZR1;MAPT;NLGN3;NRCAM;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PLXNB1;PLXNC1;PTEN;SDK2;SHANK3;SLITRK6
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN1;HCN3;HPN;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNE3;KCNE5;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;KCNT2;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	1	CACNB2;DLG1;GABRA4;GABRG2;GAD2;GLRA1;GRIA1;GRIA3;GRIN2A;GRIN2C;KCND3;KCNK3;KCNN1;KCNQ3;NLGN3;NRXN2;RPS6KA1;SLC32A1;SLC6A1;SNAP25;SYT10;SYT9;TSPOAP1;UNC13B
+Reactome_Pathways_2024::Neuronal System	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	GNG5;HCN1;HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;SNAP25
+Reactome_Pathways_2024::Neuronal System	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Neuronal System	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNE3;KCNE5;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS3;KCNT2
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Axon (GO:0030424)	3	GO CC: Axon	6	5	1.0	1.0	1.0	3	BSN;C4A;CDK5R1;CNTN2;CNTN4;CNTN5;COBL;COMT;CTNNA2;DIP2B;DRD2;DYRK1A;EPHB2;HCN1;HCN3;KIF1A;KIF1B;KIF1C;LLGL1;LZTS1;MAP1B;MAP6;MAPK8;MAPT;MTMR2;NEFH;NEXN;NRCAM;PRKAA2;PTPRU;RTN4RL2;SACS;SEMA3A;SEMA6A;SEPTIN4;SHTN1;SLC8A2;SSNA1;UHMK1
+GO_Cellular_Component_2025::Axon (GO:0030424)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	4	GO CC: Cortical Cytoskeleton	3	2	1.0	1.0	1.0	1	ACTN2;ACTN4;AKAP13;CORO1A;COTL1;FLOT1;FZR1;GSN;HIP1;HIP1R;LASP1;LLGL1;MYRIP;PLEKHH2;SHROOM4;SPTB;SPTBN1
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	3	GO CC: Axon	6	5	1.0	1.0	1.0	3	APBB1;ATP9A;BCL11B;BMP7;BRSK1;CNTN4;CTNNA2;DBNL;DOCK10;DRD2;EPHB2;FGFR2;GAS7;ISL1;LLGL1;MAP1B;MAP4K4;MYO16;NCKAP1;NEFH;NRCAM;PARD3;PARD6B;PLXNB1;PTEN;SHANK1;SHANK3;SHTN1;SLITRK4;SLITRK6;SSNA1;TRIM46;TUNAR;UBB;ZNF365
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axon Development (GO:0061564)	3	GO CC: Axon	6	5	1.0	1.0	1.0	4	APBB1;BCL11B;BRSK1;CDK5R1;CNTN4;CTNNA2;DRD2;EPHB2;FGFR2;GPM6B;ISL1;LLGL1;MAP1B;MAPT;MARK2;NEFH;NRCAM;OLIG1;OLIG2;PARD3;PARD6B;PLP1;RTN4RL2;SEMA5A;SHTN1;SLITRK4;SLITRK6;SSNA1;TRIM46
+GO_Biological_Process_2025::Axon Development (GO:0061564)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	3	GO CC: Axon	6	5	1.0	1.0	1.0	3	APBB1;BCL11B;BRSK1;CDK5R1;CNTN2;CNTN4;CNTN5;CTNNA2;DRD2;EPHB2;FGFR2;ISL1;LLGL1;LZTS1;MAP1B;NEFH;NEXN;NRCAM;PARD3;PARD6B;PTEN;PTPRU;SEMA3A;SEMA5A;SEMA6A;SHTN1;SLITRK4;SLITRK6;SSNA1;TRIM46
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	3	GO CC: Axon	6	5	1.0	1.0	1.0	2	ATP9A;BMP7;CDK5R1;CNTN4;DBNL;DOCK10;EPHB2;GAS7;GPM6B;LLGL1;MAP1B;MAP4K4;MAPT;MARK2;MYO16;NCKAP1;NEFH;OLIG1;OLIG2;PLP1;PLXNB1;PTEN;SHANK1;SHANK3;SHTN1;TUNAR;UBB;ZNF365
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	1	GO BP: Nervous System Development	4	3	1.0	1.0	1.0	2	AMPH;BSN;CACNB2;CRH;DLG1;DRD2;GABRA4;GABRG2;GAD2;GPR176;GRIA1;GRID2;GRIN2A;HRH3;HTR1B;HTR2A;HTR2C;HTR4;KCND3;KCNK3;KCNN1;KCNQ3;LLGL1;MPP2;MPP3;NLGN3;NPTX1;NRXN2;PAFAH1B1;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PDE7B;PENK;PLP1;PTCHD1;PTEN;RPS6KA1;SDCBP;SLC6A1;SNAP25;SNCG;SYT10;SYT3;SYT6;SYT9;UNC13B
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	1	CACNB2;DLG1;GABRA4;GABRG2;GAD2;GLRA1;GRIA1;GRIA3;GRIN2A;GRIN2C;KCND3;KCNK3;KCNN1;KCNQ3;NLGN3;NRXN2;RPS6KA1;SLC32A1;SLC6A1;SNAP25;SYT10;SYT9;TSPOAP1;UNC13B
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	4	GO CC: Cortical Cytoskeleton	3	2	1.0	1.0	1.0	2	ACTN2;ACTN4;AKAP13;COBL;CORO1A;COTL1;FLOT1;FZR1;GSN;HIP1;HIP1R;LASP1;LLGL1;MYRIP;PLEKHH2;SHROOM4;SPTB;SPTBN1
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	3	GO CC: Axon	6	5	1.0	1.0	1.0	1	BSN;C4A;CDK5R1;COBL;COMT;DIP2B;DRD2;DYRK1A;EPHB2;HCN1;HCN3;KIF1A;KIF1B;KIF1C;LLGL1;MAP1B;MAP6;MAPK8;MAPT;MTMR2;PRKAA2;SACS;SEPTIN4;SLC8A2;UHMK1
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN1;HCN3;HPN;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;KCNT2;SLC24A3;SLC9A2;SLC9A8
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	4	GO CC: Cortical Cytoskeleton	3	2	1.0	1.0	1.0	1	ACTN4;COBL;CORO1A;COTL1;GSN;MYRIP;PLEKHH2;SPTB;SPTBN1
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	GNG5;HCN1;HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNF1;KCNH1;KCNH2;KCNH3;KCNH5;KCNH7;KCNJ1;KCNJ12;KCNJ6;KCNK13;KCNK2;KCNK3;KCNK9;KCNMA1;KCNN1;KCNN3;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3
+Reactome_Pathways_2024::Potassium Channels	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Potassium Channels	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	1	GO BP: Nervous System Development	4	3	1.0	1.0	1.0	1	AMPH;BSN;CACNB2;CRH;DLG1;GAD2;GPR176;GRIA1;GRIN2A;HRH3;HTR1B;HTR2A;HTR2C;HTR4;KCND3;KCNK3;KCNN1;KCNQ3;LLGL1;MPP2;MPP3;NLGN3;NPTX1;NRXN2;PAFAH1B1;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PDE7B;PENK;PLP1;PTCHD1;RPS6KA1;SDCBP;SLC6A1;SNAP25;SNCG;SYT10;SYT3;SYT6;SYT9;UNC13B
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	1	GO BP: Nervous System Development	4	3	1.0	1.0	1.0	2	DBNL;DNER;DNM3;DRD2;FARP1;FZR1;GABRA4;GABRG2;GRID2;MAPT;NLGN3;NRCAM;NRXN2;PCDHB2;PCDHB3;PCDHB4;PCDHB5;PCDHB6;PLXNB1;PLXNC1;PTEN;SDK2;SHANK3;SLITRK6
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	2	GO BP: Potassium Ion Transmembrane Transport	7	6	1.0	1.0	1.0	6	HCN1;HCN3;KCNA1;KCNB2;KCNC1;KCNC3;KCND3;KCNE3;KCNE5;KCNF1;KCNH1;KCNH2;KCNH5;KCNJ6;KCNMA1;KCNN1;KCNQ3;KCNQ4;KCNS1;KCNS2;KCNS3;SNAP25
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.006	0.006	0.006	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	1	GO BP: Nervous System Development	4	4	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	2	GO BP: Potassium Ion Transmembrane Transport	7	7	0.006	0.006	0.006	1	HCN1;HCN3;KCND3;KCNE3;KCNE5;KCNH2
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	3	GO CC: Axon	6	6	0.0	0.0	0.0	0	
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	4	GO CC: Cortical Cytoskeleton	3	3	0.0	0.0	0.0	0	

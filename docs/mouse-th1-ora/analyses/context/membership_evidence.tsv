@@ -1,0 +1,45 @@
+uid	state	core	variable	graph_bridge	within_mean	within_minimum	retention_frequency	algorithm	runs	cutoff
+Reactome::5990980	stable_core	1	True	True	0.9758000000000001	0.94	1.0	louvain	500	0.8
+GO BP::GO:0007059	stable_core	1	True	True	0.9546000000000001	0.9	1.0	louvain	500	0.8
+Reactome::5991851	stable_core	1	True	True	0.9758000000000001	0.942	1.0	louvain	500	0.8
+GO BP::GO:0044770	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO CC::GO:0000793	stable_core	1	True	True	0.9758000000000001	0.94	1.0	louvain	500	0.8
+GO BP::GO:0000280	stable_core	1	True	True	0.9546000000000001	0.9	1.0	louvain	500	0.8
+GO BP::GO:0051276	stable_core	1	True	True	0.9546000000000001	0.9	1.0	louvain	500	0.8
+GO BP::GO:0000070	stable_core	3	True	True	0.998	0.996	1.0	louvain	500	0.8
+GO BP::GO:1902850	stable_core	3	True	True	0.998	0.996	1.0	louvain	500	0.8
+GO BP::GO:0045787	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO CC::GO:0098687	stable_core	1	True	True	0.9758000000000001	0.94	1.0	louvain	500	0.8
+GO BP::GO:0000075	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0051304	stable_core	4	False	True	1.0	1.0	1.0	louvain	500	0.8
+Reactome::5991454	stable_core	1	True	True	0.9758000000000001	0.942	1.0	louvain	500	0.8
+GO BP::GO:0008608	stable_core	5	True	True	0.9939999999999999	0.976	1.0	louvain	500	0.8
+GO BP::GO:0050000	stable_core	5	True	True	0.9939999999999999	0.976	1.0	louvain	500	0.8
+Reactome::5991209	stable_core	1	True	True	0.9248000000000001	0.9	1.0	louvain	500	0.8
+GO BP::GO:0044839	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0040008	boundary	0	True	False			0.15	louvain	500	0.8
+GO BP::GO:1905820	stable_core	4	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0000226	stable_core	3	True	True	0.996	0.996	1.0	louvain	500	0.8
+KEGG::mmu04110	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0140013	stable_core	1	True	True	0.9618	0.922	0.982	louvain	500	0.8
+GO BP::GO:0002521	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO MF::GO:0140375	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0001666	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO MF::GO:0019955	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO CC::GO:0045121	unassigned	0	False	False			0.0	louvain	500	0.8
+KEGG::mmu05206	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0051984	stable_core	4	False	True	1.0	1.0	1.0	louvain	500	0.8
+KEGG::mmu05200	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+KEGG::mmu04066	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+KEGG::mmu04060	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0045926	boundary	0	True	False			0.15	louvain	500	0.8
+GO BP::GO:0007088	stable_core	5	True	True	0.984	0.964	1.0	louvain	500	0.8
+GO BP::GO:0044843	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:1901292	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0045132	stable_core	1	True	True	0.9618	0.922	0.982	louvain	500	0.8
+GO BP::GO:0007080	stable_core	5	True	True	0.9939999999999999	0.976	1.0	louvain	500	0.8
+GO BP::GO:0045931	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0006954	stable_core	6	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO BP::GO:0051255	stable_core	5	True	True	0.9939999999999999	0.976	1.0	louvain	500	0.8
+GO BP::GO:0051988	stable_core	5	True	True	0.9939999999999999	0.976	1.0	louvain	500	0.8
+GO BP::GO:0051640	stable_core	5	True	True	0.9740000000000001	0.964	1.0	louvain	500	0.8

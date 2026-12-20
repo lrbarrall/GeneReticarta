@@ -1,0 +1,102 @@
+{
+  "software": "GeneReticarta",
+  "version": "0.4.3",
+  "Python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "analysis_sha256": "68b6b2f9b33f2c158561fa4666f5774dfd590712752231b715cc2fd1f48700b2",
+  "config": {
+    "min_set_size": 10,
+    "max_set_size": 500,
+    "nominal_p_cutoff": 0.05,
+    "min_hits": 3,
+    "min_shared_genes": 2,
+    "min_jaccard": 0.15,
+    "similarity_metric": "jaccard",
+    "min_overlap": 0.6,
+    "min_module_terms": 3,
+    "redundancy_jaccard": 0.5,
+    "seed": 149,
+    "fdr_cutoff": 0.05,
+    "default_source_cap": 24,
+    "apply_source_caps": false,
+    "stability_runs": 500,
+    "consensus_cutoff": 0.8,
+    "caps": {
+      "GO BP": 24,
+      "GO CC": 12,
+      "GO MF": 8,
+      "Reactome": 24,
+      "KEGG": 24
+    }
+  },
+  "inputs": {
+    "background.txt": "43239340229cd9c61db0e262b049bd1f919ecbd114164672c464bc0db4cc7746",
+    "config.json": "ee7e54fe9225a4974183374faf043c747de706877e181d0505c1b2a51106c2d3",
+    "query.txt": "2c2b74ad9f12058b62869ff4c0d1bda627392dfc6f520d08c2425815d12d3b5e",
+    "sets.tsv": "89aa4be25fce33830eb00401a30af36e111b90186578f8d58548463f0eee2b45"
+  },
+  "study": "BrainSeq caudate | Reactome, KEGG and GO ORA",
+  "reference": "",
+  "status": "complete",
+  "outputs": {
+    "analyses/context/coassignment.tsv": "b312e9ad47ef52b4af07cdbe3b0c066492b334cda66224bbfa37659d1312644c",
+    "analyses/context/consensus_cores.tsv": "d72d4578be2a805c7e8037d5f5be810111b198559878149c550c2278af8448df",
+    "analyses/context/consensus_terms.tsv": "be1fbabdb73b9fa03fb550db501f9d92ad9af928a5473f0742c04dd488856ba8",
+    "analyses/context/membership_core_profiles.tsv": "e7c13c4ab3a9ce8fde25e7ac9c42ff73b5c6fa20f80e0d301b5885eb93cbe7eb",
+    "analyses/context/membership_evidence.json": "953c7b751fbfb7366cc7828c64b03de76e2cd1f96cc06cbb7e7af2c4918e82c0",
+    "analyses/context/membership_evidence.tsv": "104bcbd2f90b82bb52a6703a716fb0143a20cd6bf4bfbe977b6064b1f1a8c7ca",
+    "analyses/context/protocol.json": "60fb6e7c86ac79592985faf709be1f451c4aecfcfb614fb79559a96617817646",
+    "analyses/context/runs.tsv": "7e3f1afbde2f077a199ca4e64627fb787c6085804725d2113839df1b21fdf9dd",
+    "analyses/fdr/coassignment.tsv": "f8fa2a51363a61282363a16a35158c1d7f0598632d98a2935a7727b2722494b1",
+    "analyses/fdr/consensus_cores.tsv": "fa3ba49daa545ac298f9e7ea98a332f94478492499e0e445adb1ed219c0e08c6",
+    "analyses/fdr/consensus_terms.tsv": "c988b602939e17016ae6215fc9c2b3dc829a60bd1811badd5024e8caf687f529",
+    "analyses/fdr/membership_core_profiles.tsv": "9a4b76f4bca1cb3505f70d74aeb1606db6019796c13b6c31dc2621bbcce89354",
+    "analyses/fdr/membership_evidence.json": "73335b9288bcde9b243006e57480679f8fbde4d6e9aa2b79fc44e0c032cdfdd7",
+    "analyses/fdr/membership_evidence.tsv": "41c9233ff4cada414cf9015cde1b81dc0deee3af1328912318d32969985f8e97",
+    "analyses/fdr/protocol.json": "b1ff5ad29f4b94c8dcf3fccc6b5745aae978a8ee484567ec0d2414e78dc9453c",
+    "analyses/fdr/runs.tsv": "007bdc08c40ea3f2d970151c9d2b9974c3016bca7927b3b549d7002a3a16d20a",
+    "context.svg": "524d9939c6aae86ca991bee5f4b9b555c3c529f323a2896ef5a71a630d6d6b27",
+    "index.html": "a7783223961ad56e9051bca71844d701e3c00250f76ba1e3a593a2c2c2aa2091",
+    "map.svg": "be9d187bfc83537e8272bc095dd2a476d74ee4decb314d7264ae6c3d96406681",
+    "map_data.json": "0f4c36073edd993151fd3a0c8c65f4405836a03cbc80b3a4bfc1917e87ad07c7"
+  },
+  "inputs_note": "Digests refer to canonical inputs after engine normalization.",
+  "engine_version": "0.4.3",
+  "build_channel": "release",
+  "release_tag": "v0.4.3",
+  "demo_processing": {
+    "script": "scripts/publish_demo.py",
+    "membership": {
+      "fdr": {
+        "algorithm": "louvain",
+        "runs": 500,
+        "cutoff": 0.8,
+        "variable_definition": "For a stable-core term, at least one within-core pair has coassignment below one. For a term without a core, at least one pairwise frequency varies across runs. Changes involving only outside terms are reported separately.",
+        "bridge_definition": "At least one qualifying shared-gene edge to a term in each of at least two stable cores, including the own core when applicable. This is graph structure, not uncertain assignment.",
+        "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
+        "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
+        "scope": "Fixed displayed graph for this evidence view",
+        "terms_assessed": 31,
+        "links": 39
+      },
+      "context": {
+        "algorithm": "louvain",
+        "runs": 500,
+        "cutoff": 0.8,
+        "variable_definition": "For a stable-core term, at least one within-core pair has coassignment below one. For a term without a core, at least one pairwise frequency varies across runs. Changes involving only outside terms are reported separately.",
+        "bridge_definition": "At least one qualifying shared-gene edge to a term in each of at least two stable cores, including the own core when applicable. This is graph structure, not uncertain assignment.",
+        "mean_definition": "Mean pairwise coassignment to the listed core, excluding the selected term itself. It is not an assignment probability.",
+        "interpretation": "Conditional algorithmic stability on the saved graph and run settings; not biological probability, corrected pathway significance, or perturbation robustness.",
+        "scope": "Fixed displayed graph for this evidence view",
+        "terms_assessed": 82,
+        "links": 97
+      }
+    },
+    "max_pathways": 100,
+    "pathway_rank": [
+      "q_global",
+      "pvalue",
+      "uid"
+    ]
+  }
+}

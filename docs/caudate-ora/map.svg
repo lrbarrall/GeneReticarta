@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2800 1800" role="img">
+<title>BrainSeq caudate | Reactome, KEGG and GO ORA</title>
+<rect width="2800" height="1800" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#111827} .note{font-size:20px}</style>
+<text x="80" y="50" font-size="32" font-weight="bold">BrainSeq caudate | Reactome, KEGG and GO ORA</text>
+<polygon points="235.6,847.8 669.7,421.3 2359.6,555.4 2471.7,665.8 2540.8,784.8 2564.6,908.2 2542.4,1031.5 2031.8,1443.5 1816.4,1508.9 858.5,1469.5 663.0,1397.2 368.8,1204.9 280.0,1091.1" fill="#00a9ba" fill-opacity=".07" stroke="#00a9ba"/>
+<polygon points="282.5,760.6 1058.9,337.6 1316.1,280.1 1621.3,314.9 1844.2,364.1 2221.8,502.3" fill="#8b5cf6" fill-opacity=".07" stroke="#8b5cf6"/>
+<polygon points="242.0,1002.5 497.7,522.7 2044.1,412.9" fill="#ca8a04" fill-opacity=".07" stroke="#ca8a04"/>
+<line x1="2500.0" y1="915.0" x2="911.4913712549649" y2="1431.9010490428984" stroke="#b7bfc8" stroke-width="0.91875" opacity=".5"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="2410.62431391128" y2="687.9539713602418" stroke="#b7bfc8" stroke-width="1.0533333333333332" opacity=".5"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="2302.3327018365667" y2="586.0986337755143" stroke="#b7bfc8" stroke-width="1.7769230769230768" opacity=".5"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="300.0000000000001" y2="856.75345583548" stroke="#b7bfc8" stroke-width="1.994871794871795" opacity=".5"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="344.91830433770156" y2="1087.3550121317853" stroke="#b7bfc8" stroke-width="1.2974358974358973" opacity=".5"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="432.9159523558423" y2="1194.407245651521" stroke="#b7bfc8" stroke-width="1.79" opacity=".5"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="1780.1892199636052" y2="1454.900434320367" stroke="#b7bfc8" stroke-width="1.45" opacity=".5"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="2302.3327018365667" y2="586.0986337755143" stroke="#b7bfc8" stroke-width="1.0206185567010309" opacity=".5"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="722.1225621062317" y2="459.71960213500324" stroke="#b7bfc8" stroke-width="0.9162790697674419" opacity=".5"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="300.0000000000001" y2="856.75345583548" stroke="#b7bfc8" stroke-width="1.0636363636363635" opacity=".5"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="344.91830433770156" y2="1087.3550121317853" stroke="#b7bfc8" stroke-width="0.8893617021276595" opacity=".5"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="432.9159523558423" y2="1194.407245651521" stroke="#b7bfc8" stroke-width="1.124468085106383" opacity=".5"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="1780.1892199636052" y2="1454.900434320367" stroke="#b7bfc8" stroke-width="0.9469387755102041" opacity=".5"/>
+<line x1="2302.3327018365667" y1="586.0986337755143" x2="300.0000000000001" y2="856.75345583548" stroke="#b7bfc8" stroke-width="1.7657142857142856" opacity=".5"/>
+<line x1="2302.3327018365667" y1="586.0986337755143" x2="344.91830433770156" y2="1087.3550121317853" stroke="#b7bfc8" stroke-width="1.3366666666666667" opacity=".5"/>
+<line x1="2302.3327018365667" y1="586.0986337755143" x2="432.9159523558423" y2="1194.407245651521" stroke="#b7bfc8" stroke-width="1.875" opacity=".5"/>
+<line x1="2302.3327018365667" y1="586.0986337755143" x2="1780.1892199636052" y2="1454.900434320367" stroke="#b7bfc8" stroke-width="1.45" opacity=".5"/>
+<line x1="2156.983658022264" y1="497.70855676828717" x2="1564.1698342848374" y2="345.90027809932053" stroke="#b7bfc8" stroke-width="0.8946666666666667" opacity=".5"/>
+<line x1="2156.983658022264" y1="497.70855676828717" x2="1341.3134913945016" y2="340.0" stroke="#b7bfc8" stroke-width="0.9362637362637363" opacity=".5"/>
+<line x1="2156.983658022264" y1="497.70855676828717" x2="344.91830433770156" y2="742.6449878682148" stroke="#b7bfc8" stroke-width="1.0292929292929291" opacity=".5"/>
+<line x1="1980.5277893999157" y1="426.40244047662895" x2="560.3903100052753" y2="539.9794862946733" stroke="#b7bfc8" stroke-width="1.8041666666666667" opacity=".5"/>
+<line x1="1780.1892199636052" y1="375.0995656796331" x2="1564.1698342848374" y2="345.90027809932053" stroke="#b7bfc8" stroke-width="1.2538461538461538" opacity=".5"/>
+<line x1="1780.1892199636052" y1="375.0995656796331" x2="1341.3134913945016" y2="340.0" stroke="#b7bfc8" stroke-width="1.0958333333333332" opacity=".5"/>
+<line x1="1780.1892199636052" y1="375.0995656796331" x2="1120.7439561550364" y2="357.64028946031067" stroke="#b7bfc8" stroke-width="1.1028169014084508" opacity=".5"/>
+<line x1="1564.1698342848374" y1="345.90027809932053" x2="1341.3134913945016" y2="340.0" stroke="#b7bfc8" stroke-width="1.2338983050847459" opacity=".5"/>
+<line x1="1564.1698342848374" y1="345.90027809932053" x2="1120.7439561550364" y2="357.64028946031067" stroke="#b7bfc8" stroke-width="0.9298507462686567" opacity=".5"/>
+<line x1="722.1225621062317" y1="459.71960213500324" x2="722.1225621062316" y2="1370.2803978649968" stroke="#b7bfc8" stroke-width="1.8677966101694916" opacity=".5"/>
+<line x1="722.1225621062317" y1="459.71960213500324" x2="911.4913712549649" y2="1431.9010490428984" stroke="#b7bfc8" stroke-width="0.8794520547945205" opacity=".5"/>
+<line x1="560.3903100052753" y1="539.9794862946733" x2="300.0" y2="973.2465441645196" stroke="#b7bfc8" stroke-width="0.8833333333333333" opacity=".5"/>
+<line x1="432.9159523558425" y1="635.5927543484787" x2="560.3903100052751" y2="1290.0205137053265" stroke="#b7bfc8" stroke-width="1.9909090909090907" opacity=".5"/>
+<line x1="300.0000000000001" y1="856.75345583548" x2="344.91830433770156" y2="1087.3550121317853" stroke="#b7bfc8" stroke-width="1.45" opacity=".5"/>
+<line x1="300.0000000000001" y1="856.75345583548" x2="432.9159523558423" y2="1194.407245651521" stroke="#b7bfc8" stroke-width="1.9499999999999997" opacity=".5"/>
+<line x1="300.0000000000001" y1="856.75345583548" x2="1780.1892199636052" y2="1454.900434320367" stroke="#b7bfc8" stroke-width="1.4729729729729728" opacity=".5"/>
+<line x1="344.91830433770156" y1="1087.3550121317853" x2="432.9159523558423" y2="1194.407245651521" stroke="#b7bfc8" stroke-width="1.5379310344827586" opacity=".5"/>
+<line x1="344.91830433770156" y1="1087.3550121317853" x2="1780.1892199636052" y2="1454.900434320367" stroke="#b7bfc8" stroke-width="1.5153846153846153" opacity=".5"/>
+<line x1="432.9159523558423" y1="1194.407245651521" x2="1780.1892199636052" y2="1454.900434320367" stroke="#b7bfc8" stroke-width="1.5499999999999998" opacity=".5"/>
+<line x1="1120.7439561550352" y1="1472.359710539689" x2="1564.1698342848374" y2="1484.0997219006795" stroke="#b7bfc8" stroke-width="1.1666666666666665" opacity=".5"/>
+<line x1="1780.1892199636052" y1="1454.900434320367" x2="2477.4250229243385" y2="1030.8953999657442" stroke="#b7bfc8" stroke-width="0.9090909090909091" opacity=".5"/>
+<line x1="1980.5277893999157" y1="1403.5975595233713" x2="2477.4250229243385" y2="1030.8953999657442" stroke="#b7bfc8" stroke-width="0.855" opacity=".5"/>
+<circle cx="2500.0" cy="915.0" r="30.688160865577203" fill="#006400" stroke="#00c8d7" stroke-width="3"/>
+<line x1="2500.0" y1="915.0" x2="2520.0" y2="863.4" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2385.2" y="835.8" width="269.6" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="2393.2" y="857.8" font-size="20" font-weight="bold">* GO BP: Nervous System</text>
+<text x="2393.2" y="879.8" font-size="20" font-weight="bold">Development</text>
+<circle cx="2477.4250229243385" cy="799.1046000342565" r="22.489995996796797" fill="#2d7e1f" stroke="#00c8d7" stroke-width="3"/>
+<line x1="2477.4250229243385" y1="799.1046000342565" x2="2497.4250229243385" y2="747.5046000342564" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2362.6250229243383" y="719.9046000342564" width="269.6" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="2370.6250229243383" y="741.9046000342564" font-size="20" font-weight="bold">* GO BP: Potassium Ion</text>
+<text x="2370.6250229243383" y="763.9046000342564" font-size="20" font-weight="bold">Transmembrane Transport</text>
+<polygon points="0,-29.39 29.39,0 0,29.39 -29.39,0" transform="translate(2410.62431391128,687.9539713602418)" fill="#328122" stroke="#f59e0b" stroke-width="3"/>
+<line x1="2410.62431391128" y1="687.9539713602418" x2="2430.62431391128" y2="636.3539713602418" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2312.62431391128" y="608.7539713602417" width="236.00000000000003" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="2320.62431391128" y="630.7539713602417" font-size="20" font-weight="bold">* Reactome: Neuronal</text>
+<text x="2320.62431391128" y="652.7539713602417" font-size="20" font-weight="bold">System</text>
+<circle cx="2302.3327018365667" cy="586.0986337755143" r="20.392304845413264" fill="#328122" stroke="#e11dff" stroke-width="3"/>
+<line x1="2302.3327018365667" y1="586.0986337755143" x2="2322.3327018365667" y2="522.6986337755143" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2193.132701836567" y="483.2986337755143" width="258.40000000000003" height="78.8" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="2201.132701836567" y="505.2986337755143" font-size="20" font-weight="bold">* GO MF: Voltage-Gated</text>
+<text x="2201.132701836567" y="527.2986337755143" font-size="20" font-weight="bold">Potassium Channel</text>
+<text x="2201.132701836567" y="549.2986337755143" font-size="20" font-weight="bold">Activity</text>
+<circle cx="2156.983658022264" cy="497.70855676828717" r="25.231546211727817" fill="#328122" stroke="#8b5cf6" stroke-width="3"/>
+<line x1="2156.983658022264" y1="497.70855676828717" x2="2176.983658022264" y2="457.90855676828716" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2098.183658022264" y="442.10855676828714" width="157.60000000000002" height="31.599999999999998" fill="#8b5cf6" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="2106.183658022264" y="464.10855676828714" font-size="20" font-weight="bold">* GO CC: Axon</text>
+<circle cx="1980.5277893999157" cy="426.40244047662895" r="19.59166304662544" fill="#8bb560" stroke="#8b5cf6" stroke-width="3"/>
+<line x1="1980.5277893999157" y1="426.40244047662895" x2="2000.5277893999157" y2="383.33346552301424" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1899.3277893999157" y="355.7334655230142" width="202.4" height="55.199999999999996" fill="#ca8a04" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1907.3277893999157" y="377.7334655230142" font-size="20" font-weight="bold">* GO CC: Cortical</text>
+<text x="1907.3277893999157" y="399.7334655230142" font-size="20" font-weight="bold">Cytoskeleton</text>
+<circle cx="1780.1892199636052" cy="375.0995656796331" r="22.96148139681572" fill="#a6c573" stroke="#00c8d7" stroke-width="3"/>
+<line x1="1780.1892199636052" y1="375.0995656796331" x2="1800.1892199636052" y2="326.2690718981936" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1659.789219963605" y="298.6690718981936" width="280.8" height="55.199999999999996" fill="#8b5cf6" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1667.789219963605" y="320.6690718981936" font-size="20" font-weight="bold">* GO BP: Neuron</text>
+<text x="1667.789219963605" y="342.6690718981936" font-size="20" font-weight="bold">Projection Morphogenesis</text>
+<circle cx="1564.1698342848374" cy="345.90027809932053" r="20.954451150103324" fill="#b7ce7e" stroke="#00c8d7" stroke-width="3"/>
+<line x1="1564.1698342848374" y1="345.90027809932053" x2="1584.1698342848374" y2="280.69987341718735" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1438.1698342848374" y="264.89987341718734" width="292.0" height="31.599999999999998" fill="#8b5cf6" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1446.1698342848374" y="286.89987341718734" font-size="20" font-weight="bold">* GO BP: Axon Development</text>
+<circle cx="1341.3134913945016" cy="340.0" r="24.2828568570857" fill="#b7ce7e" stroke="#00c8d7" stroke-width="3"/>
+<line x1="1341.3134913945016" y1="340.0" x2="1390.790840544501" y2="314.29987341718737" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1267.190840544501" y="298.49987341718736" width="247.20000000000002" height="31.599999999999998" fill="#8b5cf6" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1275.190840544501" y="320.49987341718736" font-size="20" font-weight="bold">* GO BP: Axonogenesis</text>
+<circle cx="1120.7439561550364" cy="357.64028946031067" r="24.14213562373095" fill="#b8cf7f" stroke="#00c8d7" stroke-width="3"/>
+<line x1="1120.7439561550364" y1="357.64028946031067" x2="1135.2789891300004" y2="306.04028946031065" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1006.0789891300003" y="278.4402894603106" width="258.40000000000003" height="55.199999999999996" fill="#8b5cf6" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1014.0789891300003" y="300.4402894603106" font-size="20" font-weight="bold">* GO BP: Neuron</text>
+<text x="1014.0789891300003" y="322.4402894603106" font-size="20" font-weight="bold">Projection Development</text>
+<circle cx="911.4913712549647" cy="398.0989509571018" r="16.928203230275507" fill="#bed283" stroke="#00c8d7" stroke-width="3"/>
+<line x1="911.4913712549647" y1="398.0989509571018" x2="907.4789891300004" y2="334.69895095710183" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="811.8789891300004" y="295.29895095710185" width="191.20000000000002" height="78.8" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="819.8789891300004" y="317.29895095710185" font-size="20" font-weight="bold">* GO BP: Vesicle</text>
+<text x="819.8789891300004" y="339.29895095710185" font-size="20" font-weight="bold">Transport Along</text>
+<text x="819.8789891300004" y="361.29895095710185" font-size="20" font-weight="bold">Microtubule</text>
+<circle cx="722.1225621062317" cy="459.71960213500324" r="25.362291495737217" fill="#ccda8d" stroke="#00c8d7" stroke-width="3"/>
+<line x1="722.1225621062317" y1="459.71960213500324" x2="742.1225621062317" y2="408.1196021350032" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="618.5225621062317" y="380.5196021350032" width="247.20000000000002" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="626.5225621062317" y="402.5196021350032" font-size="20" font-weight="bold">* GO BP: Chemical</text>
+<text x="626.5225621062317" y="424.5196021350032" font-size="20" font-weight="bold">Synaptic Transmission</text>
+<circle cx="560.3903100052753" cy="539.9794862946733" r="18.485281374238568" fill="#ccda8d" stroke="#8b5cf6" stroke-width="3"/>
+<line x1="560.3903100052753" y1="539.9794862946733" x2="580.3903100052753" y2="488.37948629467326" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="445.5903100052753" y="460.77948629467323" width="269.6" height="55.199999999999996" fill="#ca8a04" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="453.5903100052753" y="482.77948629467323" font-size="20" font-weight="bold">* GO CC: Cortical Actin</text>
+<text x="453.5903100052753" y="504.77948629467323" font-size="20" font-weight="bold">Cytoskeleton</text>
+<circle cx="432.9159523558425" cy="635.5927543484787" r="16.0" fill="#cedb8e" stroke="#e11dff" stroke-width="3"/>
+<line x1="432.9159523558425" y1="635.5927543484787" x2="452.9159523558425" y2="572.1927543484787" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="340.5159523558425" y="532.7927543484788" width="224.8" height="78.8" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="348.5159523558425" y="554.7927543484788" font-size="20" font-weight="bold">* GO MF: Ionotropic</text>
+<text x="348.5159523558425" y="576.7927543484788" font-size="20" font-weight="bold">Glutamate Receptor</text>
+<text x="348.5159523558425" y="598.7927543484788" font-size="20" font-weight="bold">Binding</text>
+<circle cx="344.91830433770156" cy="742.6449878682148" r="26.24807680927192" fill="#cedb8e" stroke="#8b5cf6" stroke-width="3"/>
+<line x1="344.91830433770156" y1="742.6449878682148" x2="364.91830433770156" y2="702.8449878682148" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="263.71830433770157" y="687.0449878682149" width="202.4" height="31.599999999999998" fill="#8b5cf6" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="271.71830433770157" y="709.0449878682149" font-size="20" font-weight="bold">* GO CC: Dendrite</text>
+<circle cx="300.0000000000001" cy="856.75345583548" r="21.31370849898476" fill="#cedb8e" stroke="#00c8d7" stroke-width="3"/>
+<line x1="300.0000000000001" y1="856.75345583548" x2="320.0000000000001" y2="805.15345583548" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="190.8000000000001" y="777.55345583548" width="258.40000000000003" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="198.8000000000001" y="799.55345583548" font-size="20" font-weight="bold">* GO BP: Potassium Ion</text>
+<text x="198.8000000000001" y="821.55345583548" font-size="20" font-weight="bold">Transport</text>
+<circle cx="300.0" cy="973.2465441645196" r="23.41640786499874" fill="#cedb8e" stroke="#e11dff" stroke-width="3"/>
+<line x1="300.0" y1="973.2465441645196" x2="320.0" y2="933.4465441645197" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="190.79999999999998" y="917.6465441645197" width="258.40000000000003" height="31.599999999999998" fill="#ca8a04" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="198.79999999999998" y="939.6465441645197" font-size="20" font-weight="bold">* GO MF: Actin Binding</text>
+<polygon points="0,-18.00 18.00,0 0,18.00 -18.00,0" transform="translate(344.91830433770156,1087.3550121317853)" fill="#d7e194" stroke="#f59e0b" stroke-width="3"/>
+<line x1="344.91830433770156" y1="1087.3550121317853" x2="364.91830433770156" y2="1035.7550121317854" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="218.91830433770156" y="1008.1550121317854" width="292.0" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="226.91830433770156" y="1030.1550121317855" font-size="20" font-weight="bold">* Reactome: Voltage Gated</text>
+<text x="226.91830433770156" y="1052.1550121317855" font-size="20" font-weight="bold">Potassium Channels</text>
+<polygon points="0,-20.77 20.77,0 0,20.77 -20.77,0" transform="translate(432.9159523558423,1194.407245651521)" fill="#d7e194" stroke="#f59e0b" stroke-width="3"/>
+<line x1="432.9159523558423" y1="1194.407245651521" x2="452.9159523558423" y2="1142.807245651521" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="329.3159523558423" y="1115.2072456515211" width="247.20000000000002" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="337.3159523558423" y="1137.2072456515211" font-size="20" font-weight="bold">* Reactome: Potassium</text>
+<text x="337.3159523558423" y="1159.2072456515211" font-size="20" font-weight="bold">Channels</text>
+<circle cx="560.3903100052751" cy="1290.0205137053265" r="16.6332495807108" fill="#dee599" stroke="#e11dff" stroke-width="3"/>
+<line x1="560.3903100052751" y1="1290.0205137053265" x2="580.3903100052751" y2="1238.4205137053266" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="473.59031000527506" y="1210.8205137053267" width="213.60000000000002" height="55.199999999999996" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="481.59031000527506" y="1232.8205137053267" font-size="20" font-weight="bold">* GO MF: Glutamate</text>
+<text x="481.59031000527506" y="1254.8205137053267" font-size="20" font-weight="bold">Receptor Binding</text>
+<circle cx="722.1225621062316" cy="1370.2803978649968" r="23.2664991614216" fill="#eeeea4" stroke="#00c8d7" stroke-width="3"/>
+<line x1="722.1225621062316" y1="1370.2803978649968" x2="742.1225621062316" y2="1318.6803978649968" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="601.7225621062316" y="1291.080397864997" width="280.8" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="609.7225621062316" y="1313.080397864997" font-size="20" font-weight="bold">* GO BP: Anterograde</text>
+<text x="609.7225621062316" y="1335.080397864997" font-size="20" font-weight="bold">Trans-Synaptic Signaling</text>
+<circle cx="911.4913712549649" cy="1431.9010490428984" r="20.19803902718557" fill="#f0efa6" stroke="#00c8d7" stroke-width="3"/>
+<line x1="911.4913712549649" y1="1431.9010490428984" x2="931.4913712549649" y2="1371.9303797912937" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="785.4913712549649" y="1356.1303797912938" width="292.0" height="31.599999999999998" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="793.4913712549649" y="1378.1303797912938" font-size="20" font-weight="bold">* GO BP: Synapse Assembly</text>
+<circle cx="1120.7439561550352" cy="1472.359710539689" r="17.21110255092798" fill="#f0efa6" stroke="#00c8d7" stroke-width="3"/>
+<line x1="1120.7439561550352" y1="1472.359710539689" x2="1103.528723774768" y2="1429.1303797912938" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="957.528723774768" y="1389.7303797912937" width="292.0" height="78.8" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="965.528723774768" y="1411.7303797912937" font-size="20" font-weight="bold">* GO BP: Negative</text>
+<text x="965.528723774768" y="1433.7303797912937" font-size="20" font-weight="bold">Regulation of Epithelial</text>
+<text x="965.528723774768" y="1455.7303797912937" font-size="20" font-weight="bold">to Mesenchymal Transition</text>
+<polygon points="0,-17.21 17.21,0 0,17.21 -17.21,0" transform="translate(1341.3134913945007,1490.0)" fill="#f0efa6" stroke="#f59e0b" stroke-width="3"/>
+<line x1="1341.3134913945007" y1="1490.0" x2="1398.528723774768" y2="1379.124476558518" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1252.528723774768" y="1327.9244765585179" width="292.0" height="102.39999999999999" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="1260.528723774768" y="1349.9244765585179" font-size="20" font-weight="bold">* Reactome: EGR2 and</text>
+<text x="1260.528723774768" y="1371.9244765585179" font-size="20" font-weight="bold">SOX10-mediated Initiation</text>
+<text x="1260.528723774768" y="1393.9244765585179" font-size="20" font-weight="bold">of Schwann Cell</text>
+<text x="1260.528723774768" y="1415.9244765585179" font-size="20" font-weight="bold">Myelination</text>
+<circle cx="1564.1698342848374" cy="1484.0997219006795" r="15.291502622129181" fill="#f0efa6" stroke="#00c8d7" stroke-width="3"/>
+<line x1="1564.1698342848374" y1="1484.0997219006795" x2="1584.1698342848374" y2="1471.9109044680285" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1443.7698342848373" y="1432.5109044680285" width="280.8" height="78.8" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="1451.7698342848373" y="1454.5109044680285" font-size="20" font-weight="bold">* GO BP: Negative</text>
+<text x="1451.7698342848373" y="1476.5109044680285" font-size="20" font-weight="bold">Regulation of Epithelial</text>
+<text x="1451.7698342848373" y="1498.5109044680285" font-size="20" font-weight="bold">Cell Differentiation</text>
+<circle cx="1780.1892199636052" cy="1454.900434320367" r="19.79795897113271" fill="#f3f1a8" stroke="#8b5cf6" stroke-width="3"/>
+<line x1="1780.1892199636052" y1="1454.900434320367" x2="1800.1892199636052" y2="1403.0948655523225" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1654.1892199636052" y="1375.4948655523226" width="292.0" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1662.1892199636052" y="1397.4948655523226" font-size="20" font-weight="bold">* GO CC: Voltage-Gated</text>
+<text x="1662.1892199636052" y="1419.4948655523226" font-size="20" font-weight="bold">Potassium Channel Complex</text>
+<circle cx="1980.5277893999157" cy="1403.5975595233713" r="21.135528725660045" fill="#f4f2a9" stroke="#e11dff" stroke-width="3"/>
+<line x1="1980.5277893999157" y1="1403.5975595233713" x2="2000.5277893999157" y2="1346.006939192648" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="1882.5277893999157" y="1318.406939192648" width="236.00000000000003" height="55.199999999999996" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="1890.5277893999157" y="1340.406939192648" font-size="20" font-weight="bold">* GO MF: Ion Channel</text>
+<text x="1890.5277893999157" y="1362.406939192648" font-size="20" font-weight="bold">Regulator Activity</text>
+<polygon points="0,-16.93 16.93,0 0,16.93 -16.93,0" transform="translate(2156.9836580222636,1332.291443231713)" fill="#f4f2a9" stroke="#f59e0b" stroke-width="3"/>
+<line x1="2156.9836580222636" y1="1332.291443231713" x2="2176.9836580222636" y2="1265.4189428281302" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2075.783658022264" y="1214.2189428281301" width="202.4" height="102.39999999999999" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="2083.783658022264" y="1236.2189428281301" font-size="20" font-weight="bold">* Reactome:</text>
+<text x="2083.783658022264" y="1258.2189428281301" font-size="20" font-weight="bold">Downregulation of</text>
+<text x="2083.783658022264" y="1280.2189428281301" font-size="20" font-weight="bold">TGF-beta Receptor</text>
+<text x="2083.783658022264" y="1302.2189428281301" font-size="20" font-weight="bold">Signaling</text>
+<circle cx="2302.3327018365667" cy="1243.9013662244856" r="19.59166304662544" fill="#fdf7af" stroke="#00c8d7" stroke-width="3"/>
+<line x1="2302.3327018365667" y1="1243.9013662244856" x2="2322.3327018365667" y2="1161.1402126203632" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2204.3327018365667" y="1109.9402126203631" width="236.00000000000003" height="102.39999999999999" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="2212.3327018365667" y="1131.9402126203631" font-size="20" font-weight="bold">* GO BP: Negative</text>
+<text x="2212.3327018365667" y="1153.9402126203631" font-size="20" font-weight="bold">Regulation of</text>
+<text x="2212.3327018365667" y="1175.9402126203631" font-size="20" font-weight="bold">Supramolecular Fiber</text>
+<text x="2212.3327018365667" y="1197.9402126203631" font-size="20" font-weight="bold">Organization</text>
+<circle cx="2410.62431391128" cy="1142.0460286397583" r="17.48331477354788" fill="#fdf7af" stroke="#00c8d7" stroke-width="3"/>
+<line x1="2410.62431391128" y1="1142.0460286397583" x2="2430.62431391128" y2="1080.3402126203632" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2307.02431391128" y="1052.7402126203633" width="247.20000000000002" height="55.199999999999996" fill="white" fill-opacity="0.94" stroke="#94a3b8"/>
+<text x="2315.02431391128" y="1074.7402126203633" font-size="20" font-weight="bold">* GO BP: Phospholipid</text>
+<text x="2315.02431391128" y="1096.7402126203633" font-size="20" font-weight="bold">Dephosphorylation</text>
+<circle cx="2477.4250229243385" cy="1030.8953999657442" r="17.745966692414832" fill="#fef8b0" stroke="#00c8d7" stroke-width="3"/>
+<line x1="2477.4250229243385" y1="1030.8953999657442" x2="2497.4250229243385" y2="967.4953999657442" stroke="#9ca3af" stroke-dasharray="4 4"/>
+<rect x="2368.2250229243386" y="928.0953999657443" width="258.40000000000003" height="78.8" fill="#00a9ba" fill-opacity="0.14" stroke="#94a3b8"/>
+<text x="2376.2250229243386" y="950.0953999657443" font-size="20" font-weight="bold">* GO BP: Regulation of</text>
+<text x="2376.2250229243386" y="972.0953999657443" font-size="20" font-weight="bold">Heart Rate by Cardiac</text>
+<text x="2376.2250229243386" y="994.0953999657443" font-size="20" font-weight="bold">Conduction</text>
+<rect x="1250.4319094708474" y="313.95960213500325" width="477.9200000000001" height="45.76" fill="#00a9ba" fill-opacity=".28"/>
+<text x="1258.4319094708474" y="342.95960213500325" font-size="26" font-weight="bold">Nervous System Development</text>
+<rect x="1342.8797440263245" y="194.24" width="83.68" height="45.76" fill="#8b5cf6" fill-opacity=".28"/>
+<text x="1350.8797440263245" y="223.24" font-size="26" font-weight="bold">Axon</text>
+<rect x="752.8126998017303" y="280.64244047662896" width="388.32000000000005" height="45.76" fill="#ca8a04" fill-opacity=".28"/>
+<text x="760.8126998017303" y="309.64244047662896" font-size="26" font-weight="bold">Cortical Cytoskeleton</text>
+<text class="note" x="80" y="1680">Limited to the top 100 terms across all collections, ranked by pooled adjusted P, nominal P, and pathway ID. This view shows terms passing the corrected threshold.</text>
+<text class="note" x="80" y="1712">Fill: adjusted-P evidence for corrected terms; unfilled: no corrected support. Details retain adjustment availability.</text>
+<text class="note" x="80" y="1744">Edges: shared query genes. Regional independence and effect direction are not encoded.</text>
+</svg>

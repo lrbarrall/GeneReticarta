@@ -1,0 +1,32 @@
+uid	source	term	q_global	pvalue	stable_core	retention_frequency	within_core_coassignment	best_core_coassignment	consensus_assessed
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	GO BP	Nervous System Development	0.00020117185458033	3.34895712635808e-08	1	1	1	1	TRUE
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP	Potassium Ion Transmembrane Transport	0.000530895133170948	1.76758825760262e-07	2	1	1	1	TRUE
+Reactome_Pathways_2024::Neuronal System	Reactome	Neuronal System	0.000590059137456804	3.98074176050833e-07	2	1	1	1	TRUE
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	GO MF	Voltage-Gated Potassium Channel Activity	0.000590059137456804	4.31615808958092e-07	2	1	1	1	TRUE
+GO_Cellular_Component_2025::Axon (GO:0030424)	GO CC	Axon	0.000590059137456804	4.91142947774933e-07	3	1	1	1	TRUE
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	GO CC	Cortical Cytoskeleton	0.00404807203197843	4.04335478472958e-06	4	1	1	1	TRUE
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	GO BP	Neuron Projection Morphogenesis	0.00736458735813198	8.58200624386946e-06	3	1	1	1	TRUE
+GO_Biological_Process_2025::Axon Development (GO:0061564)	GO BP	Axon Development	0.0105642975101955	1.49433473513483e-05	3	1	1	1	TRUE
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	GO BP	Axonogenesis	0.0105642975101955	1.58279802882903e-05	3	1	1	1	TRUE
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	GO BP	Neuron Projection Development	0.0108690311824066	1.80939423712446e-05	3	1	1	1	TRUE
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	GO BP	Vesicle Transport Along Microtubule	0.0122484126478737	2.24292557227586e-05	0	0		0	TRUE
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	GO BP	Chemical Synaptic Transmission	0.0165578994843785	3.52860784521337e-05	1	1	1	1	TRUE
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	GO CC	Cortical Actin Cytoskeleton	0.0165578994843785	3.58336429660263e-05	4	1	1	1	TRUE
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	GO MF	Ionotropic Glutamate Receptor Binding	0.0172109581939872	4.26635886696689e-05	0	0		0	TRUE
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	GO CC	Dendrite	0.0172109581939872	4.76525392038472e-05	3	1	1	1	TRUE
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	GO BP	Potassium Ion Transport	0.0172109581939872	4.84668051005595e-05	2	1	1	1	TRUE
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	GO MF	Actin Binding	0.0172109581939872	4.87075560675515e-05	4	1	1	1	TRUE
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	Reactome	Voltage Gated Potassium Channels	0.0209354614683789	6.36993196522909e-05	2	1	1	1	TRUE
+Reactome_Pathways_2024::Potassium Channels	Reactome	Potassium Channels	0.0209354614683789	6.62183732144498e-05	2	1	1	1	TRUE
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	GO MF	Glutamate Receptor Binding	0.024460304026299	8.14393341977658e-05	0	0		0	TRUE
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	GO BP	Anterograde Trans-Synaptic Signaling	0.0346322564029744	0.000121071647155396	1	1	1	1	TRUE
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	GO BP	Synapse Assembly	0.0359832494862238	0.000138998674878752	1	1	1	1	TRUE
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	GO BP	Negative Regulation of Epithelial to Mesenchymal Transition	0.0359832494862238	0.000143765271794468	0	0		0	TRUE
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	Reactome	EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	0.0359832494862238	0.000143765271794468	0	0		0	TRUE
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	GO BP	Negative Regulation of Epithelial Cell Differentiation	0.0360091457530241	0.000149863266826303	0	0		0	TRUE
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	GO CC	Voltage-Gated Potassium Channel Complex	0.0387715738385445	0.000167814369868846	2	1	1	1	TRUE
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	GO MF	Ion Channel Regulator Activity	0.0395615748802476	0.000179441169661126	0	0.006		0.006	TRUE
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	Reactome	Downregulation of TGF-beta Receptor Signaling	0.0395615748802476	0.000184405542974352	0	0		0	TRUE
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	GO BP	Negative Regulation of Supramolecular Fiber Organization	0.0480839447538741	0.000232134908916656	0	0		0	TRUE
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	GO BP	Phospholipid Dephosphorylation	0.0484035934036941	0.000241735941753092	0	0		0	TRUE
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	GO BP	Regulation of Heart Rate by Cardiac Conduction	0.0494332039986334	0.000255107262187054	0	0.006		0.006	TRUE

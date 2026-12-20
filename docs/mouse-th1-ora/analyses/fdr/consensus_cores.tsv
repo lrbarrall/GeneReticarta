@@ -1,0 +1,7 @@
+stable_core	term_count	representative_uid	label	min_pairwise_coassignment
+1	33	Reactome::5990980	Reactome: Cell Cycle	0.858
+2	22	GO BP::GO:0044770	GO BP: cell cycle phase transition	1
+3	24	GO BP::GO:0051304	GO BP: chromosome separation	0.996
+4	4	GO BP::GO:0140013	GO BP: meiotic nuclear division	1
+5	6	GO BP::GO:0002521	GO BP: leukocyte differentiation	1
+6	7	GO BP::GO:0001666	GO BP: response to hypoxia	1

@@ -1,0 +1,16 @@
+{
+  "algorithm": "louvain",
+  "runs": 500,
+  "seed_start": 149,
+  "seed_end": 648,
+  "coassignment_cutoff": 0.8,
+  "consensus": "Complete-linkage on 1-coassignment, cut at 0.2 by default; split by original-graph connectivity; cores need >= configured min_module_terms. Unassigned terms are uncertain, not negative biological findings.",
+  "scope": "Fixed pre-module representative graph; excluded terms are individual singletons for coassignment and ARI. No biological validation or enrichment significance is assigned.",
+  "pre_module_terms": 100,
+  "pre_module_edges": 2883,
+  "stable_cores": 6,
+  "stable_core_terms": 96,
+  "reference_retained_uids": ["Reactome::5990980", "GO BP::GO:0007059", "Reactome::5990979", "Reactome::5991851", "GO BP::GO:0044770", "GO CC::GO:0000793", "GO BP::GO:0000280", "GO BP::GO:0098813", "GO BP::GO:0044772", "GO BP::GO:0051276", "GO BP::GO:0000070", "GO BP::GO:0048285", "GO BP::GO:0000819", "Reactome::5992217", "GO BP::GO:1902850", "GO BP::GO:0140014", "GO BP::GO:0045787", "GO CC::GO:0000775", "GO BP::GO:1901987", "GO BP::GO:0007346", "GO CC::GO:0098687", "GO CC::GO:0000779", "GO BP::GO:1901990", "GO BP::GO:0000075", "GO BP::GO:0090068", "GO BP::GO:0051304", "GO CC::GO:0000776", "Reactome::5991454", "GO BP::GO:1905818", "GO BP::GO:0008608", "GO BP::GO:0007052", "GO BP::GO:0010948", "GO BP::GO:0007093", "GO BP::GO:0051310", "Reactome::5991757", "GO BP::GO:1901988", "GO BP::GO:0045786", "GO BP::GO:1901991", "GO BP::GO:0007051", "GO BP::GO:0045930", "GO BP::GO:0051983", "GO BP::GO:0050000", "Reactome::5991209", "GO BP::GO:0044839", "GO BP::GO:0000086", "GO BP::GO:1905820", "GO BP::GO:0045839", "GO BP::GO:0000226", "KEGG::mmu04110", "Reactome::5991599", "GO BP::GO:0140013", "GO BP::GO:0002521", "GO BP::GO:0007094", "GO BP::GO:0031577", "GO BP::GO:0071173", "GO BP::GO:0071174", "GO MF::GO:0140375", "GO BP::GO:0001666", "GO BP::GO:1903046", "Reactome::5991600", "GO BP::GO:0051784", "Reactome::5991502", "Reactome::5991210", "GO BP::GO:0033046", "GO BP::GO:0033048", "GO BP::GO:0045841", "GO BP::GO:2000816", "GO MF::GO:0019955", "GO BP::GO:1902100", "GO BP::GO:1905819", "GO BP::GO:0036293", "GO BP::GO:0051985", "KEGG::mmu05206", "GO BP::GO:0051984", "GO MF::GO:0004896", "GO BP::GO:0033047", "KEGG::mmu05200", "GO BP::GO:0010965", "GO BP::GO:0051321", "KEGG::mmu04066", "GO BP::GO:0070482", "KEGG::mmu04060", "GO BP::GO:0051306", "GO BP::GO:0007088", "GO BP::GO:0044843", "GO BP::GO:1901292", "GO BP::GO:0009166", "GO BP::GO:0071456", "GO BP::GO:0045132", "GO BP::GO:0007080", "GO BP::GO:0045931", "GO BP::GO:1901989", "GO BP::GO:0006954", "GO BP::GO:0051255", "GO BP::GO:0051988", "GO BP::GO:0051640"],
+  "R": "R version 4.6.1 (2026-06-24)",
+  "igraph": "2.3.3"
+}

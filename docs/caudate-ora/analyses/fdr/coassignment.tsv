@@ -1,0 +1,32 @@
+uid	GO_Biological_Process_2025::Nervous System Development (GO:0007399)	GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	Reactome_Pathways_2024::Neuronal System	GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	GO_Cellular_Component_2025::Axon (GO:0030424)	GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	GO_Biological_Process_2025::Axon Development (GO:0061564)	GO_Biological_Process_2025::Axonogenesis (GO:0007409)	GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	GO_Cellular_Component_2025::Dendrite (GO:0030425)	GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	GO_Molecular_Function_2025::Actin Binding (GO:0003779)	Reactome_Pathways_2024::Voltage Gated Potassium Channels	Reactome_Pathways_2024::Potassium Channels	GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+Reactome_Pathways_2024::Neuronal System	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+GO_Cellular_Component_2025::Axon (GO:0030424)	0	0	0	0	1	0	1	1	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	0	0	0	0	1	0	1	1	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Axon Development (GO:0061564)	0	0	0	0	1	0	1	1	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	0	0	0	0	1	0	1	1	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	0	0	0	0	1	0	1	1	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	0	0	0	0	1	0	1	1	1	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	0	0	0	0	0	1	0	0	0	0	0	0	1	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+Reactome_Pathways_2024::Potassium Channels	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	0	1	1	1	0	0	0	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0	0	0	1	0.006	0	0	0	0.006
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	0	0.006	0.006	0.006	0	0	0	0	0	0	0	0	0	0	0	0.006	0	0.006	0.006	0	0	0	0	0	0	0.006	1	0	0	0	0.006
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	0	0.006	0.006	0.006	0	0	0	0	0	0	0	0	0	0	0	0.006	0	0.006	0.006	0	0	0	0	0	0	0.006	0.006	0	0	0	1

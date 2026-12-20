@@ -1,0 +1,32 @@
+uid	state	core	variable	graph_bridge	within_mean	within_minimum	retention_frequency	algorithm	runs	cutoff
+GO_Biological_Process_2025::Nervous System Development (GO:0007399)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Neuronal System	stable_core	2	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Voltage-Gated Potassium Channel Activity (GO:0005249)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Axon (GO:0030424)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Cortical Cytoskeleton (GO:0030863)	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Neuron Projection Morphogenesis (GO:0048812)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Axon Development (GO:0061564)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Axonogenesis (GO:0007409)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Neuron Projection Development (GO:0031175)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Biological_Process_2025::Chemical Synaptic Transmission (GO:0007268)	stable_core	1	False	True	1.0	1.0	1.0	louvain	500	0.8
+GO_Cellular_Component_2025::Cortical Actin Cytoskeleton (GO:0030864)	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Cellular_Component_2025::Dendrite (GO:0030425)	stable_core	3	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Potassium Ion Transport (GO:0006813)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Actin Binding (GO:0003779)	stable_core	4	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Voltage Gated Potassium Channels	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+Reactome_Pathways_2024::Potassium Channels	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Glutamate Receptor Binding (GO:0035254)	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Biological_Process_2025::Anterograde Trans-Synaptic Signaling (GO:0098916)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Synapse Assembly (GO:0007416)	stable_core	1	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	unassigned	0	False	False			0.0	louvain	500	0.8
+Reactome_Pathways_2024::EGR2 and SOX10-mediated Initiation of Schwann Cell Myelination	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Biological_Process_2025::Negative Regulation of Epithelial Cell Differentiation (GO:0030857)	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Cellular_Component_2025::Voltage-Gated Potassium Channel Complex (GO:0008076)	stable_core	2	False	False	1.0	1.0	1.0	louvain	500	0.8
+GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	boundary	0	True	False			0.006	louvain	500	0.8
+Reactome_Pathways_2024::Downregulation of TGF-beta Receptor Signaling	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Biological_Process_2025::Negative Regulation of Supramolecular Fiber Organization (GO:1902904)	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Biological_Process_2025::Phospholipid Dephosphorylation (GO:0046839)	unassigned	0	False	False			0.0	louvain	500	0.8
+GO_Biological_Process_2025::Regulation of Heart Rate by Cardiac Conduction (GO:0086091)	boundary	0	True	False			0.006	louvain	500	0.8

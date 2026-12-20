@@ -1,0 +1,11 @@
+stable_core	term_count	representative_uid	label	min_pairwise_coassignment
+1	5	GO_Biological_Process_2025::Nervous System Development (GO:0007399)	GO BP: Nervous System Development	1
+2	7	GO_Biological_Process_2025::Potassium Ion Transmembrane Transport (GO:0071805)	GO BP: Potassium Ion Transmembrane Transport	1
+3	11	GO_Cellular_Component_2025::Axon (GO:0030424)	GO CC: Axon	1
+4	4	GO_Biological_Process_2025::Vesicle Transport Along Microtubule (GO:0047496)	GO BP: Vesicle Transport Along Microtubule	1
+5	9	GO_Molecular_Function_2025::Ionotropic Glutamate Receptor Binding (GO:0035255)	GO MF: Ionotropic Glutamate Receptor Binding	1
+6	3	GO_Biological_Process_2025::Negative Regulation of Epithelial to Mesenchymal Transition (GO:0010719)	GO BP: Negative Regulation of Epithelial to Mesenchymal Transition	1
+7	4	GO_Molecular_Function_2025::Ion Channel Regulator Activity (GO:0099106)	GO MF: Ion Channel Regulator Activity	1
+8	3	GO_Biological_Process_2025::Regulation of Regulated Secretory Pathway (GO:1903305)	GO BP: Regulation of Regulated Secretory Pathway	1
+9	3	GO_Biological_Process_2025::Regulation of Non-Canonical Wnt Signaling Pathway (GO:2000050)	GO BP: Regulation of Non-Canonical Wnt Signaling Pathway	1
+10	3	Reactome_Pathways_2024::Unblocking of NMDA Receptors, Glutamate Binding and Activation	Reactome: Unblocking of NMDA Receptors, Glutamate Binding and Activation	1

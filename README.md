@@ -16,13 +16,13 @@ GeneReticarta builds interactive gene set enrichment maps. Build and share a pat
 
 | Example | Open or rebuild |
 | --- | --- |
-| Human BrainSeq caudate ORA | [RStudio walkthrough](examples/caudate_ora_v043/README.md#build-the-combined-reactome-kegg-and-go-viewer) |
+| Human BrainSeq caudate ORA | [Open map](https://lrbarrall.github.io/GeneReticarta/caudate-ora/#context) · [RStudio walkthrough](examples/caudate_ora_v043/README.md#build-the-combined-reactome-kegg-and-go-viewer) |
 | Human BrainSeq caudate signed GSEA | [Open map](https://lrbarrall.github.io/GeneReticarta/caudate/) · [Rebuild the archived viewer](examples/r_reproduction_v043/README.md#rebuild-just-the-elliptical-caudate-map) |
 | Human ReHeaT heart failure signed GSEA | [Open exploratory map](https://lrbarrall.github.io/GeneReticarta/reheat/#context) · [Rebuild](docs/MAKE_YOUR_OWN_MAP.md#worked-example-published-heart-failure-gsea) |
 | Mouse cardiac proteomics ORA | [Open map with STRING associations](https://lrbarrall.github.io/GeneReticarta/proteomics/#context) · [Rebuild](examples/proteomics_ora/README.md) |
-| Mouse Th1 ORA | [Rebuild the capped Reactome, KEGG and GO viewer](examples/gse14308_ora/README.md) |
+| Mouse Th1 ORA | [Open map](https://lrbarrall.github.io/GeneReticarta/mouse-th1-ora/) · [Rebuild the capped Reactome, KEGG and GO viewer](examples/gse14308_ora/README.md) |
 
-View the examples without installing software. For offline viewing, extract the [v0.4.3 reproducibility ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) and open an example under `genereticarta-0.4.3/docs/`.
+View the examples without installing software. For offline copies of the archived Caudate GSEA, ReHeaT, and cardiac proteomics examples, extract the [v0.4.3 reproducibility ZIP](https://github.com/lrbarrall/GeneReticarta/releases/download/v0.4.3/genereticarta-0.4.3-reproducibility.zip) and open an example under `genereticarta-0.4.3/docs/`.
 
 ## Build your first map
 
